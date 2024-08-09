@@ -1,1 +1,1 @@
-Welcome to the CoolLIFE Project wiki!
+Welcome to the CoolLIFE wiki!
