@@ -34,16 +34,8 @@ title: "How To Use This Wiki"
 
 **[Go To Top](#top)**
 
-<!-- https://www.markdownguide.org/cheat-sheet/
-Markdown Cheat Sheet
-A quick reference to the Markdown syntax. -->
-<!-- [markdownguide.org ~ Markdown Cheat Sheet]([foo](https://www.markdownguide.org/cheat-sheet/)) -->
-- [Markdown Cheat Sheet ~ markdownguide.org]([foo](https://www.markdownguide.org/cheat-sheet/))
-- [Basic Syntax ~ markdownguide.org](https://www.markdownguide.org/basic-syntax/)
-<!-- https://www.markdownguide.org/basic-syntax/
-Basic Syntax
-The Markdown elements outlined in the original design document. -->
-<!-- [markdownguide.org ~ Basic Syntax](https://www.markdownguide.org/basic-syntax/) -->
+- [Markdown Cheat Sheet ~ markdownguide.org](https://www.markdownguide.org/cheat-sheet/)
+- [Markdown Basic Syntax ~ markdownguide.org](https://www.markdownguide.org/basic-syntax/)
 
 ## Create New Page
 
