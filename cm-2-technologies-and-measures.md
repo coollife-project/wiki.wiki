@@ -1,5 +1,5 @@
 ---
-title: ""CM 2: Technologies And Measures""
+title: "CM 2: Technologies And Measures"
 ---
 
 [](){#top}

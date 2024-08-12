@@ -1,5 +1,5 @@
 ---
-title: ""Extra: Legal And Regulatory Layers""
+title: "Extra: Legal And Regulatory Layers"
 ---
 
 [](){#top}

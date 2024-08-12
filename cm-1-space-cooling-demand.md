@@ -1,5 +1,5 @@
 ---
-title: ""CM 1: Space Cooling Demand""
+title: "CM 1: Space Cooling Demand"
 ---
 
 [](){#top}
