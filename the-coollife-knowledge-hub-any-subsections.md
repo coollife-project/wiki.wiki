@@ -2,8 +2,6 @@
 title: "The CoolLIFE Knowledge Hub (any Subsections?)"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

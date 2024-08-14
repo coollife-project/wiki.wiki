@@ -2,8 +2,6 @@
 title: "Training Material"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

@@ -2,8 +2,6 @@
 title: "CM 1: Space Cooling Demand"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

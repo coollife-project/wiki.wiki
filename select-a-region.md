@@ -2,8 +2,6 @@
 title: "Select A Region"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

@@ -2,8 +2,6 @@
 title: "Extra: Legal And Regulatory Layers"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

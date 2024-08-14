@@ -2,8 +2,6 @@
 title: "Access To Calculation Modules"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

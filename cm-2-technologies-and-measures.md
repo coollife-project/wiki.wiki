@@ -2,8 +2,6 @@
 title: "CM 2: Technologies And Measures"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

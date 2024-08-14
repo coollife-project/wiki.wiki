@@ -2,8 +2,6 @@
 title: "Use Cases For Different Target Groups (see User Stories In T5.3)"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

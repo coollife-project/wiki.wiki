@@ -2,8 +2,6 @@
 title: "Open Data Repository (any Sub-sections?)"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

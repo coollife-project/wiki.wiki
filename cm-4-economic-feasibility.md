@@ -2,8 +2,6 @@
 title: "CM 4: Economic Feasibility"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

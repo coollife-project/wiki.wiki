@@ -2,8 +2,6 @@
 title: "Welcome Page (Introduction To The CoolLIFE Project)"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

@@ -2,8 +2,6 @@
 title: "Layers"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

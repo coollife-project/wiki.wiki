@@ -2,8 +2,6 @@
 title: "Methodology Of Data Collection + Cross-checking"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

@@ -2,8 +2,6 @@
 title: "Guideline To Perform Cooling Analyses And Planning (Comprehensive Assessments, NECPs, Local Strategies)"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

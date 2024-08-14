@@ -2,8 +2,6 @@
 title: "CM 3: Comfort, Lifestyle, And User Behaviour"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

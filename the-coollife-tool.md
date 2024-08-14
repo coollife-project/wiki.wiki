@@ -2,8 +2,6 @@
 title: "The CoolLIFE Tool"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

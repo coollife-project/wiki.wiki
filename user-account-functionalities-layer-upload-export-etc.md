@@ -2,8 +2,6 @@
 title: "User Account Functionalities (layer Upload, Export, Etc.)"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**

@@ -2,8 +2,6 @@
 title: "CM 5: Demand-side Management/Demand Response"
 ---
 
-[](){#top}
-
 ## Introduction
 
 **[Go To Top](#top)**
