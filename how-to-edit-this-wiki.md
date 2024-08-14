@@ -1,5 +1,5 @@
 ---
-title: "How To Use This Wiki"
+title: "How To Edit This Wiki"
 ---
 
 [](){#top}
