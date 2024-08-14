@@ -2,13 +2,13 @@
 title: "How To Edit This Wiki"
 ---
 
-[](){#top}
-
 ## First Steps
 
-- [x] You have a GitHub account.
-- [x] You are logged in to GitHub.
-- [x] You have been added as a contributor to this wiki.
+To be able to edit this wiki, make sure that:
+
+- ✅ You have a GitHub account.
+- ✅ You are logged in to GitHub.
+- ✅ You have been added as a contributor to this wiki.
 
 ## Edit Page
 
