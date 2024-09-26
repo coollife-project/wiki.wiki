@@ -60,7 +60,7 @@ This approach not only provides insights into the direct impacts of cooling tech
     <td><small>Automated shading</small></td>
   </tr>
   <tr>
-    <td><small>Window Treatment</small></td>
+    <td><small>Shading Technology</small></td>
     <td><small>Internal Venetian Blind</small></td>
     <td><small>Highly reflective inner screen</small></td>
     <td><small>External Venetian Blind</small></td>
