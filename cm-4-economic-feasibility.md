@@ -101,18 +101,6 @@ This approach not only provides insights into the direct impacts of cooling tech
   - Break down of total investment in active and passive measures (scenario vs. Baseline)
   - Comparison of levelized cost of cooling (Passive - Euros per MWh of saved useful energy demand; Active - Euros per MWh of supplied useful energy demand)
 
-
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## Sections
-
-**[Go To Top](#top)**
-
-Write your content here
-
 ## How To Cite
 
 **[Go To Top](#top)**
