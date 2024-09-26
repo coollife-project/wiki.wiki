@@ -85,6 +85,9 @@ This approach not only provides insights into the direct impacts of cooling tech
   </tr>
 </table>
 
+  - Active measure diffusion: The parameter indicates the rate of diffusion of cooling technologies. Scenarios can be developed based on different rates of diffusion of the technology. 
+  - Active measure efficiency: This parameter indicates the SEER values of the individual supply technology, allowing the user to define the development of cooling technologies.
+
 **[Go To Top](#top)**
 
 Write your content here
