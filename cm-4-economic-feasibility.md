@@ -44,6 +44,7 @@ This approach not only provides insights into the direct impacts of cooling tech
 ## Input and Output
 ### Input layers and parameters
 - Parameter
+  - Assessment type
 
 **[Go To Top](#top)**
 
