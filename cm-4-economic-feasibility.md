@@ -44,7 +44,15 @@ This approach not only provides insights into the direct impacts of cooling tech
 ## Input and Output
 ### Input layers and parameters
 - Parameter
-  - Assessment type
+  - Assessment type: The user can perform the assessment either on a national level or a building level. The national level covers the overall cooling sector of the selected country, whereas the building level provides financial indicators to a homeowner regarding investment in space cooling measures and technologies.
+  - Passive measure efficiency: Based on literature and existing market shares of different passive cooling measures, options on pre-defined passive measures packages at different levels of efficiency can be selected. Future possibility of user-defined packages is foreseen.  
+| Category                                  | Baseline                       | Moderate                                  | High                                       |
+|-------------------------------------------|--------------------------------|-------------------------------------------|--------------------------------------------|
+| Shading                                   | No additional shading          | Manual shading                            | Automated shading                          |
+| Window Treatment                          | Internal Venetian Blind        | Highly reflective inner screen            | External Venetian Blind                    |
+| Window Glazing                            | Single glazing window          | Double glazing low emissivity window      | Solar controlled window glazing            |
+| Night Ventilation                         | No night ventilation           | Low level of night ventilation            | High level of night ventilation            |
+| Indoor Temperature                        | Average indoor temperature     | Indoor temperature increase by 2°C        | Indoor temperature increased by 4°C        |
 
 **[Go To Top](#top)**
 
