@@ -43,6 +43,8 @@ This approach not only provides insights into the direct impacts of cooling tech
 
 ## Input and Output
 ### Input layers and parameters
+- Layers
+  - The calculation module works on a national level NUTS 0. The user needs to select the region where the analysis is to be performed. In case of an error regarding the size of the region, the user can select a sub-region (e.g. NUTS1) within the same country, which will still give results on the national level. The user needs to avoid selecting multiple regions at the same time.
 - Parameter
   - Assessment type: The user can perform the assessment either on a national level or a building level. The national level covers the overall cooling sector of the selected country, whereas the building level provides financial indicators to a homeowner regarding investment in space cooling measures and technologies.
   - Passive measure efficiency: Based on literature and existing market shares of different passive cooling measures, options on pre-defined passive measures packages at different levels of efficiency can be selected. The future possibility of user-defined packages is foreseen.  
@@ -85,8 +87,9 @@ This approach not only provides insights into the direct impacts of cooling tech
   </tr>
 </table>
 
-  - Active measure diffusion: The parameter indicates the rate of diffusion of cooling technologies. Scenarios can be developed based on different rates of diffusion of the technology. 
-  - Active measure efficiency: This parameter indicates the SEER values of the individual supply technology, allowing the user to define the development of cooling technologies.
+   - Active measure diffusion: The parameter indicates the rate of diffusion of cooling technologies. Scenarios can be developed based on different rates of diffusion of the technology. 
+   - Active measure efficiency: This parameter indicates the SEER values of the individual supply technology, allowing the user to define the development of cooling technologies.
+
 
 **[Go To Top](#top)**
 
