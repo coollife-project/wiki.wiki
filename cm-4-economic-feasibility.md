@@ -91,15 +91,15 @@ This approach not only provides insights into the direct impacts of cooling tech
    - Active measure efficiency: This parameter indicates the SEER values of the individual supply technology, allowing the user to define the development of cooling technologies.
 ### Output Parameters:
 - Parameters
- - Total Final Energy demand from the scenario
- - Useful Energy saving potential from the selected scenario in the year 2050
- - Percentage Final Energy demand savings
- - Description of the Scenario
+  - Total Final Energy demand from the scenario
+  - Useful Energy saving potential from the selected scenario in the year 2050
+  - Percentage Final Energy demand savings
+  - Description of the Scenario
 - Charts
- - Total Useful Energy demand of the scenario vs. Baseline for years 2030,2040 and 2050 
- - Total Final Energy demand of the scenario vs. Baseline for years 2030,2040 and 2050
- - Break down of total investment in active and passive measures (scenario vs. Baseline)
- - Comparison of levelized cost of cooling (Passive - Euros per MWh of saved useful energy demand; Active - Euros per MWh of supplied useful energy demand)
+  - Total Useful Energy demand of the scenario vs. Baseline for years 2030,2040 and 2050 
+  - Total Final Energy demand of the scenario vs. Baseline for years 2030,2040 and 2050
+  - Break down of total investment in active and passive measures (scenario vs. Baseline)
+  - Comparison of levelized cost of cooling (Passive - Euros per MWh of saved useful energy demand; Active - Euros per MWh of supplied useful energy demand)
 
 
 
