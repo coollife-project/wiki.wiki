@@ -26,18 +26,26 @@ Information for legislative and standard values are displayed as indicators. Cus
 Additionally, preferred indoor temperatures in summer for residential buildings, where available, are displayed in the Charts tab. The current version of the tool includes these values for Germany, France, Spain and Hungary, aligned with the availability results from representative surveys.
 
 ### Behavioural interventions
-Behavioural interventions collected and presented in the D3.2 deliverable are presented also in the indicator list. The user has the possibility to filter the interventions based on type of behaviour, the type of building or the type of intervention. Additionally, the users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest. 
+Behavioural interventions collected and presented in the D3.2 deliverable are presented also in the indicator list. The user has the possibility to filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select *'All'* to disregard that filtering option. Additionally, the users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest. 
 
-The type of behaviour explains what behaviour was targetted to be changed with the intervention. This can be selected from the following list:
+The *type of behaviour* explains what behaviour was targetted of the intervention. This can be selected from the following list:
 - thermostat setpoints,
 - shading and lighting,
 - adaptation,
 - electricity-powered space cooling appliances,
-- electricity use'
-- space use.
+- electricity use
+- space use.  
 
-The building type can be selected from:
--
+The *building type* can be selected from:
+- residential
+- office
+- public
+- educational
+- unspecified non-residential
+- unspecified.
+These categories have been aligned with the available case studies. 
+
+
 
 ## Sources
 
