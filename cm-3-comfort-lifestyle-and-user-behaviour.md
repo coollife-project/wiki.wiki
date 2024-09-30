@@ -60,10 +60,13 @@ The displayed data contains a more detailed description of the intervention, det
 ## Sources
 
 **[Go To Top](#top)**
-Laura Hurtado-Verazaín, Adrienn Gelesz, Adrienne Csizmady Henriett Szabó, Zoltán Ferencz, Anikó Vincze, Lea Kőszeghy, Nicolas Caballero, András Reith: D3.1 Knowledgebase for occupant-centric space cooling
-Section:
-4.5. Differences in space cooling-related comfort requirements
 
+Laura Hurtado-Verazaín, Adrienn Gelesz, Adrienne Csizmady Henriett Szabó, Zoltán Ferencz, Anikó Vincze, Lea Kőszeghy, Nicolas Caballero, András Reith: D3.1 Knowledgebase for occupant-centric space cooling, section 4.5. Differences in space cooling-related comfort requirements
+
+Adrienn Gelesz, András Reith, Henriett Szabó, Laura Hurtado-Verazaín,
+Lukas Kranzl, Bruno Duplessis, Nicolas Caballero, Simon Pezzutto: D3.2. ANALYSIS OF BEHAVIORAL INTERVENTIONS ACROSS EUROPE
+
+D4.1 - *under finalization*
 
 ## How To Cite
 
