@@ -38,21 +38,21 @@ The *type of behaviour* explains what behaviour was targetted of the interventio
 - electricity use
 - space use.  
 
-The *building type* can be selected from:
+The *building type* categories have been aligned with the available case studies, and can be selected from:
 - residential
 - office
 - public
 - educational
 - unspecified non-residential
 - unspecified.
-These categories have been aligned with the available case studies. 
 
-The *intervention type* can be selected from:
+
+The *intervention type* categories have been aligned with the literature review done within the project, and can be selected from:
 - feedback and information,
 - monetary incentives,
 - nudges,
 - policy.
-These categories have been aligned with the literature review done within the project. 
+
 
 Based on the selected combination, information regarding the successful interventions will be displayed on the indicator tab. 
 The displayed data contains a more detailed description of the intervention, details on the results of the behavioural change, the geographical context of the case studies and a link to the scientific publication of the case study results.
