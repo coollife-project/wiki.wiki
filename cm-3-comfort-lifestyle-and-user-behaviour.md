@@ -15,11 +15,24 @@ The calculation module provides the following types of information:
 
 The CM is available on multiple scales. The user can select one or more territorial areas from the map using the selection tool. The calculation module is available on the NUTS0 - NUTS3 levels. 
 
-## Sections
+## Inputs and outputs
 
 **[Go To Top](#top)**
+### Thermal expectations
 
-Write your content here
+Thermal expectations on the national level were collected and summarized during the CoolLIFE project, published in deliverables D3.1 and D3.2 and D4.1.
+Information for legislative and standard values are displayed as indicators. Custom indicators are displayed for each country, aligned with the country specific legislative environment, for example, legislative setpoints values for areas with space cooling, or overheating limits for specific building types. Indicator values are stored and retrieved from the database on NUTS0 level.
+
+Additionally, preferred indoor temperatures in summer for residential buildings, where available, are displayed in the Charts tab. The current version of the tool includes these values for Germany, France, Spain and Hungary, aligned with the availability results from representative surveys.
+
+
+## Sources
+
+**[Go To Top](#top)**
+Laura Hurtado-Verazaín, Adrienn Gelesz, Adrienne Csizmady Henriett Szabó, Zoltán Ferencz, Anikó Vincze, Lea Kőszeghy, Nicolas Caballero, András Reith: D3.1 Knowledgebase for occupant-centric space cooling
+Section:
+4.5. Differences in space cooling-related comfort requirements
+
 
 ## How To Cite
 
