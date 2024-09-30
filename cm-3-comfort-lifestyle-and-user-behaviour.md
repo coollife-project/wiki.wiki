@@ -6,7 +6,9 @@ title: "CM 3: Comfort, Lifestyle, And User Behaviour"
 
 **[Go To Top](#top)**
 
-This calculation module provides information for the user on thermal comfort expectations, lifestyle and user behaviour actions that influence space cooling demand within the buildings through the different member states od the EU27 area. 
+This calculation module provides information for the user on typical summer thermal comfort requirements and expectations, typical lifestyle and user behavioural patterns that influence space cooling demand within the buildings through the different member states of the EU27 area. 
+Additionally, active behavioural SC interventions and adaptive routine practices that have proven to be successful in reducing SC demand in Europe and globally are displayed. 
+
 The calculation module provides the following types of information:
 - summer thermal comfort expectations of the building occupants, demonstrated through legislative and standard based setpoints or overheating limits, 
 - summer thermal comfort expectations reported in empirical studies, 
@@ -45,7 +47,15 @@ The *building type* can be selected from:
 - unspecified.
 These categories have been aligned with the available case studies. 
 
+The *intervention type* can be selected from:
+- feedback and information,
+- monetary incentives,
+- nudges,
+- policy.
+These categories have been aligned with the literature review done within the project. 
 
+Based on the selected combination, information regarding the successful interventions will be displayed on the indicator tab. 
+The displayed data contains a more detailed description of the intervention, details on the results of the behavioural change, the geographical context of the case studies and a link to the scientific publication of the case study results.
 
 ## Sources
 
