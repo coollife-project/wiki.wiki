@@ -40,6 +40,12 @@ The methodology rigorously accounts for the potential energy savings achievable 
 
 This approach not only provides insights into the direct impacts of cooling technologies but also highlights their broader implications for energy efficiency and social well-being within the EU-27 context.
 
+### Economic Parameters 
+  - Active CAPEX: The investment in new technology for each year is annualized over its lifetime.
+
+  - Active OPEX
+  - Passive CAPEX
+
 
 ## Input and Output
 ### Input layers and parameters
