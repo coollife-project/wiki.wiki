@@ -2,7 +2,7 @@
 title: "Access To Calculation Modules"
 ---
 
-## Introduction
+## General functionalities & structure
 
 **[Go To Top](#top)**
 
