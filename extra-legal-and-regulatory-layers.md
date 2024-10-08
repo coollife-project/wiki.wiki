@@ -3,6 +3,13 @@ title: "Extra: Legal And Regulatory Layers"
 ---
 
 ## Introduction
+This module provides access to policy-relevant data collected within the scope of the CoolLIFE project. The users can search for information relevant to their geographical area (e.g., national or regional building regulations and SC-related provisions) for given types of SC solutions.
+
+## Input and Output
+### Input layers
+- The user selects on the map the region whose data is required. This can be done for all NUTS regions. 
+Note: If you receive an AREA SELECTION WARNING, we recommend choosing a lower NUTS level within the same country. This warning usually occurs when the selected area is too large. Opting for smaller regions within the country should resolve the issue, as the data you access are on a national level. 
+
 
 **[Go To Top](#top)**
 
