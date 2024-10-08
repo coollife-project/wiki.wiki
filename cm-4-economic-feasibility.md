@@ -107,6 +107,18 @@ This approach not only provides insights into the direct impacts of cooling tech
   - Break down of total investment in active and passive measures (scenario vs. Baseline)
   - Comparison of levelized cost of cooling (Passive - Euros per MWh of saved useful energy demand; Active - Euros per MWh of supplied useful energy demand)
 
+## Sample Run
+Here, the sample run of the calculation module for Austria is performed on a national level. 
+1. Area type selection: Select the NUTS0 on the top right area selection option.
+2. Region Selection option: Select the NUTS0 region Austria
+3. Go to the calculation module tab and select the CM-Economic Feasibility
+4. Now, we provide the input parameters to the CM. Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
+- Select the Assessment Tyoe as National as we are performing a National level assessment. The results from the CM could be an input to the National Comprehensive Assessment Report.
+- Select the passive measure efficiency. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in Austria up to 2050. The underlying assumptions and passive measure combination details are in the method section above.
+- Select Difussion Rates of Active Measures. Choose 'Moderate Efficiency'. This means we are assessing a scenario where there is a moderate increase in the diffusion of technology until 2050. The underlying assumptions and rates of active measure uptakes are available in the method section above.
+- Select Active Measure Efficiency. Choose 'High Efficiency'. This means we are assessing a scenario where there is considerable improvement in the efficiency of the active cooling technology. The underlying assumptions and rates of active measure efficiency imprvements are available in the method section above.
+
+
 ## How To Cite
 
 **[Go To Top](#top)**
