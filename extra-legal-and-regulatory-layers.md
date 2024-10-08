@@ -11,12 +11,15 @@ This module provides access to policy-relevant data collected within the scope o
 
 Note: If you receive an AREA SELECTION WARNING, we recommend choosing a lower NUTS level within the same country. This warning usually occurs when the selected area is too large. Opting for smaller regions within the country should resolve the issue, as the data you access are on a national level. 
 
+### Output indicators and layers
+- Running the CM generates a summary of the country's regulations, categorized by key policy elements.
+- If the user needs more detailed data, the Calculation Module (CM) can also generate an additional layer in the layer tab. This layer can be downloaded as a zip file, which includes a country-specific Excel file. 
+
+Note: The data collection process is ongoing, and data on more countries will become available once the comprehensive assessments of member states are published.
 
 **[Go To Top](#top)**
 
-Write your content here
-
-## Sections
+## Structure of the Datasets
 
 **[Go To Top](#top)**
 
