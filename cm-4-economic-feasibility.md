@@ -121,6 +121,7 @@ Here, the sample run of the calculation module for Austria is performed on a nat
    - Lifetime of the technology and measures can be adjusted, based on literature and average value define this as 10 years for this example
 5. Run the CM
 6. Example Results:
+ - Indicators
    - Baseline SEER: Based on literature the current SEER value for Austria. Future scenarios are based on this
    - Base year Useful energy demand for Base Scenario: This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
    - 2050 Useful energy demand for Base Scenario: This is the projected 2050 demand for the base scenario.
