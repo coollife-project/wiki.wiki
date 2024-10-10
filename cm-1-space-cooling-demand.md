@@ -3,7 +3,9 @@ title: "CM 1: Space Cooling Demand"
 ---
 
 ## Introduction
-This CM allows visualization of space cooling demand for the whole territory of the EU27 on a resolution of 100 x 100 m for the base year as well as for scenarios up to 2050. It is based on the data based on building stock distribution and climate data. With the CM the user will be able to visualize and scale up demand to identify cold spots in cities which could be priorities of cooling planning. 
+This CM allows visualization of space cooling demand for the whole territory of the EU27 on a resolution of 100 x 100 m for the base year as well as for scenarios up to 2050. It is based on the data based on building stock distribution and climate data. With the CM, the user will be able to visualize and scale up demand to identify cold spots in cities, which could be priorities of cooling planning. 
+
+This module scales the default layer with a given factor. Often cold demands are reported in an aggregated manner in energy balances. Using this calculation module, it is possible to use the spatial distribution of cold demand density maps to disaggregate such values. This is done by scaling the default cool density maps up or to reach the desired value. The calculation module provides a new raster by scaling a raster density map by a user-chosen factor. It generates a new raster by multiplying each cell of the input raster by the given factor.
 
 **[Go To Top](#top)**
 
