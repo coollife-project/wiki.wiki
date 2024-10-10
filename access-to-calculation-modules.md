@@ -25,5 +25,5 @@ The picture below shows the structure of a calculation module
 cm_structure_png
 
 ## List of Calculation Modules
-Below you see the currently available modules. In the lower part, the stand-alone calculation modules are listed. Each one has a link to his dedicated wiki page or separate wiki and to his repository, as they are not an integral part of the Hotmaps Toolbox.
+Below you see the currently available modules. In the lower part, the stand-alone calculation modules are listed. Each one has a link to his dedicated wiki page or separate wiki and to his repository, as they are not an integral part of the CoolLIFE Toolbox.
 
