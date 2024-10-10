@@ -6,8 +6,8 @@ title: "Layers"
 By pressing this Ribon a sidebar with different available layers is shown on the left.
 
 The following layers can be found and visualized:
-<gif>
+*gif_here*
 
-<image>
+*image_here*
 
 **[Go To Top](#top)**
