@@ -2,40 +2,25 @@
 title: "User Account Functionalities (layer Upload, Export, Etc.)"
 ---
 
-## Introduction
+## Connect
+Here you can:
+- Create an account
+- Log-in into your account to save your progress
+- Or reset your password if you forget it
 
-**[Go To Top](#top)**
+### Login
+After [registering](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#register) and activating your account you should be able to login with your email and password (see [Fig.4](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig4) below).
 
-Write your content here
+*Fig.4.: Login Form*
 
-## Sections
+### Register
 
-**[Go To Top](#top)**
+Here you can create an account for the CoolLIFE website. After submitting the [form](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig5) you will receive an email for activating your account. With your account, you will be able to save your progress.
 
-Write your content here
+*Fig.5.: Registration Form*
 
-## How To Cite
+### Recover
 
-**[Go To Top](#top)**
+If you ever forget your password you can recover it under this menu (see [Fig.6.](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig6) below). Please be aware of setting a new password afterward.
 
-Write your content here
-
-## Authors And Reviewers
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## License
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## Acknowledgement
-
-**[Go To Top](#top)**
-
-Write your content here
-
-**[Go To Top](#top)**
+*Fig.6.: Recover Form*
