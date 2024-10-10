@@ -1,41 +1,29 @@
 ---
 title: "Access To Calculation Modules"
 ---
+## Introduction
+In the following chapter, we will describe how to access a calculation module
 
-## General functionalities & structure
+Steps to access a calculation module
 
-**[Go To Top](#top)**
+*cm_access.gif*
 
-Write your content here
+Steps:
 
-## Sections
+1. Define a territorial scale
+2. Select a region
+3. Enable the Layer Section
+4. Go to the Calculation Modules Tab
+5. Access your desired module
+6. Define the parameters, give a name to the run and run the module
+7. results are shown in the results bar and in the map
+cm_access.png
 
-**[Go To Top](#top)**
+## Structure of a calculation module
+The picture below shows the structure of a calculation module
 
-Write your content here
+cm_structure_png
 
-## How To Cite
+## List of Calculation Modules
+Below you see the currently available modules. In the lower part, the stand-alone calculation modules are listed. Each one has a link to his dedicated wiki page or separate wiki and to his repository, as they are not an integral part of the Hotmaps Toolbox.
 
-**[Go To Top](#top)**
-
-Write your content here
-
-## Authors And Reviewers
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## License
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## Acknowledgement
-
-**[Go To Top](#top)**
-
-Write your content here
-
-**[Go To Top](#top)**
