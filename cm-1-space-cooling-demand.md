@@ -18,19 +18,22 @@ The input parameters and layers, as well as output layers and parameters, are as
    - if the multiplication factor is > 1, the output raster is greater than the input.
    - if the multiplication factor is < 1, the output raster is smaller than the input.
 - The layer to be scaled:
-   - Heat or Cool density map in raster format (*.tif): It is possible to scale personal heat and cool density maps up or down as well.
+   - Cool density map in raster format (*.tif): It is possible to scale personal heat and cool density maps up or down as well.
 
 ### Output layers and parameters are:
 - An output raster (*.tif), corresponding to the input scaled by the multiplication factor.
 
-
-Write your content here
-
-## Sections
+## Method
+Each cell's value of the input raster is multiplied by the multiplication factor.
 
 **[Go To Top](#top)**
 
-Write your content here
+## Sample Run
+Here, the calculation module is run for the case study of Vienna, Austria. First, use the "Go To Place" bar to navigate to Vienna and select the city. Click on the "Layers" button to open the "Layers" window and then click on the "CALCULATION MODULE" tab. In the list of calculation modules, select "CM - Space Cooling Demand".
+
+Once you are in the CM, select the value by the amount you want to scale up or down in the Multiplication Factor input. By default, the scaling factor is 1. Press "RUN CM". Once the calculation is completed, the scaled-up demand density map will be visible on the map, and the newly calculated demand will be available in the result section. If you want to download this layer, go to the "Layers" tab, scroll to the bottom under the "Calculation module" section, and you will find the layer generated from the CM run as "Layers of Cold_density"
+
+**[Go To Top](#top)**
 
 ## How To Cite
 
