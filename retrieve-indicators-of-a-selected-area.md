@@ -2,40 +2,8 @@
 title: "Retrieve Indicators Of A Selected Area"
 ---
 
-## Introduction
+When the user loads a layer or runs a calculation module, the results appear on the right side of the screen in the results section. The results consist of two parts: Indicators and Charts. The indicators illustrate the quantitative values, whereas different charts depending on the CMs can be seen.
 
-**[Go To Top](#top)**
+*Figure_indicator
+*Figure_chart
 
-Write your content here
-
-## Sections
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## How To Cite
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## Authors And Reviewers
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## License
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## Acknowledgement
-
-**[Go To Top](#top)**
-
-Write your content here
-
-**[Go To Top](#top)**
