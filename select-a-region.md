@@ -2,40 +2,21 @@
 title: "Select A Region"
 ---
 
-## Introduction
+## Selection of tiles and working region
 
+### Selection of tiles
+You can choose the territorial scale that you want to analyze (NUTS regions or hectare level) and set the tile of the map
+
+<maping_gif>
+
+There are the following configurations possible
+
+<maping_gif>
+
+1. Zoom in and Zoom out the map
+2. Show the NUTS boundaries to select specific NUTS regions or use hectare to customize your [selection](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_selection-tools)
+3. Use OpenStreetMap tile or Satelite tile
 **[Go To Top](#top)**
 
-Write your content here
-
-## Sections
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## How To Cite
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## Authors And Reviewers
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## License
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## Acknowledgement
-
-**[Go To Top](#top)**
-
-Write your content here
-
-**[Go To Top](#top)**
+### Selection of working region
+Once the working tiles are selected, the map is displayed in showing spatial division in terms of the selected tiles. The user can select the region of interest. 
