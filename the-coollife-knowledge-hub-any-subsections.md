@@ -6,7 +6,7 @@ title: "The CoolLIFE Knowledge Hub (any Subsections?)"
 
 Once the toolbox is opened, the disclaiming page is shown. Besides the disclaimer message, additional information regarding supported browsers, the objectives of the CoolLIFE project, the link to the CoolLIFE project website and the data repositories is provided.
 
-# Fig. 1 Short introduction to CoolLIFE toolbox
+* Fig. 1 Short introduction to CoolLIFE toolbox *
 
 **[Go To Top](#top)**
 
