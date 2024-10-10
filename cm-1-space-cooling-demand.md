@@ -9,6 +9,21 @@ This module scales the default layer with a given factor. Often cold demands are
 
 **[Go To Top](#top)**
 
+## Inputs and Outputs
+The input parameters and layers, as well as output layers and parameters, are as follows.
+
+### Input layers and parameters are:
+
+- Multiplication factor [-]: a real value between 0 and 1000
+   - if the multiplication factor is > 1, the output raster is greater than the input.
+   - if the multiplication factor is < 1, the output raster is smaller than the input.
+- The layer to be scaled:
+   - Heat or Cool density map in raster format (*.tif): It is possible to scale personal heat and cool density maps up or down as well.
+
+### Output layers and parameters are:
+- An output raster (*.tif), corresponding to the input scaled by the multiplication factor.
+
+
 Write your content here
 
 ## Sections
