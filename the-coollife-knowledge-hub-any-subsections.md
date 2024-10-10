@@ -56,6 +56,56 @@ If you ever forget your password you can recover it under this menu (see [Fig.6.
 You can zoom to a specified region by typing its name (see animation below)
 
 ## Layers Ribon
+By pressing this Ribon a sidebar with different available layers is shown on the left.
+
+Following layers can be found and visualized:
+
+**[Go To Top](#top)**
+
+## Tools Ribon
+
+By Pressing this Ribon the selection tools will appear at the left of your screen.
+
+<selection_tools_gif>
+The figure below shows the appearance of the tools:
+
+<selection_tools.png>
+
+1. Tool for the selection of regions
+2. Create a custom square region
+3. Create a custom circle region
+4. Create a custom polygon region
+5. Upload a GeoJSON object to use a custom area selection
+
+A. shows how many regions you selected
+B. shows the overall surface of the smallest rectangule that can cover the selected area
+C. shows the scale you selected from right toolbar
+
+a. button for loading the results of your selected region and selected layers
+b. button for deleting a selected region
+
+## Show Results
+**[Go To Top](#top)**
+Depending on the layers and region you selected results for your configuration are shown in a sidebar at the right of your screen
+
+<results.png>
+
+## Feedback
+Do you have any suggestions on how to improve the tool? Have you noticed any errors? Please let us know! By giving us feedback you can help us improve the toolbox!
+
+Tiles
+You can choose the territorial scale that you want to analyze (NUTS regions or hectare level) and set the tile of the map
+
+<maping_gif>
+
+There are following configurations possible
+
+<maping_gif>
+
+1. Zoom in and Zoom out the map
+2. Show the NUTS boundaries to select specific NUTS regions or use hectare to customize your [selection](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_selection-tools)
+3. Use OpenStreetMap tile or Satelite tile
+**[Go To Top](#top)**
 
 [Layers:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_layers) show the layer sidebar,
 - [Selection Tools:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_selection-tools) enable or disable the selection tools,
@@ -64,7 +114,7 @@ You can zoom to a specified region by typing its name (see animation below)
 - [Save Session:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_save-session) you can save selected layers and zoom level and recall them later one,
 - [Save Session Folder:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_save-session-folder) where you can see the list of all saved sessions.
 
-**[Go To Top](#top)**
+
 
 Write your content here
 
