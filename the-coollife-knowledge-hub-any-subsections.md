@@ -18,18 +18,49 @@ Here you can spot at first glance 3 parts of the user interface:
 
 1. [a toolbar to the top left](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar),
 the map itself,
-2. Calculation module ribon
-3. Layers ribon
-4. Tools ribon
+2. Layers ribon
+3. Tools ribon
+4. Calculation module ribon
 5. [some tools for changing the style of the map](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#tiles).
 
 ## Upper Toolbar
-- [Connect:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_connect) register and login into the web application in order to save your work,
+- Link to the CoolLIFE website
 - [Go To Place:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_go-to-place) zoom in to a specific region by typing the name,
-- [Layers:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_layers) show the layer sidebar,
+- [Feedback:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_feedback) give us feedback regarding the tool
+- [Connect:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_connect) register and login into the web application in order to save your work
+
+## Connect
+Here you can:
+- Create an account
+- Log-in into your account to save your progress
+- Or reset your password if you forget it
+
+### Login
+After [registering](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#register) and activating your account you should be able to login with your email and password (see [Fig.4](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig4) below).
+
+*Fig.4.: Login Form*
+
+### Register
+
+Here you can create an account for the CoolLIFE website. After submitting the [form](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig5) you will receive an email for activating your account. With your account, you will be able to save your progress.
+
+*Fig.5.: Registration Form*
+
+### Recover
+
+If you ever forget your password you can recover it under this menu (see [Fig.6.](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig6) below). Please be aware of setting a new password afterward.
+
+*Fig.6.: Recover Form*
+
+### Go To Place
+You can zoom to a specified region by typing its name (see animation below)
+
+## Layers Ribon
+
+[Layers:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_layers) show the layer sidebar,
 - [Selection Tools:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_selection-tools) enable or disable the selection tools,
 - [Show Result:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_show-result) show the result sidebar of your selected regions,
-- [Feedback:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_feedback) give us feedback regarding the tool,
+
 - [Save Session:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_save-session) you can save selected layers and zoom level and recall them later one,
 - [Save Session Folder:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_save-session-folder) where you can see the list of all saved sessions.
 
