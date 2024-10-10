@@ -98,19 +98,6 @@ Depending on the layers and region you selected results for your configuration a
 ## Feedback
 Do you have any suggestions on how to improve the tool? Have you noticed any errors? Please let us know! By giving us feedback you can help us improve the toolbox!
 
-Tiles
-You can choose the territorial scale that you want to analyze (NUTS regions or hectare level) and set the tile of the map
-
-<maping_gif>
-
-There are following configurations possible
-
-<maping_gif>
-
-1. Zoom in and Zoom out the map
-2. Show the NUTS boundaries to select specific NUTS regions or use hectare to customize your [selection](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_selection-tools)
-3. Use OpenStreetMap tile or Satelite tile
-**[Go To Top](#top)**
 
 [Layers:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_layers) show the layer sidebar,
 - [Selection Tools:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_selection-tools) enable or disable the selection tools,
