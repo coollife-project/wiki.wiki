@@ -12,7 +12,7 @@ Developed by top European research institutions in collaboration with city admin
 **[Go To Top](#top)**
 
 
-## Introduction
+## Accessing the toolbox
 
 Once the toolbox is opened, the disclaiming page is shown. Besides the disclaimer message, additional information regarding supported browsers, the objectives of the CoolLIFE project, the link to the CoolLIFE project website and the data repositories is provided.
 
