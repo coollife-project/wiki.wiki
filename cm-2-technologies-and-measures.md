@@ -48,7 +48,7 @@ _No measure:_ the buildings' occupants take no action to reduce the cooling need
 
 _Low adoption:_ the buildings' occupant moderatly use a mix of measures to reduce the cooling needs. 40% of occupants use systematically windows opening strategies for reducing the cooling needs and 20% among us also use both fans and shading.
 
-_High adoption:_the buildings' occupant widely use a mix of measures to reduce the cooling needs. 80% of occupants use systematically windows opening strategies for reducing the cooling needs and 40% among us also use both fans and shading.
+_High adoption:_ the buildings' occupant widely use a mix of measures to reduce the cooling needs. 80% of occupants use systematically windows opening strategies for reducing the cooling needs and 40% among us also use both fans and shading.
 
 > Default value: _no measure_
 
