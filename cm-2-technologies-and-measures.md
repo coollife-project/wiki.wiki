@@ -19,27 +19,42 @@ Finally, the user can also access the cooling capacity that is needed to supply 
 ### Inputs layers
 The calculation module relies on the 3 following layers:
 
-* Cooling degree days: this layer shows the Cooling Degree Days for the reference period 2002-2012 in EU28 on hectare (ha) level.
+* _Cooling degree days_, showing the Cooling Degree Days for the reference period 2002-2012 in EU28 on hectare (ha) level.
 
 > Information on the layer can be found here - https://gitlab.com/hotmaps/climate/CDD_ha_curr/blob/master/README.md
 
-* Gross floor area residential: this layer shows the residential gross floor area in EU28 on hectare (ha) level.
+* _Gross floor area residential_, showing the residential gross floor area in EU28 on hectare (ha) level.
 
 > Information on the layer can be found here: https://gitlab.com/hotmaps/gfa_res_curr_density/blob/master/README.md
 
-* Gross floor area non-residential: this layer shows the residential gross floor area in EU28 on hectare (ha) level.
+* _Gross floor area non-residential_, showing the residential gross floor area in EU28 on hectare (ha) level.
 
 > Information on the layer can be found here: https://gitlab.com/hotmaps/gfa_nonres_curr_density/blob/master/README.md
 
 ### User inputs
-The user shall also give the following inputs:
-* Building sector selection
+The user shall also give the following inputs (defauts value are also suggested):
+* _Building sector selection_, indicates the building sector selected in the current calculation. There are 3 options: residential, non-residential and both sectors
+> Default value: _residential_
 
-It indicates the building sector which is considered in the current calculation. There 3 options: residential, non-residential and both sectors
+* _Space cooling diffusion rate_, indicates the share (in %) of the cooled area among the total floor area of the selected sector
+> Default value: _7,5 %_ in the residential sector and _23,5 %_ in the non-residential sector (average values of cooled area in EU27) 
 
-* Space cooling diffusion rate
-* Average SEER of SC technologies
-* Measures uptake scenario 
+* _Average SEER of SC technologies_, indicates the average (in installed capacity) performance of the stock of space cooling technologies. 
+> Default value: _4,7_ in the residential sector and _4,4_ in the non-residential sector (average values of cooled area in EU27) 
+
+* _Measures uptake scenario_, represents the level of adoption by the buildings' occupants of measures that reduce the space cooling needs.
+
+_No measure:_ the buildings occupants take no action to reduce the cooling needs
+
+_Low adoption:_ 
+
+_High adoption:_
+
+> Default value: _no measure_
+
+
+
+ 
 
 ### Outputs
 Write your content here
