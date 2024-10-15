@@ -10,10 +10,16 @@ This calculation module provides information on the energy consumption of the te
 The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors.
 Finally, the user can also access the cooling capacity that is needed to supply the considered cooling needs.
 
-## Sections
+## Inputs and outputs
 
 **[Go To Top](#top)**
 
+### Inputs layers
+Write your content here
+
+### User inputs
+
+### Outputs
 Write your content here
 
 ## How To Cite
