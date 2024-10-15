@@ -6,7 +6,9 @@ title: "CM 2: Technologies And Measures"
 
 **[Go To Top](#top)**
 
-Write your content here
+This calculation module provides information on the energy consumption of the technologies that are installed to supply the cooling needs in EU-27 area. The information is available for either the residential or non-residential sector (or both simultaneously).
+The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors.
+Finally, the user can also access the cooling capacity that is needed to supply the considered cooling needs.
 
 ## Sections
 
