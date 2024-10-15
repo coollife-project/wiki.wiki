@@ -44,11 +44,11 @@ The user shall also give the following inputs (defauts value are also suggested)
 
 * _Measures uptake scenario_, represents the level of adoption by the buildings' occupants of measures that reduce the space cooling needs.
 
-_No measure:_ the buildings occupants take no action to reduce the cooling needs
+_No measure:_ the buildings' occupants take no action to reduce the cooling needs
 
-_Low adoption:_ 
+_Low adoption:_ the buildings' occupant moderatly use a mix of measures to reduce the cooling needs. 40% of occupants use systematically windows opening strategies for reducing the cooling needs and 20% among us also use both fans and shading.
 
-_High adoption:_
+_High adoption:_the buildings' occupant widely use a mix of measures to reduce the cooling needs. 80% of occupants use systematically windows opening strategies for reducing the cooling needs and 40% among us also use both fans and shading.
 
 > Default value: _no measure_
 
