@@ -7,7 +7,7 @@ title: "CM 2: Technologies And Measures"
 **[Go To Top](#top)**
 
 This calculation module provides information on the energy consumption of the technologies that are installed to supply the cooling needs in EU-27 area. The information is available for either the residential or non-residential sector (or both simultaneously). 
-The residential sector is comprises single family houses, multifamiliy houses and appartment blocks. The non-residential sector comprises buildings of offices, trade, education, health, hotels and restaurants sectors as well as other non-residential buildings.
+The residential sector comprises single family houses, multifamily houses and appartment blocks. The non-residential sector comprises buildings of offices, trades, education, health, hotels and restaurants sectors as well as other non-residential buildings.
 
 The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors.
 Finally, the user can also access the cooling capacity that is needed to supply the considered cooling needs.
