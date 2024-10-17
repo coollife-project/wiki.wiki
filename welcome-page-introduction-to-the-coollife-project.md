@@ -18,12 +18,12 @@ The CoolLIFE Toolbox was developed by leading research institutions across Europ
 ## CoolLIFE WIKI
 The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE toolbox and Knowledge HUb. It consists of the following main parts:
 
-Data sets,
-General toolbox functionalities,
-Calculation modules,
-How to apply the CoolLIFE Tool (Guidelines)
-Calculation Modules,
-Learning Centre.
+  1. Data sets,
+  2. General toolbox functionalities,
+  3. Calculation modules,
+  4. How to apply the CoolLIFE Tool (Guidelines)
+  5. Calculation Modules,
+  6. Learning Centre.
 These sections are accessible in all Wiki pages in the sidebar.
 
 The Data sets section provides information about Hotmaps data set repositories as well as methodologies for gathering these data sets.
