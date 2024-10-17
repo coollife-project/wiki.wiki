@@ -14,9 +14,23 @@ With the application of the tool the user will be able to i.) map the SC demand 
 The CoolLIFE Toolbox was developed by leading research institutions across Europe together with city administrations. Go on the website by clicking [HERE]<<<add link>>> and discover your city’s climate-neutral energy future.
 **[Go To Top](#top)**
 
-Write your content here
 
-## Sections
+## CoolLIFE WIKI
+The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE toolbox and Knowledge HUb. It consists of the following main parts:
+
+Data sets,
+General toolbox functionalities,
+Calculation modules,
+How to apply the CoolLIFE Tool (Guidelines)
+Calculation Modules,
+Learning Centre.
+These sections are accessible in all Wiki pages in the sidebar.
+
+The Data sets section provides information about Hotmaps data set repositories as well as methodologies for gathering these data sets.
+
+The General tool functionalities and structure section guides the user through the interface of the toolbox. The section covers all general aspects of the toolbox, which are related to the user experience, e.g. navigating through different parts of the toolbox, layer selection, retrieving indicators, data upload and export functionalities etc.
+
+The Calculation Modules section provides an in-depth explanation of concepts and methodologies behind the calculation modules. Besides the explanation of the methodology, the provided examples and test runs for each calculation module help the user to obtain an understanding of input parameters and output results. Some calculation modules are integrated into the toolbox, while others are stand-alone.
 
 **[Go To Top](#top)**
 
