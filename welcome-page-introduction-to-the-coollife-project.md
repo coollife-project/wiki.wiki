@@ -26,27 +26,25 @@ The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE t
   6. Learning Centre.
 These sections are accessible in all Wiki pages in the sidebar.
 
-The Data sets section provides information about Hotmaps data set repositories as well as methodologies for gathering these data sets.
+The Data sets section provides information about CoolLIFE data set repositories as well as methodologies for gathering these data sets.
 
 The General tool functionalities and structure section guides the user through the interface of the toolbox. The section covers all general aspects of the toolbox, which are related to the user experience, e.g. navigating through different parts of the toolbox, layer selection, retrieving indicators, data upload and export functionalities etc.
 
-The Calculation Modules section provides an in-depth explanation of concepts and methodologies behind the calculation modules. Besides the explanation of the methodology, the provided examples and test runs for each calculation module help the user to obtain an understanding of input parameters and output results. Some calculation modules are integrated into the toolbox, while others are stand-alone.
+The 'How to apply CoolLIFE Tool' provides use Cases for different target groups and guideline to perform cooling analyses and planning (Comprehensive Assessments, NECPs, local strategies)
+
+The Calculation Modules section provides an in-depth explanation of concepts and methodologies behind the calculation modules. Besides the explanation of the methodology, the provided examples and test runs for each calculation module help the user to obtain an understanding of input parameters and output results. 
 
 **[Go To Top](#top)**
-
-Write your content here
 
 ## How To Cite
 
 **[Go To Top](#top)**
 
-Write your content here
 
 ## Authors And Reviewers
 
 **[Go To Top](#top)**
 
-Write your content here
 
 ## License
 
