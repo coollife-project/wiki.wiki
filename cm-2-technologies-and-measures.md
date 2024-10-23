@@ -19,15 +19,15 @@ Finally, the user can also access the cooling capacity that is needed to supply 
 ### Inputs layers
 The calculation module relies on the 3 following layers:
 
-* _Cooling degree days_, showing the Cooling Degree Days for the reference period 2002-2012 in EU28 on hectare (ha) level.
+* _Cooling degree days_, showing the Cooling Degree Days for the reference period 2002-2012 in EU28 on hectare (ha) level (noticed `CDD`)
 
 > Information on the layer can be found here - https://gitlab.com/hotmaps/climate/CDD_ha_curr/blob/master/README.md
 
-* _Gross floor area residential_, showing the residential gross floor area in EU28 on hectare (ha) level.
+* _Gross floor area residential_, showing the residential gross floor area in EU28 on hectare (ha) level. `res_area`
 
 > Information on the layer can be found here: https://gitlab.com/hotmaps/gfa_res_curr_density/blob/master/README.md
 
-* _Gross floor area non-residential_, showing the residential gross floor area in EU28 on hectare (ha) level.
+* _Gross floor area non-residential_, showing the residential gross floor area in EU28 on hectare (ha) level. `non_res_area`
 
 > Information on the layer can be found here: https://gitlab.com/hotmaps/gfa_nonres_curr_density/blob/master/README.md
 
@@ -40,7 +40,7 @@ The user shall also give the following inputs (defauts value are also suggested)
 > Default value: _7,5 %_ in the residential sector and _23,5 %_ in the non-residential sector (average values of cooled area in EU27) 
 
 * _Average SEER of SC technologies [-]_, indicates the average (in installed capacity) performance of the stock of space cooling technologies. 
-> Default value: _4,7_ in the residential sector and _4,4_ in the non-residential sector (average values of cooled area in EU27) 
+> Default value: _4,7_ in the residential sector and _4,4_ in the non-residential sector (average values of installed cooling capacities in EU27) 
 
 * _Measures uptake scenario_, represents the level of adoption by the buildings' occupants of measures that reduce the space cooling needs.
 
@@ -54,8 +54,9 @@ _High adoption:_ the buildings' occupants widely use a mix of measures to reduce
 
 ### Outputs
 The calculation module shows the following indicators:
-* _Residential_ or _non-residential cooled area_ [m2]:
-* _Cooling demand_ [MWh/year]:
+* _Residential_ or _non-residential cooled area_ [m2]: gives the residential and/or non-residential sectors area which is equipped with space cooling technologies.
+`cooling`
+* _Cooling demand_ [MWh/year]: 
 * _Cooling demand with measures_ [MWh/year]:
 * _Space cooling final energy consumption_ [MWh/year]:
 * _Cooling capacity_ [MW]:
