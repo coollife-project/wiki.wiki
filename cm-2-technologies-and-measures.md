@@ -12,7 +12,7 @@ The residential sector comprises single family houses, multifamily houses and ap
 The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors.
 Finally, the user can also access the cooling capacity that is needed to supply the considered cooling needs.
 
-## Inputs and outputs
+## Inputs
 
 **[Go To Top](#top)**
 
@@ -53,7 +53,7 @@ The user shall also give the following inputs (defauts value are also suggested)
 
 > Default value: _no measure_
 
-### Outputs
+## Outputs
 The calculation module shows the following indicators:
 
 **_Residential_ or _non-residential cooled area_ [m2]**: gives the residential and/or non-residential sectors area which is equipped with space cooling technologies.
