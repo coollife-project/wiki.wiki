@@ -32,34 +32,41 @@ The calculation module relies on the 3 following layers:
 > Information on the layer can be found here: https://gitlab.com/hotmaps/gfa_nonres_curr_density/blob/master/README.md
 
 ### User inputs
-The user shall also give the following inputs (defauts value are also suggested):
-* _Building sector selection_, indicates the building sector selected in the current calculation. There are 3 options: residential, non-residential and both sectors
+The user shall also give the following inputs (defauts value are also suggested).
+
+**_Building sector selection_**, indicates the building sector selected in the current calculation. There are 3 options: residential, non-residential and both sectors
 > Default value: _residential_
 
-* _Space cooling diffusion rate [%]_, indicates the share (in %) of the cooled area among the total floor area of the selected sector
+**_Space cooling diffusion rate [%]_**, indicates the share (in %) of the cooled area among the total floor area of the selected sector
 > Default value: _7,5 %_ in the residential sector and _23,5 %_ in the non-residential sector (average values of cooled area in EU27) 
 
-* _Average SEER of SC technologies [-]_, indicates the average (in installed capacity) performance of the stock of space cooling technologies. 
+**_Average SEER of SC technologies [-]_**, indicates the average (in installed capacity) performance of the stock of space cooling technologies. 
 > Default value: _4,7_ in the residential sector and _4,4_ in the non-residential sector (average values of installed cooling capacities in EU27) 
 
-* _Measures uptake scenario_, represents the level of adoption by the buildings' occupants of measures that reduce the space cooling needs.
+**_Measures uptake scenario_**, represents the level of adoption by the buildings' occupants of measures that reduce the space cooling needs.
 
-_No measure:_ the buildings' occupants take no action to reduce the cooling needs
+* _No measure:_ the buildings' occupants take no action to reduce the cooling needs
 
-_Low adoption:_ the buildings' occupants moderatly use a mix of measures to reduce the cooling needs. 40% of occupants use systematically windows opening strategies for reducing the cooling needs and 20% among us also use both fans and shading.
+* _Low adoption:_ the buildings' occupants moderatly use a mix of measures to reduce the cooling needs. 40% of occupants use systematically windows opening strategies for reducing the cooling needs and 20% among us also use both fans and shading.
 
-_High adoption:_ the buildings' occupants widely use a mix of measures to reduce the cooling needs. 80% of occupants use systematically windows opening strategies for reducing the cooling needs and 40% among us also use both fans and shading.
+* _High adoption:_ the buildings' occupants widely use a mix of measures to reduce the cooling needs. 80% of occupants use systematically windows opening strategies for reducing the cooling needs and 40% among us also use both fans and shading.
 
 > Default value: _no measure_
 
 ### Outputs
 The calculation module shows the following indicators:
-* _Residential_ or _non-residential cooled area_ [m2]: gives the residential and/or non-residential sectors area which is equipped with space cooling technologies.
-* _Cooling demand_ [MWh/year]: gives the cooling demand of the selected cooled area (ie. of the residential and/or non-residential cooled area). The specific cooling demands for both sectors depend on the average value of CDD in the selected area and are derived from [Dittmann, 2017]
-* _Cooling demand with measures_ [MWh/year]: gives the cooling demand reduced by the impact of measures implemented by the occupants. The above cooling demand is reduced by two factors (for each measure) : the adoption rate and the efficiency of the measures which are extracted from [Duplessis, 2023]
-* _Space cooling final energy consumption_ [MWh/year]: gives the electricity consumption of the space cooling technologies. In the current release of CoolLIFE tool, this output is based on an average SEER of SC technologies stock at EU27 scale [Dittmann, 2017]
-* _Cooling capacity_ [MW]: gives the cooling capacity installed in the selected cooled area. The specific cooling capacities for both sectors depend on the average value of CDD in the selected area and are derived from [Dittmann, 2017]
-* _Cooling power capacity_ [MW]: based on the cooling capacity, the power capacity of the installed SC technologies is based on an average SEER of SC technologies stock at EU27 scale [Dittmann, 2017]
+
+**_Residential_ or _non-residential cooled area_ [m2]**: gives the residential and/or non-residential sectors area which is equipped with space cooling technologies.
+
+**_Cooling demand_ [MWh/year]**: gives the cooling demand of the selected cooled area (ie. of the residential and/or non-residential cooled area). The specific cooling demands for both sectors depend on the average value of CDD in the selected area and are derived from [Dittmann, 2017]
+
+**_Cooling demand with measures_ [MWh/year]**: gives the cooling demand reduced by the impact of measures implemented by the occupants. The above cooling demand is reduced by two factors (for each measure) : the adoption rate and the efficiency of the measures which are extracted from [Duplessis, 2023]
+
+**_Space cooling final energy consumption_ [MWh/year]**: gives the electricity consumption of the space cooling technologies. In the current release of CoolLIFE tool, this output is based on an average SEER of SC technologies stock at EU27 scale [Dittmann, 2017]
+
+**_Cooling capacity_ [MW]**: gives the cooling capacity installed in the selected cooled area. The specific cooling capacities for both sectors depend on the average value of CDD in the selected area and are derived from [Dittmann, 2017]
+
+**_Cooling power capacity_ [MW]**: based on the cooling capacity, the power capacity of the installed SC technologies is based on an average SEER of SC technologies stock at EU27 scale [Dittmann, 2017]
 
 
 ## References
