@@ -4,17 +4,15 @@ title: "CM 2: Technologies And Measures"
 
 ## Introduction
 
-**[Go To Top](#top)**
-
 This calculation module provides information on the energy consumption of the technologies that are installed to supply the cooling needs in EU-27 area. The information is available for either the residential or non-residential sector (or both simultaneously). 
 The residential sector comprises single family houses, multifamily houses and appartment blocks. The non-residential sector comprises buildings of offices, trades, education, health, hotels and restaurants sectors as well as other non-residential buildings.
 
 The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors.
 Finally, the user can also access the cooling capacity that is needed to supply the considered cooling needs.
 
-## Inputs
-
 **[Go To Top](#top)**
+
+## Inputs
 
 ### Inputs layers
 The calculation module relies on the 3 following layers:
@@ -53,6 +51,9 @@ The user shall also give the following inputs (defauts value are also suggested)
 
 > Default value: _no measure_
 
+
+**[Go To Top](#top)**
+
 ## Outputs
 The calculation module shows the following indicators:
 
@@ -69,9 +70,9 @@ The calculation module shows the following indicators:
 **_Cooling power capacity_ [MW]**: based on the cooling capacity, the power capacity of the installed SC technologies is based on an average SEER of SC technologies stock at EU27 scale [Dittmann, 2017]
 
 
-## References
-
 **[Go To Top](#top)**
+
+## References
 
 [Dittmann, 2017] _Space Cooling Technology in Europe: Technology Data and Demand Modelling - HRE Deliverable 3.2_, Florian Dittmann, Philippe Rivière, Pascal Stabat, Heat Roadmap Europe project, 2017
 
@@ -79,17 +80,24 @@ The calculation module shows the following indicators:
 Demand - CoolLIFE project, 2023
 
 
+**[Go To Top](#top)**
+
 ## How To Cite
 
 **[Go To Top](#top)**
 
-Write your content here
 
 ## Authors And Reviewers
 
+### Authors
+Bruno Duplessis - ARMINES / Mines Paris - PSL University
+
+### Reviewers
+
+
 **[Go To Top](#top)**
  
-Write your content here
+
 
 ## License
 
