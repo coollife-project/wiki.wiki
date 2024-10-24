@@ -3,7 +3,7 @@ title: "Extra: Legal And Regulatory Layers"
 ---
 
 ## Introduction
-This module provides access to policy-relevant data collected within the scope of the CoolLIFE project. The users can search for information relevant to their geographical area (e.g., national or regional building regulations and SC-related provisions) for given types of SC solutions.
+This module provides access to policy-relevant data collected within the scope of the CoolLIFE project. The users can search for information about the current EU policy framework and national legislation, planning and strategies relevant to sustainable space cooling solutions.
 
 ## Input and Output
 ### Input layers
