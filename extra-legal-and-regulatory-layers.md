@@ -48,7 +48,15 @@ If you are interested in getting all information at once with more details, you 
 National background and strategy
 Governance
 Links with Adaptation
-
+EU planning processes
+National planning processes
+How space cooling is addressed in the building regulations
+Main provisions relevant to space cooling needs or summer comfort
+Main provisions relevant to the use of space cooling
+EU regulations and provisions
+National implementation
+Overview of public schemes
+Overview of private schemes
 
 
 - If the user needs more detailed data, the Calculation Module (CM) can also generate an additional layer in the layer tab to download the country file. This layer can be downloaded as a zip file, which includes a country-specific Excel file. 
