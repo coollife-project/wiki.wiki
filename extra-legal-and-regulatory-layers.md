@@ -43,7 +43,7 @@ If you are interested in getting all information at once with more details, you 
 
 
 ### Output indicators and layers
-
+**[Go To Top](#top)**
 
 - Running the CM generates a **summary on background and policies** in the selected country, structured **according to "Indicators of Interest"**:
 
@@ -90,15 +90,20 @@ The structure of the country files is described below.
 
 Note: The data collection process is ongoing, and data on more countries will become available soon (see list of countries available at the beginning of this page).
 
-**[Go To Top](#top)**
+
 
 ## Structure of the Datasets
 
+**[Go To Top](#top)**
+
 ### National background and strategy
+
 
 ### Governance
 
+
 ### Links with Adaptation
+
 
 ### EU planning processes
 
@@ -120,15 +125,20 @@ Note: The data collection process is ongoing, and data on more countries will be
 
 
 
-**[Go To Top](#top)**
-
-Write your content here
 
 ## Structure of the country files (attachment to download)
 
 **[Go To Top](#top)**
 
-Write your content here
+This Excel file gathers information available in the Member State's reporting to the European Commission about strategies, policies and regulations relevant to sustainable space cooling, and a focus on the national building regulations and financing schemes (public and private).
+
+It includes the following spreadsheets:
+- [**Summary**] provides an overview of the main information from all sources reviewed
+- [**draftNECPupdate**] provides the information identified in the draft update of National Energy Climate Plan (2023)
+- [**CA2020**] provides the information identified in the Comprehensive Assessment for heating and cooling (2020 version)
+- [**BuildingRegulation**] provides the information identified in the national building regulations
+- [**Public Schemes**] and [**Private Schemes**] provide two lists of financing schemes that promote energy efficiency in buildings and/or efficient space cooling systems
+- [**Adaptation**] provides the information identified in the National Adaptation Strategy and/or National Adaptation Plan
 
 
 ## How To Cite
@@ -153,6 +163,21 @@ Write your content here
 
 **[Go To Top](#top)**
 
-Write your content here
+The dataset and country files were reviewed and compiled by Jean-Sébastien Broc (IEECP), and computed by Aadit Malla (TU Wien).
+
+Data about financing schemes (public and private) has been prepared by Giulia Conforto (E-THINK) and reviewed by CoolLIFE partners.
+
+Data about adaptation has been prepared by Indriyani Liongo (IEECP).
+
+The other data has been collected on a country-per-country basis:
+* Austria: Aadit Malla (TU Wien)
+* Croatia: Petra Pomper (IEECP)
+* France: Bruno Dupessis (ARMINES / MinesParistech) and Jean-Sébastien Broc (IEECP)
+* Germany: Giulia Conforto (E-THINK)
+* Greece: Vassilis Stavrakas and Dimitris Athanasiou (IEECP)
+* Hungary: Adrienn Gelesz (ABUD)
+* Italy: Dario Bottino (EURAC)
+* Spain: Jean-Sébastien Broc (IEECP)
+
 
 **[Go To Top](#top)**
