@@ -44,6 +44,7 @@ If you are interested in getting all information at once with more details, you 
 
 ### Output indicators and layers
 
+
 - Running the CM generates a **summary on background and policies** in the selected country, structured **according to "Indicators of Interest"**:
 
 National background and strategy
@@ -73,11 +74,15 @@ Overview of private schemes
 
 
 - If the user needs more detailed data or all data at once, the Calculation Module (CM) can also generate an additional layer in the layer tab to **download the country file**. 
+
 **Step 1**: the user goes in "Layers" in the menu on the bottom left.
+
 **Step 2**: either use the search box and enter "policy", or scroll down the layers until "Calculation Module".
 Then you should see the blue-ticked box for the "POLICY - EXCEL - TABLE"
+
 **Step 3**: click on the cloud icon to download the file 
 (you can see "Download CM result" when passing your mouse over the cloud icon).
+
 **Step 4**: when unzipping the file on your disk, you will obtain a series of 5 files.
 The country file is the first file (Excel format, with ".xlsx" extension).
 The structure of the country files is described below.
