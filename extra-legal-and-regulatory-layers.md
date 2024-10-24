@@ -5,6 +5,9 @@ title: "Extra: Legal And Regulatory Layers"
 ## Introduction
 This module provides access to policy-relevant data collected within the scope of the CoolLIFE project. The users can search for information about the current EU policy framework and national legislation, planning and strategies relevant to sustainable space cooling solutions.
 
+The module summarizes information available in EU legislation, as well as in Member State's reporting to the European Commission about strategies, policies and regulations relevant to sustainable space cooling, complemented by targeted searches on national building regulations and financing schemes (public and private).
+
+
 ## Input and Output
 ### Input layers
 - The user selects on the map the region whose data is required. This can be done for all NUTS regions. 
