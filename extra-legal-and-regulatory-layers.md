@@ -11,6 +11,7 @@ By now, information is included for the following EU Member States: Austria, Cro
 More countries will be added in the coming weeks.
 
 ## Input and Output
+
 ### Input layers
 
 **Step 1**: The user **selects on the map the region** whose data is required. This can be done for all NUTS regions.
@@ -42,8 +43,15 @@ If you are interested in getting all information at once with more details, you 
 
 
 ### Output indicators and layers
-- Running the CM generates a summary of the country's regulations, categorized by key policy elements.
-- If the user needs more detailed data, the Calculation Module (CM) can also generate an additional layer in the layer tab. This layer can be downloaded as a zip file, which includes a country-specific Excel file. 
+
+- Running the CM generates a **summary on background and policies** in the selected country, structured **according to "Indicators of Interest"**:
+National background and strategy
+Governance
+Links with Adaptation
+
+
+
+- If the user needs more detailed data, the Calculation Module (CM) can also generate an additional layer in the layer tab to download the country file. This layer can be downloaded as a zip file, which includes a country-specific Excel file. 
 
 Note: The data collection process is ongoing, and data on more countries will become available once the comprehensive assessments of member states are published.
 
@@ -54,6 +62,13 @@ Note: The data collection process is ongoing, and data on more countries will be
 **[Go To Top](#top)**
 
 Write your content here
+
+## Structure of the country files (attachment to download)
+
+**[Go To Top](#top)**
+
+Write your content here
+
 
 ## How To Cite
 
