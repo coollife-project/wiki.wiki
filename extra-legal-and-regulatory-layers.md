@@ -7,6 +7,8 @@ This module provides access to policy-relevant data collected within the scope o
 
 The module summarizes information available in EU legislation, as well as in Member State's reporting to the European Commission about strategies, policies and regulations relevant to sustainable space cooling, complemented by targeted searches on national building regulations and financing schemes (public and private).
 
+By now, information is included for the following EU Member States: Austria, Croatia, France, Germany, Greece, Hungary, Italy and Spain.
+More countries will be added in the coming weeks.
 
 ## Input and Output
 ### Input layers
