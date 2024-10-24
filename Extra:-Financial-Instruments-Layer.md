@@ -14,7 +14,7 @@ For private schemes, if a suitable instrument is not currently available, it is 
 
 ### Input
 
-The user selects on the map a region at the NUTS1 until LAU2 levels. The CM gets activated in the CM menu and the user can select it. The user then selects again the Country in the CM box, if the EU-level schemes should be included, and if the schemes should be filtered per public, private or all.
+The user selects on the map a region at the NUTS1 until LAU2 levels. The CM gets activated in the CM menu and the user can select it. The user then selects in the CM box if the EU-level schemes should be included, and if the schemes should be filtered per public, private or all.
 
 ### Output indicators and layers
 
