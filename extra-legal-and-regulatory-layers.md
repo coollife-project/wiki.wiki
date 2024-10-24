@@ -151,19 +151,7 @@ Write your content here
 
 **[Go To Top](#top)**
 
-Write your content here
-
-## License
-
-**[Go To Top](#top)**
-
-Write your content here
-
-## Acknowledgement
-
-**[Go To Top](#top)**
-
-The dataset and country files were reviewed and compiled by Jean-Sébastien Broc (IEECP), and computed by Aadit Malla (TU Wien).
+The dataset was compiled by Jean-Sébastien Broc (IEECP), and computed by Aadit Malla (TU Wien).
 
 Data about financing schemes (public and private) has been prepared by Giulia Conforto (E-THINK) and reviewed by CoolLIFE partners.
 
@@ -179,5 +167,15 @@ The other data has been collected on a country-per-country basis:
 * Italy: Dario Bottino (EURAC)
 * Spain: Jean-Sébastien Broc (IEECP)
 
+Quality Assurance was done by Jean-Sébastien Broc (IEECP).
+
+## License
 
 **[Go To Top](#top)**
+
+Write your content here
+
+## Acknowledgement
+
+**[Go To Top](#top)**
+
