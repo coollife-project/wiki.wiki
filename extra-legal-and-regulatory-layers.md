@@ -12,10 +12,23 @@ More countries will be added in the coming weeks.
 
 ## Input and Output
 ### Input layers
-- The user selects on the map the region whose data is required. This can be done for all NUTS regions.
+**Step 1**: The user **selects on the map the region** whose data is required. This can be done for all NUTS regions.
 
 Note: If you receive an AREA SELECTION WARNING, we recommend choosing a lower NUTS level within the same country. This warning usually occurs when the selected area is too large. Opting for smaller regions within the country should resolve the issue, as the data you access are on a national level.
+
 For this module, you can select NUTS1 (in "Selectable areas" on the top right), and then select any region in the country you are interested in.
+
+**Step 2**: The user **goes in "Calculation Modules"** in the menu on the bottom left.
+Then the user **selects "CM - Legal and Regulatory Layers"** under "Policy".
+
+**Step 3**: The user **selects the type of information** to be displayed in the tool.
+This is done in "INPUTS", by selecting the "Indicator of Interest"
+See below in the Structure of the Datasets the different indicators available.
+
+Note: "Import CM inputs" appears in the panel of this CM, as for any CM. However, for this CM, it is not needed and not possible for users to import their own data. 
+
+
+
 
 ### Output indicators and layers
 - Running the CM generates a summary of the country's regulations, categorized by key policy elements.
