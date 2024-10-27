@@ -14,6 +14,7 @@ The CoolLife Demand-side Management/Demand Response calculation module) provides
 
 Input:
 User location
+
 Output:
 Chart displaying typical summer day with business as usual (BAU) cooling demand, cooling demand with demand response, and the PV supply curve.
 
