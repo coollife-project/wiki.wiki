@@ -20,7 +20,7 @@ Write your content here
 
 **[Go To Top](#top)**
 
-Write your content here
+Author: Eric Wilczynski - Eurac Research
 
 ## License
 
