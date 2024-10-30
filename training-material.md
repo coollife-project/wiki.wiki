@@ -3,19 +3,19 @@ title: "Training Material"
 ---
 
 ## Introduction
-This page provides an overview of the training materials and events designed to support the capacity-building objectives of the CoolLIFE project. It offers a structured approach for learning how to use the CoolLIFE Tool and Knowledge Hub, along with the Calculation Modules (CMs), and guides users in managing sustainable space cooling. 
+This page provides an overview of the training materials and events designed to support the capacity-building objectives of the CoolLIFE project. It offers a structured approach for learning how to use the CoolLIFE Knowledge Hub nad Tool, along with the Calculation Modules (CMs), and guidelines to assist users in applying them to manage sustainable space cooling. 
 
 
 ## Training Material
 
 ### CoolLIFE Wiki
-The CoolLIFE Wiki is an online resource that provides detailed guidance on using the CoolLIFE Tool and Knowledge Hub. It is structured with contributions from each partner, offering information on data methodologies, functional insights, and guidelines for various target users.
+This Wiki is an online resource that provides detailed guidance on using the CoolLIFE Tool and Knowledge Hub. It is structured to offer information on data methodologies, instructions to use functionalities and guidelines for various use cases and target users.
 
 ### CoolLIFE User Manual
-The User Manual provides step-by-step instructions on using the CoolLIFE Tool and Knowledge Hub. It includes guidelines for integrating different CoolLIFE tools within toolchains, exercises for practical application, and best practices in sustainable space cooling management.
+The User Manual provides step-by-step instructions on using the CoolLIFE Tool and Knowledge Hub. It includes guidelines for applying the CoolLIFE Tool and Knowlege Hub in a toolchain, exercises for practical application, and best practices in sustainable space cooling management.
 
 ### CoolLIFE Tutorials
-The video tutorials introduce users to the main features of the CoolLIFE Tool and Knowledge Hub. Each tutorial focuses on one Calculation Module (CM) or key functionality, making it easy for users to get hands-on guidance for specific applications.
+A series of video tutorials introduce users to the main features of the CoolLIFE Tool and Knowledge Hub, Calculation Module (CM) and key functionality, making it easy for users to get hands-on guidance for specific applications.
 
 ### Training Recordings and Presentations
 Training events are supported by presentations, which are made available to users along with the recordings of training sessions. These resources serve as an accessible reference for future use.
@@ -26,12 +26,12 @@ Training events are supported by presentations, which are made available to user
 
 ### Types of Training
 CoolLIFE training events are designed with different time frames to suit various audiences and levels of detail:
-- **Short Training (10–20 minutes):** A brief introduction to the project, tools, and functionalities. Suitable for webinars and conferences.
-- **Long Training (60 minutes):** A more detailed walkthrough of each CM and functionality, applied to case studies or toolchains. Suitable for CoolLIFE events.
-- **In-depth Workshop (60–120 minutes):** A comprehensive workshop including practical exercises to apply CMs to real-case scenarios. Suitable for national stakeholder workshops.
+- **Short Training (10–20 minutes):** A brief introduction to the project, tools, and functionalities. Suitable for third-party webinars and conferences.
+- **Long Training (60 minutes):** A more detailed walkthrough of each CM and functionality, applied to case studies or toolchains. Suitable for CoolLIFE's events.
+- **In-depth Workshop (60–120 minutes):** A comprehensive workshop including practical exercises to apply CMs to real-case scenarios. Suitable for longer national stakeholder workshops.
 
 ### Calendar of CoolLIFE Training Events
-Below is the list of selected events, along with placeholders for recordings and presentation links:
+Below is the list of selected events, along with recordings and presentation links (when available):
 
 - **22nd August 2024** – DHC+ Summer School, Linz, Austria, 38 participants ([Recording](#) | [Presentation](#))
 - **17th September 2024** – Act!onHeat Webinar, Online, 28 participants ([Recording](#) | [Presentation](#))
@@ -49,31 +49,29 @@ Below is the list of selected events, along with placeholders for recordings and
 **[Go To Top](#top)**
 
 ## Feedback
-User feedback is essential for improving CoolLIFE training materials and events. Please share your thoughts and suggestions to help us make future training sessions more effective and tailored to your needs.
+User feedback is essential for improving CoolLIFE training materials and events. Feedback is collected at the end of each training event, and a the end of the training programme, we will summarize and share here the main conclusions drawn from all feedback collected.
 
 **[Go To Top](#top)**
 
 ## How To Cite
 
-**[Go To Top](#top)**
-
 Write your content here
+
+**[Go To Top](#top)**
 
 ## Authors And Reviewers
 
-**[Go To Top](#top)**
+Giulia Conforto, e-think energy research, October 2024
 
-Write your content here
+**[Go To Top](#top)**
 
 ## License
 
-**[Go To Top](#top)**
-
 Write your content here
 
-## Acknowledgement
-
 **[Go To Top](#top)**
+
+## Acknowledgement
 
 Write your content here
 
