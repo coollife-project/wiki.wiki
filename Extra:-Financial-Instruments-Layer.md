@@ -32,19 +32,17 @@ Write your content here
 
 ## Authors And Reviewers
 
-**[Go To Top](#top)**
+Giulia Conforto, e-think energy research, October 2024
 
-Write your content here
+**[Go To Top](#top)**
 
 ## License
 
-**[Go To Top](#top)**
-
 Write your content here
 
-## Acknowledgement
-
 **[Go To Top](#top)**
+
+## Acknowledgement
 
 Write your content here
 
