@@ -17,7 +17,7 @@ The User Manual provides step-by-step instructions on using the CoolLIFE Tool an
 ### CoolLIFE Tutorials
 The video tutorials introduce users to the main features of the CoolLIFE Tool and Knowledge Hub. Each tutorial focuses on one Calculation Module (CM) or key functionality, making it easy for users to get hands-on guidance for specific applications.
 
-### Recordings and Presentations
+### Training Recordings and Presentations
 Training events are supported by presentations, which are made available to users along with the recordings of training sessions. These resources serve as an accessible reference for future use.
 
 **[Go To Top](#top)**
@@ -29,8 +29,6 @@ CoolLIFE training events are designed with different time frames to suit various
 - **Short Training (10–20 minutes):** A brief introduction to the project, tools, and functionalities. Suitable for webinars and conferences.
 - **Long Training (60 minutes):** A more detailed walkthrough of each CM and functionality, applied to case studies or toolchains. Suitable for CoolLIFE events.
 - **In-depth Workshop (60–120 minutes):** A comprehensive workshop including practical exercises to apply CMs to real-case scenarios. Suitable for national stakeholder workshops.
-
-**[Go To Top](#top)**
 
 ### Calendar of CoolLIFE Training Events
 Below is the list of selected events, along with placeholders for recordings and presentation links:
