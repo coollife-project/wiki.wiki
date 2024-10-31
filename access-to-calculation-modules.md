@@ -7,6 +7,8 @@ In the following chapter, we will describe how to access a calculation module
 Steps to access a calculation module
 
 *cm_access.gif*
+![access_CMs_1](https://github.com/user-attachments/assets/40e0934f-5b85-443a-aab4-f1092e289fe0)
+
 
 Steps:
 
