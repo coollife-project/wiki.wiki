@@ -41,8 +41,11 @@ This page was written by Giulia Conforto, [e-think energy research](https://e-th
 ## License
 
 Copyright © 2024-2025: Giulia Conforto
+
 [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/)
+
 This work is licensed under a Creative Commons CC BY 4.0 International License.
+
 SPDX-License-Identifier: [CC-BY-4.0](https://spdx.org/licenses/CC-BY-4.0.html)
 
 **[Go To Top](#top)**
