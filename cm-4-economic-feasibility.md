@@ -132,11 +132,11 @@ Here, the sample run of the calculation module for Austria is performed on a nat
    - Chart 3: Comparison of levelized cost of cooling on useful energy demand of the two scenarios. In this example, it is obvious that the passive measures are more appealing, and hence, it could be argued to orient the policy framework toward promoting its uptake. 
 
 
-![CM4_1](https://github.com/user-attachments/assets/c2768556-24ee-4e0c-bc75-75e6fcf72594)
-![CM4_2](https://github.com/user-attachments/assets/89c99272-160b-4d82-af67-45afc3626f63)
-![CM4_3](https://github.com/user-attachments/assets/98c74f50-97c4-46f0-9892-dfb683e1690d)
+![CM4_1](https://github.com/user-attachments/assets/4c53a18e-8c7a-4400-9909-b1556adc113b)
+![CM4_2](https://github.com/user-attachments/assets/53c1996b-4715-4672-a301-c604dc1129cd)
 ![CM4_4](https://github.com/user-attachments/assets/eb28801a-6ac7-48aa-b145-3191629470bc)
 ![CM4_5](https://github.com/user-attachments/assets/7cc3bd2c-c43a-4701-85b3-55f485c44474)
+
 
 
 
