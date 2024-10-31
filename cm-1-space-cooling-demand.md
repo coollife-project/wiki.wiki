@@ -7,6 +7,12 @@ This CM allows visualization of space cooling demand for the whole territory of 
 
 This module scales the default layer with a given factor. Often cold demands are reported in an aggregated manner in energy balances. Using this calculation module, it is possible to use the spatial distribution of cold demand density maps to disaggregate such values. This is done by scaling the default cool density maps up or to reach the desired value. The calculation module provides a new raster by scaling a raster density map by a user-chosen factor. It generates a new raster by multiplying each cell of the input raster by the given factor.
 
+![CM1_sample_run1](https://github.com/user-attachments/assets/c68b616a-be29-41a3-a749-0d6f8723b94e)
+![CM1_sample_run2](https://github.com/user-attachments/assets/f89f4aad-003c-46ee-8e4c-7f6e0c4c90ea)
+![CM1_sample_run3](https://github.com/user-attachments/assets/95d44f1e-c2f3-468d-88ca-01b1c6082ac1)
+
+
+
 **[Go To Top](#top)**
 
 ## Inputs and Outputs
