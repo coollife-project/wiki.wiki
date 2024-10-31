@@ -169,13 +169,26 @@ The other data has been collected on a country-per-country basis:
 
 Quality Assurance was done by Jean-Sébastien Broc (IEECP).
 
+This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
+
 ## License
+Copyright © 2024-2025: Jean-Sébastien Broc
+
+Creative Commons Attribution 4.0 International License
+
+This work is licensed under a Creative Commons CC BY 4.0 International License.
+
+SPDX-License-Identifier: CC-BY-4.0
+
+License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 
 **[Go To Top](#top)**
 
-Write your content here
-
 ## Acknowledgement
+
+**[Go To Top](#top)**
+
+We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://www.hotmaps-project.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
 
 **[Go To Top](#top)**
 
