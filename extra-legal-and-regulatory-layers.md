@@ -86,6 +86,8 @@ Then you should see the blue-ticked box for the "POLICY - EXCEL - TABLE"
 **Step 3**: click on the cloud icon to download the file 
 (you can see "Download CM result" when passing your mouse over the cloud icon).
 
+![CM5_3](https://github.com/user-attachments/assets/0fd5f38c-a688-48bf-b578-a299a2f4d21b)
+
 **Step 4**: when unzipping the file on your disk, you will obtain a series of 5 files.
 The country file is the first file (Excel format, with ".xlsx" extension).
 The structure of the country files is described below.
