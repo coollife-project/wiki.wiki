@@ -71,10 +71,10 @@ You can zoom to a specified region by typing its name (see animation below)
 
 By Pressing this Ribon the selection tools will appear at the left of your screen.
 
-<selection_tools_gif>
 The figure below shows the appearance of the tools:
+![CoolLIFE_tools](https://github.com/user-attachments/assets/ecbb1f77-b887-4064-b45f-5ffd538ccf63)
 
-<selection_tools.png>
+
 
 1. Tool for the selection of regions
 2. Create a custom square region
@@ -82,12 +82,6 @@ The figure below shows the appearance of the tools:
 4. Create a custom polygon region
 5. Upload a GeoJSON object to use a custom area selection
 
-A. shows how many regions you selected
-B. shows the overall surface of the smallest rectangule that can cover the selected area
-C. shows the scale you selected from right toolbar
-
-a. button for loading the results of your selected region and selected layers
-b. button for deleting a selected region
 
 ## Show Results
 **[Go To Top](#top)**
