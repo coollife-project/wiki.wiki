@@ -12,26 +12,29 @@ The initial selection of resources focused on scientific papers, datasets, proje
 
 ## How To Cite
 
-**[Go To Top](#top)**
-
-Write your content here
+Eric Wilczynski, in CoolLIFE-Wiki, CoolLIFE Knowledge Hub
 
 ## Authors And Reviewers
 
 **[Go To Top](#top)**
+This page was written by Eric Wilczynski [EURAC Research](https://www.eurac.edu/en)
 
-Author: Eric Wilczynski - Eurac Research
+This page was reviewed by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
 
 ## License
 
-**[Go To Top](#top)**
+Copyright © 2024-2025: Eric Wilczynski
 
-Write your content here
+Creative Commons Attribution 4.0 International License
+
+This work is licensed under a Creative Commons CC BY 4.0 International License.
+
+SPDX-License-Identifier: CC-BY-4.0
+
+License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 
 ## Acknowledgement
 
-**[Go To Top](#top)**
-
-Write your content here
+We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://www.hotmaps-project.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
 
 **[Go To Top](#top)**
