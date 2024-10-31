@@ -53,26 +53,37 @@ User feedback is essential for improving CoolLIFE training materials and events.
 
 **[Go To Top](#top)**
 
+## Train the Trainer
+
+If you have attended a CoolLIFE training and you think it could benefit more users in your region or your network, in this section you can find some instructions to organize yourself a CoolLIFE training.
+
+**[Go To Top](#top)**
+
 ## How To Cite
 
-Write your content here.
+Giulia Conforto, in CoolLIFE-Wiki, Learning Center (October 2024)
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 
-Giulia Conforto, e-think energy research, October 2024
+This page was written by Giulia Conforto, [e-think energy research](https://e-think.ac.at/).
+
+☑ This page was reviewed by ......... [...](...).
 
 **[Go To Top](#top)**
 
 ## License
 
-Write your content here
+Copyright © 2024-2025: Giulia Conforto
+[Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/)
+This work is licensed under a Creative Commons CC BY 4.0 International License.
+SPDX-License-Identifier: [CC-BY-4.0](https://spdx.org/licenses/CC-BY-4.0.html)
 
 **[Go To Top](#top)**
 
 ## Acknowledgement
 
-Write your content here
+We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://www.hotmaps-project.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
 
 **[Go To Top](#top)**
