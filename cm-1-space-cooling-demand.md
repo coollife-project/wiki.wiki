@@ -48,6 +48,7 @@ Aadit Malla, Mostafa Fallahnejad, in Hotmaps-Wiki, CM Space Cooling Demand
 
 ## Authors And Reviewers
 This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
+
 This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
 
 **[Go To Top](#top)**
