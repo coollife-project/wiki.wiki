@@ -15,12 +15,14 @@ Developed by top European research institutions in collaboration with city admin
 ## Accessing the toolbox
 
 Once the toolbox is opened, the disclaiming page is shown. Besides the disclaimer message, additional information regarding supported browsers, the objectives of the CoolLIFE project, the link to the CoolLIFE project website and the data repositories is provided.
+![Disclaimer](https://github.com/user-attachments/assets/dde09e05-b617-4d3a-877f-8e0909b73871)
 
-*Fig. 1 Short introduction to CoolLIFE toolbox*
+
 
 The CoolLIFE GUI is a GIS-based interface. By closing the disclaiming page, the user sees the map of Europe. By default, the cold demand density map of EU-27 countries and NUTS 2 boundaries are depicted. In addition to these two maps, some tools and buttons can be seen in GUI. These tools are illustrated in the following figure.
 
-*Fig. 2 Initial Page*
+![initial_page](https://github.com/user-attachments/assets/7a0a62e2-a628-46d4-92d4-284a8628a31c)
+
 
 **[Go To Top](#top)**
 
@@ -31,6 +33,10 @@ Here you can spot at first glance 3 parts of the user interface:
 3. Tools ribon
 4. Calculation module ribon
 5. [some tools for changing the style of the map](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#tiles).
+6. Nuts Level Selection
+7. CoollIFE Project Page link
+8. Go to place. Search for a location
+9. Feedback buttoon
 
 ## Upper Toolbar
 - Link to the CoolLIFE website
