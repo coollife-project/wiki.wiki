@@ -42,28 +42,34 @@ Write your content here
 
 [4] Dallapiccola et al. (2022). A Simple Guide for Designing a Photovoltaic and Battery System Coupled with a Heat Pump Across Europe, WCPEC-8 ; Milan ; 26.9.2022 - 30.9.2022. https://doi.org/10.4229/wcpec-82022-5co.10.2
 
+
 ## How To Cite
-
+Eric Wilczynski, in CoolLIFE-Wiki, CM Demand response
 **[Go To Top](#top)**
-
-Write your content here
 
 ## Authors And Reviewers
+This page was written by Eric Wilczynskio [EURAC Research](https://www.eurac.edu/en)
 
+This page was reviewed by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
 **[Go To Top](#top)**
-
-Author: Eric Wilczynski - Eurac Research
 
 ## License
+Copyright © 2024-2025: Aadit Malla
+
+Creative Commons Attribution 4.0 International License
+
+This work is licensed under a Creative Commons CC BY 4.0 International License.
+
+SPDX-License-Identifier: CC-BY-4.0
+
+License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 
 **[Go To Top](#top)**
-
-CC BY 4.0
 
 ## Acknowledgement
 
 **[Go To Top](#top)**
 
-We would like to acknowledge the contribution of the LIFE21-CET-COOLING-CoolLIFE/101075405 in supporting the development of this calculation module.
+We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://www.hotmaps-project.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
 
 **[Go To Top](#top)**
