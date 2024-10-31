@@ -82,11 +82,6 @@ Demand - CoolLIFE project, 2023
 
 **[Go To Top](#top)**
 
-## Authors And Reviewers
-
-### Authors
-Bruno Duplessis - ARMINES / Mines Paris - PSL University
-
 ## How To Cite
 Bruno Duplessis in CoolLIFE-Wiki, CM Technologies and Measures
 
