@@ -71,6 +71,9 @@ If you are interested in getting all information at once with more details, you 
 
      - Overview of private schemes
 
+![CM5_1](https://github.com/user-attachments/assets/b513857c-486b-4080-bb98-43fb4edc0d4d)
+![CM5_2](https://github.com/user-attachments/assets/7db76045-5130-492d-9891-1a6aae59fffe)
+
 
 
 - If the user needs more detailed data or all data at once, the Calculation Module (CM) can also generate an additional layer in the layer tab to **download the country file**. 
