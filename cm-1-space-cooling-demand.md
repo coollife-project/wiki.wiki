@@ -42,7 +42,7 @@ Once you are in the CM, select the value by the amount you want to scale up or d
 **[Go To Top](#top)**
 
 ## How To Cite
-Aadit Malla, Mostafa Fallahnejad, in Hotmaps-Wiki, CM Space Cooling Demand
+Aadit Malla, Mostafa Fallahnejad, in CoolLIFE-Wiki, CM Space Cooling Demand
 
 **[Go To Top](#top)**
 
