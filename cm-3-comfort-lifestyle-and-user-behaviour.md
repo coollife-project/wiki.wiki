@@ -77,27 +77,34 @@ Lukas Kranzl, Bruno Duplessis, Nicolas Caballero, Simon Pezzutto: D3.2. Analysis
 D4.1 - *under finalization*
 
 ## How To Cite
+Adrienn Gelesz, in CoolLIFE-Wiki, CM Comfort lifestyle and user behaviour
 
 **[Go To Top](#top)**
-
-Write your content here
 
 ## Authors And Reviewers
+This page was written by Adrienn Gelesz ABUD
+
+This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
 
 **[Go To Top](#top)**
-
-Write your content here
 
 ## License
+Copyright © 2024-2025: Adrienn Gelesz
+
+Creative Commons Attribution 4.0 International License
+
+This work is licensed under a Creative Commons CC BY 4.0 International License.
+
+SPDX-License-Identifier: CC-BY-4.0
+
+License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 
 **[Go To Top](#top)**
-
-Write your content here
 
 ## Acknowledgement
 
 **[Go To Top](#top)**
 
-Write your content here
+We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://www.hotmaps-project.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
 
 **[Go To Top](#top)**
