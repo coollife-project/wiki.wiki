@@ -87,7 +87,8 @@ The figure below shows the appearance of the tools:
 **[Go To Top](#top)**
 Depending on the layers and region you selected results for your configuration are shown in a sidebar at the right of your screen
 
-<results.png>
+![CM1_sample_run2](https://github.com/user-attachments/assets/82ef53aa-ff07-480b-9f16-6a0d5fae37ea)
+
 
 ## Feedback
 Do you have any suggestions on how to improve the tool? Have you noticed any errors? Please let us know! By giving us feedback you can help us improve the toolbox!
