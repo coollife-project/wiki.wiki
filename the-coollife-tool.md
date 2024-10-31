@@ -26,8 +26,7 @@ The CoolLIFE GUI is a GIS-based interface. By closing the disclaiming page, the 
 
 Here you can spot at first glance 3 parts of the user interface:
 
-1. [a toolbar to the top left](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar),
-the map itself,
+1. the map itself,
 2. Layers ribon
 3. Tools ribon
 4. Calculation module ribon
