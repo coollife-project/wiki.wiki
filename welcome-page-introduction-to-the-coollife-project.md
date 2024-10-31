@@ -38,12 +38,10 @@ The Calculation Modules section provides an in-depth explanation of concepts and
 
 ## How To Cite
 
-**[Go To Top](#top)**
+
 Aadit Malla,in CoolLIFE-Wiki, CoolLIFE Platform Welcome page
 
 ## Authors And Reviewers
-
-**[Go To Top](#top)**
 
 This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
 
