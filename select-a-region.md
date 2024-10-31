@@ -7,11 +7,11 @@ title: "Select A Region"
 ### Selection of tiles
 You can choose the territorial scale that you want to analyze (NUTS regions or hectare level) and set the tile of the map
 
-<maping_gif>
-
 There are the following configurations possible
 
-<maping_gif>
+
+![select a region](https://github.com/user-attachments/assets/a4071b7b-6594-4291-bbbc-75c2adee1074)
+
 
 1. Zoom in and Zoom out the map
 2. Show the NUTS boundaries to select specific NUTS regions or use hectare to customize your [selection](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_selection-tools)
