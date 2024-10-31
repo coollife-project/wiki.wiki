@@ -32,7 +32,7 @@ Here you can spot at first glance 3 parts of the user interface:
 2. Layers ribon
 3. Tools ribon
 4. Calculation module ribon
-5. [some tools for changing the style of the map](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#tiles).
+5. some tools for changing the style of the map
 6. Nuts Level Selection
 7. CoollIFE Project Page link
 8. Go to place. Search for a location
@@ -51,21 +51,16 @@ Here you can:
 - Or reset your password if you forget it
 
 ### Login
-After [registering](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#register) and activating your account you should be able to login with your email and password (see [Fig.4](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig4) below).
-
-*Fig.4.: Login Form*
+After registering and activating your account, you should be able to log in with your email and password. The login options will be available in the CoolLIFE tool soon.
 
 ### Register
 
-Here you can create an account for the CoolLIFE website. After submitting the [form](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig5) you will receive an email for activating your account. With your account, you will be able to save your progress.
-
-*Fig.5.: Registration Form*
+Here you can create an account for the CoolLIFE website. After submitting the form you will receive an email for activating your account. With your account, you will be able to save your progress.
 
 ### Recover
 
-If you ever forget your password you can recover it under this menu (see [Fig.6.](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig6) below). Please be aware of setting a new password afterward.
+If you ever forget your password you can recover it under this menu. Please be aware of setting a new password afterward.
 
-*Fig.6.: Recover Form*
 
 ### Go To Place
 You can zoom to a specified region by typing its name (see animation below)
