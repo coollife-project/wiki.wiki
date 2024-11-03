@@ -8,7 +8,10 @@ title: "Guideline To Perform Cooling Analyses And Planning (Comprehensive Assess
 
 Write your content here
 
-## Sections
+## Comprehensive Assessment
+![comprehensive assessment](https://github.com/user-attachments/assets/fdb7e988-913f-4956-8aa7-c4279165f2b8)
+
+
 
 **[Go To Top](#top)**
 
