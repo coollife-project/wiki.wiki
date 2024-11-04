@@ -26,7 +26,7 @@ A fourth category, "Other", was also included in order to capture resources that
 
 **[Go To Top](#top)**
 
-Write your content here
+A metadata assessment of the selected sources was performed after collection. This assessment included an investigation into various metadata fields defined by according to DataCite and Schema.org guidelines in order to only collect data that follows FAIR data principles (findable, accessible interoperable, and reusable) -- those that do not have the required metadata are then excluded. The assessed metadata fields included: creators, object, year, link, methodology, content, origin, geographical extension, granularity, time references, access conditions, and terms of use.
 
 ## How To Cite
 
