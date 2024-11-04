@@ -8,7 +8,10 @@ The CoolLIFE Knowledge Hub is a database of quality-controlled resources related
 
 ## Method
 
-The initial selection of resources focused on scientific papers, datasets, project deliverables, and other (e.g. conference briefs) with a focus on EU-wide, or multinational European coverage. Publicly available CoolLIFE deliverables can also be found on the Knowledge Hub.
+The initial selection of resources focused on scientific papers, datasets, project deliverables, and other (e.g. conference briefs) with a focus on EU-wide, or multinational European coverage. Publicly available CoolLIFE deliverables can also be found on the Knowledge Hub. This collection was carried out through a scientific as well as a grey literature analysis.
+
+## Features
+Data and information sources made available on the CoolLIFE Knowledge Hub can be easily identifiable by a simple keyword search. Each resource page displays the most pertinent metadata. Finally, when available, data can be downloaded directly from the Knowledge Hub in widely used and reusable formats, such as Excel and CSV for datasets or PDF for reports.
 
 ## How To Cite
 
