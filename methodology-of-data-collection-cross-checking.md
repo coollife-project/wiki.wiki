@@ -6,7 +6,7 @@ title: "Methodology Of Data Collection + Cross-checking"
 
 **[Go To Top](#top)**
 
-Write your content here
+This page describes the methodology used to collect and cross check the initial resources collected for the CoolLIFE Knowledge Hub.
 
 ## Data collection
 
