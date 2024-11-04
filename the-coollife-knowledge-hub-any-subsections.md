@@ -4,7 +4,7 @@ title: "The CoolLIFE Knowledge Hub (any Subsections?)"
 
 ## Introduction
 
-The CoolLIFE Knowledge Hub is a database of resources related to cooling in Europe.
+The CoolLIFE Knowledge Hub is a database of quality-controlled resources related to cooling in Europe.
 
 ## Method
 
