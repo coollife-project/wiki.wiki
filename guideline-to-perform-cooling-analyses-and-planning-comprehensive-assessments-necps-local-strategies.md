@@ -47,6 +47,11 @@ In the subsequent phase of the assessment, the user can focus on the cooling ene
 | Average indoor temperature of cooled building areas | 24°C | 26°C | 28°C |
 
 
+| Scenario Dimension | Name | Range of Scenario Design |
+|--------------------|------|---------------------------|
+| Market Penetration of Active Cooling | High-Moderate-Low | High Market Penetration: +10% by 2050 compared to "moderate"<br>Moderate Market Penetration: 2% increase by 2050<br>Low Market Penetration: No increase in market penetration compared to the base year |
+| Annual Utilization Rate of Active Cooling | High-Moderate-Low | High Annual Utilization Rate: Average annual performance factors increase by a value of 6 by 2050.<br>Moderate Annual Utilization Rate: Average annual performance factors increase by a value of 3 by 2050.<br>Low Annual Utilization Rate: No increase in annual performance factors compared to the base year |
+
 **[Go To Top](#top)**
 
 Write your content here
