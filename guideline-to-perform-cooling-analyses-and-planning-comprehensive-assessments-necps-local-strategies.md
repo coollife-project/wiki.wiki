@@ -34,21 +34,7 @@ For the distribution of the building stock, in the predefined scearios,  the bui
 In the subsequent phase of the assessment, the user can focus on the cooling energy demand (final energy demand), which indicates the actual energy consumption after the implementation of active cooling technologies. The user can select from a range of different rates of technological development and a mix of active technologies. In the course of this, it is assumed that technological progress leads to improved performance figures. For each of the resulting scenarios, electricity requirements and economic key figures are determined by the tool. This allows the user to compare, evaluate, and interpret these scenarios. 
 
 
-Pre-defined scenario assumptions theoretical cooling requirement:
-| Parameter | Baseline | Moderate Efficiency (Manual Systems) | High Efficiency (Radiation-Controlled Systems) |
-|-----------|---------------|-----------------------------------------------|----------------------------------------------------------|
-| Activation of sun protection systems (South) | 0.66 | 0.67 | 0.79 |
-| Activation of sun protection systems (East-West) | 0.24 | 0.36 | 0.7 |
-| Activation of sun protection systems (North) | 0 | 0 | 0 |
-| Proportion of shading devices on window surfaces (South) | 0.5 | 0.5 | 0.8 |
-| Proportion of shading devices on window surfaces (East-West) | 0.33 | 0.33 | 0.5 |
-| Proportion of shading devices on window surfaces (North) | 0 | 0 | 0 |
-| Reduction factor z for movable sun protection systems | 1 | 0.8 | 0.24 |
-| g-value | 0.65 (2-pane glazing/Single glazing) | 0.35 (3-pane thermal insulation glazing) | 0.25 (Solar control glazing) |
-| Night ventilation (Air exchange rate during night ventilation) | Baseline | Baseline * 1.5 | Baseline * 2.0 |
-| Average indoor temperature of cooled building areas | 24°C | 26°C | 28°C |
-
-
+Pre-defined scenario assumptions theoretical cooling requirement with region-specific values:
 | Parameter | Region | Baseline | Moderate Efficiency (Manual Systems) | High Efficiency (Radiation-Controlled Systems) |
 |-----------|--------|----------|-----|------|
 |  Activation of sun protection systems (South) | Category Mediterranean | 0.66 | 0.67 | 0.88 |
