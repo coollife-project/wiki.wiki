@@ -88,7 +88,7 @@ The methodology is under development.
 **[Go To Top](#top)**
 
 ## How To Cite
-Aadit Malla, in CoolLIFE-Wiki, CM Economic Feasibility
+Aadit Malla, in CoolLIFE-Wiki, Guideline to perform cooling analyses and planning
 
 **[Go To Top](#top)**
 
