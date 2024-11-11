@@ -8,6 +8,8 @@ title: "Guideline To Perform Cooling Analyses And Planning (Comprehensive Assess
 
 Write your content here
 
+## NECP
+The methodology is under development.
 
 ## Comprehensive Assessment
 The Energy Efficiency Directive (EED) mandates that EU Member States conduct a Comprehensive Assessment to identify the most resource- and cost-efficient solutions for meeting heating and cooling demands. This assessment is crucial for promoting energy efficiency and integrating high-efficiency cogeneration and efficient district heating and cooling systems. Focusing on the cooling sector, the Comprehensive Assessment requires the following aspects to be covered:
@@ -80,6 +82,9 @@ For specific details on running the calculation module check [CM: Economic Feasi
 
 The results for each run of the calculation module can be analyzed by the user, making it possible to compare different scenarios.
 
+## Local Strategies
+The methodology is under development.
+
 **[Go To Top](#top)**
 
 ## How To Cite
@@ -109,7 +114,6 @@ License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 
 ## Acknowledgement
 
-**[Go To Top](#top)**
 
 We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://www.hotmaps-project.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
 
