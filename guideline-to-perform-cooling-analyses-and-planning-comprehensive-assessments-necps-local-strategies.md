@@ -33,6 +33,8 @@ For the distribution of the building stock, in the predefined scearios,  the bui
 
 In the subsequent phase of the assessment, the user can focus on the cooling energy demand (final energy demand), which indicates the actual energy consumption after the implementation of active cooling technologies. The user can select from a range of different rates of technological development and a mix of active technologies. In the course of this, it is assumed that technological progress leads to improved performance figures. For each of the resulting scenarios, electricity requirements and economic key figures are determined by the tool. This allows the user to compare, evaluate, and interpret these scenarios. 
 
+
+Pre-defined scenario assumptions theoretical cooling requirement:
 | Parameter | WEM (Default) | Transition Moderate Efficiency (Manual Systems) | Transition High Efficiency (Radiation-Controlled Systems) |
 |-----------|---------------|-----------------------------------------------|----------------------------------------------------------|
 | Activation of sun protection systems (South) | 0.66 | 0.67 | 0.79 |
@@ -47,6 +49,7 @@ In the subsequent phase of the assessment, the user can focus on the cooling ene
 | Average indoor temperature of cooled building areas | 24°C | 26°C | 28°C |
 
 
+Pre-defined assumption for practical and useful energy demand and need:
 | Scenario Dimension | Name | Range of Scenario Design |
 |--------------------|------|---------------------------|
 | Market Penetration of Active Cooling | High-Moderate-Low | High Market Penetration: +10% by 2050 compared to "moderate"<br>Moderate Market Penetration: 2% increase by 2050<br>Low Market Penetration: No increase in market penetration compared to the base year |
