@@ -49,7 +49,7 @@ Pre-defined scenario assumptions theoretical cooling requirement:
 | Average indoor temperature of cooled building areas | 24°C | 26°C | 28°C |
 
 
-| Parameter | Region | Baseline | Low | High |
+| Parameter | Region | Baseline | Moderate Efficiency (Manual Systems) | High Efficiency (Radiation-Controlled Systems) |
 |-----------|--------|----------|-----|------|
 |  Activation of sun protection systems (South) | Category Mediterranean | 0.66 | 0.67 | 0.88 |
 | | Category Rest | 0.66 | 0.67 | 0.79 |
