@@ -51,28 +51,26 @@ Pre-defined scenario assumptions theoretical cooling requirement:
 
 | Parameter | Region | Baseline | Low | High |
 |-----------|--------|----------|-----|------|
-| A_m_s_cool_south | Category Mediterranean | 0.66 | 0.67 | 0.88 |
+|  Activation of sun protection systems (South) | Category Mediterranean | 0.66 | 0.67 | 0.88 |
 | | Category Rest | 0.66 | 0.67 | 0.79 |
-| A_m_s_cool_east_west | Category Mediterranean | 0.39 | 0.54 | 0.81 |
+| Activation of sun protection systems (East-West)  | Category Mediterranean | 0.39 | 0.54 | 0.81 |
 | | Category Rest | 0.24 | 0.36 | 0.7 |
-| A_m_s_cool_north | Category Mediterranean | 0 | 0.03 | 0.43 |
+| Activation of sun protection systems (North)| Category Mediterranean | 0 | 0.03 | 0.43 |
 | | Category Rest | 0 | 0 | 0 |
-| Share_additional_shading_south | Category Mediterranean | 0.5 | 0.67 | 1 |
+| Proportion of shading devices on window surfaces (South) | Category Mediterranean | 0.5 | 0.67 | 1 |
 | | Category Rest | 0.5 | 0.5 | 0.8 |
-| Share_additional_shading_east_west | Category Mediterranean | 0.33 | 0.39 | 0.5 |
+|  Proportion of shading devices on window surfaces (East-West) | Category Mediterranean | 0.33 | 0.39 | 0.5 |
 | | Category Rest | 0.33 | 0.33 | 0.5 |
-| Share_additional_shading_north | Category Mediterranean | 0 | 0.03 | 0.43 |
+|Proportion of shading devices on window surfaces (North) | Category Mediterranean | 0 | 0.03 | 0.43 |
 | | Category Rest | 0 | 0 | 0 |
-| z_factor | Category Mediterranean | 0.7 | 0.62 | 0.24 |
+|  Reduction factor z for movable sun protection systems  | Category Mediterranean | 0.7 | 0.62 | 0.24 |
 | | Category Rest | 1 | 0.8 | 0.24 |
 | g-value | Category Mediterranean | 0.75 | 0.52 | 0.25 |
 | | Category Rest | 0.65 | 0.35 | 0.25 |
-| air_exchange_rate_night_ventilation | Category Mediterranean | Baseline | Baseline | Baseline |
+| Night ventilation (Air exchange rate during night ventilation) | Category Mediterranean | Baseline | Baseline | Baseline |
 | | Category Rest | Baseline | Baseline * 1.5 | Baseline * 2 |
-| average_indoor_temperature_cooling | Category Mediterranean | Baseline | Baseline + 1 | Baseline + 2 |
+| Average indoor temperature of cooled building areas | Category Mediterranean | Baseline | Baseline + 1 | Baseline + 2 |
 | | Category Rest | Baseline | Baseline + 2 | Baseline + 4 |
-| gebaudebauweise_fbw | Category Mediterranean | Baseline | Baseline | If < 60, 60, Baseline |
-| | Category Rest | Baseline | Baseline | If < 30, 30, Baseline |
 
 
 
