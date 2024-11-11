@@ -11,6 +11,7 @@ Write your content here
 
 ## Comprehensive Assessment
 The Energy Efficiency Directive (EED) mandates that EU Member States conduct a Comprehensive Assessment to identify the most resource- and cost-efficient solutions for meeting heating and cooling demands. This assessment is crucial for promoting energy efficiency and integrating high-efficiency cogeneration and efficient district heating and cooling systems. Focusing on the cooling sector, the Comprehensive Assessment requires the following aspects to be covered:
+
 - Data Collection: Map cooling demand and define system boundaries to accurately capture needs.
 - Technical Potential: Assess the potential for efficient cooling, including district cooling and renewable sources.
 - Scenarios: Develop a baseline (current demand) and alternative scenarios with efficient cooling measures.
