@@ -4,9 +4,7 @@ title: "Guideline To Perform Cooling Analyses And Planning (Comprehensive Assess
 
 ## Introduction
 
-**[Go To Top](#top)**
-
-Write your content here
+The CoolLIFE tool enables users to conduct comprehensive cooling analyses and plan cooling strategies across three distinct levels. The following sections outline how these analyses can be effectively carried out by integrating the capabilities of the CoolLIFE toolbox with the resources available in the KnowledgeHub. This combined approach provides users with the tools and insights needed for effective and informed cooling planning, ensuring that each level of analysis is supported by relevant data and expert guidance.
 
 ## NECP
 The methodology is under development.
