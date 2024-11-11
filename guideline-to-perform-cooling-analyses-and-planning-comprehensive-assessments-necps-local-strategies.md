@@ -76,7 +76,7 @@ For each run of the calculation module, the user can generate results in terms o
   - Total Final Energy demand of the scenario vs. Baseline for years 2030,2040 and 2050
   - Break down of total investment in active and passive measures (scenario vs. Baseline)
   - Comparison of levelized cost of cooling (Passive - Euros per MWh of saved useful energy demand; Active - Euros per MWh of supplied useful energy demand)
-For specific details on running the calculation module check ![CM: Economic Feasibility](https://coollife-project.github.io/wiki/cm-4-economic-feasibility/)
+For specific details on running the calculation module check [CM: Economic Feasibility](https://coollife-project.github.io/wiki/cm-4-economic-feasibility/)
 
 
 **[Go To Top](#top)**
