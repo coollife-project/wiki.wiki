@@ -58,15 +58,26 @@ Pre-defined scenario assumptions theoretical cooling requirement with region-spe
 | Average indoor temperature of cooled building areas | Category Mediterranean | Baseline | Baseline + 1 | Baseline + 2 |
 | | Category Rest | Baseline | Baseline + 2 | Baseline + 4 |
 
-
-
-
-
-Pre-defined assumption for practical and useful energy demand and need:
+The pre-defined assumption for practical and useful energy demand and need:
 | Scenario Dimension | Name | Range of Scenario Design |
 |--------------------|------|---------------------------|
 | Market Penetration of Active Cooling | High-Moderate-Low | High Market Penetration: +10% by 2050 compared to "moderate"<br>Moderate Market Penetration: 2% increase by 2050<br>Low Market Penetration: No increase in market penetration compared to the base year |
 | Annual Utilization Rate of Active Cooling | High-Moderate-Low | High Annual Utilization Rate: Average annual performance factors increase by a value of 6 by 2050.<br>Moderate Annual Utilization Rate: Average annual performance factors increase by a value of 3 by 2050.<br>Low Annual Utilization Rate: No increase in annual performance factors compared to the base year |
+
+For each run of the calculation module, the user can generate results in terms of the following parameters:
+
+- Parameters
+  - Total Final Energy demand from the scenario
+  - Useful Energy saving potential from the selected scenario in the year 2050
+  - Percentage Final Energy demand savings
+  - Description of the Scenario
+- Charts
+  - Total Useful Energy demand of the scenario vs. Baseline for years 2030,2040 and 2050 
+  - Total Final Energy demand of the scenario vs. Baseline for years 2030,2040 and 2050
+  - Break down of total investment in active and passive measures (scenario vs. Baseline)
+  - Comparison of levelized cost of cooling (Passive - Euros per MWh of saved useful energy demand; Active - Euros per MWh of supplied useful energy demand)
+For specific details on running the calculation module check ![CM: Economic Feasibility](https://coollife-project.github.io/wiki/cm-4-economic-feasibility/)
+
 
 **[Go To Top](#top)**
 
