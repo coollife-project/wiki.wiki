@@ -78,6 +78,7 @@ For each run of the calculation module, the user can generate results in terms o
   - Comparison of levelized cost of cooling (Passive - Euros per MWh of saved useful energy demand; Active - Euros per MWh of supplied useful energy demand)
 For specific details on running the calculation module check [CM: Economic Feasibility](https://coollife-project.github.io/wiki/cm-4-economic-feasibility/)
 
+The results for each run of the calculation module can be analyzed by the user, making it possible to compare different scenarios.
 
 **[Go To Top](#top)**
 
