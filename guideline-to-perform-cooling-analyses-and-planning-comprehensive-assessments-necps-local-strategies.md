@@ -26,6 +26,14 @@ The following figure shows the sequence of methodological steps for evaluating t
 
 
 
+
+To maintain user-friendliness, the toolbox minimizes user input requirements by offering a selection of pre-defined scenarios. This allows users to evaluate different combinations of active and passive measures for development.
+
+For the distribution of the building stock, in the predefined scearios,  the building physics parameters are first configured in order to simulate the passive measures. In this way, the potential energy savings can be estimated under different scenarios for the implementation of passive measures. This is done on the basis of the Invert/EE-Lab model [<<<<source>>>>>>]. This serves as the basis for calculating the theoretical cooling demand (useful energy demand). This represents the cooling demand if it is assumed that 100 % of the built-up areas that have a certain cooling demand are actually conditioned with active cooling. The technology penetration rates of active cooling are then included again as predefined scenarios, taking into account the speed and extent of the introduction of active cooling technologies. This step is crucial as it translates the theoretical cooling demand into a practical cooling demand that can actually be met. This metric reflects the realistic energy demand for space cooling after taking into account the market penetration of active cooling technologies and measures.
+
+
+
+
 **[Go To Top](#top)**
 
 Write your content here
