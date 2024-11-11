@@ -35,7 +35,7 @@ In the subsequent phase of the assessment, the user can focus on the cooling ene
 
 
 Pre-defined scenario assumptions theoretical cooling requirement:
-| Parameter | WEM (Default) | Transition Moderate Efficiency (Manual Systems) | Transition High Efficiency (Radiation-Controlled Systems) |
+| Parameter | Baseline | Moderate Efficiency (Manual Systems) | High Efficiency (Radiation-Controlled Systems) |
 |-----------|---------------|-----------------------------------------------|----------------------------------------------------------|
 | Activation of sun protection systems (South) | 0.66 | 0.67 | 0.79 |
 | Activation of sun protection systems (East-West) | 0.24 | 0.36 | 0.7 |
