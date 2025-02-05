@@ -14,7 +14,12 @@ The user can also get an evaluation of the cooling capacity (in kW/(m^2) that is
 * for the residential sector : SC capacity  = -2E-7.CDD^2 + 0.0713.CDD + 79.625
 * for the non-residential sector : SC capacity = -5E-9.CDD^2 + 0.1416.CDD + 159.19
 
-The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors.
+The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors. Based on the findings of the deliverable 2.1 ([Duplessis et al., 2023]), the following mitigation measures have been considered : 
+* the window opening, allowing natural free cooling durint the night, the evening and the early morning,
+* the solar shading, reducing solar direct radiations during the day,
+* the use of fans use, especially ceiling fans, which increase the air circulation in rooms and then the summer comfort.
+
+In the simplified approach presented here, we consider that these measures, when implemented, are taken together and make it possible to reduce the space cooling needs by more than 50%. Nevertheless, the user must bear in mind that the implementation of these measures does not provide the same service as SC technologies, but does ensure summer comfort acceptable to occupants, and therefore avoids the use of SC technologies.  
 
 **[Go To Top](#top)**
 
