@@ -2,7 +2,7 @@
 title: "CM 2: Technologies And Measures"
 ---
 
-# Introduction
+# CM approach
 
 This calculation module is a simplified calculator used to establish the order of magnitude of electricity consumption by air conditioning technologies to supply the space cooling needs in EU-27 area. The information is available for either the residential or non-residential sector (or both simultaneously). 
 
