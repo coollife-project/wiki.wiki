@@ -32,7 +32,9 @@ The calculation module relies on the 3 following layers:
 The user shall also give the following inputs (defauts value are also suggested).
 
 **_Building sector selection_**, indicates the building sector selected in the current calculation. There are 3 options: residential, non-residential and both sectors.
+
 The residential sector comprises single family houses, multifamily houses and appartment blocks.
+
 The non-residential sector comprises buildings of offices, trades, education, health, hotels and restaurants sectors as well as other non-residential buildings.
 > Default value: _residential_
 
