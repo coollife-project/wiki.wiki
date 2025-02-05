@@ -39,13 +39,15 @@ The residential sector comprises single family houses, multifamily houses and ap
 The non-residential sector comprises buildings of offices, trades, education, health, hotels and restaurants sectors as well as other non-residential buildings.
 > Default value: _residential_
 
-### Rate of SC technologies diffusion on the building stock
+### Space cooling technologies 
+
 **_Space cooling diffusion rate [%]_**, indicates the share (in %) of the cooled area among the total floor area of the selected sector
 > Default value: _7,5 %_ in the residential sector and _23,5 %_ in the non-residential sector (average values of cooled area in EU27) 
 
 **_Average SEER of SC technologies [-]_**, indicates the average (in installed capacity) performance of the stock of space cooling technologies. 
 > Default value: _4,7_ in the residential sector and _4,4_ in the non-residential sector (average values of installed cooling capacities in EU27) 
 
+### Measures to mitigate the SC requirements
 **_Measures uptake scenario_**, represents the level of adoption by the buildings' occupants of measures that reduce the space cooling needs.
 
 * _No measure:_ the buildings' occupants take no action to reduce the cooling needs
