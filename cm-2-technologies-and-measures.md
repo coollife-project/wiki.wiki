@@ -11,9 +11,9 @@ Finally, the user can also get an evaluation of the cooling capacity that is nee
 
 **[Go To Top](#top)**
 
-## Inputs
+# Inputs
 
-### Inputs layers
+## Inputs layers
 The calculation module relies on the 3 following layers:
 
 * _Cooling degree days_, showing the Cooling Degree Days for the reference period 2002-2012 in EU28 on hectare (ha) level.
@@ -28,9 +28,10 @@ The calculation module relies on the 3 following layers:
 
 > Information on the layer can be found here: https://gitlab.com/hotmaps/gfa_nonres_curr_density/blob/master/README.md
 
-### User inputs
+## User inputs
 The user shall also give the following inputs (defauts value are also suggested).
 
+### Building sector
 **_Building sector selection_**, indicates the building sector selected in the current calculation. There are 3 options: residential, non-residential and both sectors.
 
 The residential sector comprises single family houses, multifamily houses and appartment blocks.
@@ -38,6 +39,7 @@ The residential sector comprises single family houses, multifamily houses and ap
 The non-residential sector comprises buildings of offices, trades, education, health, hotels and restaurants sectors as well as other non-residential buildings.
 > Default value: _residential_
 
+### Rate of SC technologies diffusion on the building stock
 **_Space cooling diffusion rate [%]_**, indicates the share (in %) of the cooled area among the total floor area of the selected sector
 > Default value: _7,5 %_ in the residential sector and _23,5 %_ in the non-residential sector (average values of cooled area in EU27) 
 
@@ -57,7 +59,7 @@ The non-residential sector comprises buildings of offices, trades, education, he
 
 **[Go To Top](#top)**
 
-## Outputs
+# Outputs
 The calculation module shows the following indicators:
 
 **_Residential_ or _non-residential cooled area_ [m2]**: gives the residential and/or non-residential sectors area which is equipped with space cooling technologies.
