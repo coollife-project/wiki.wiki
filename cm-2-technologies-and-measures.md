@@ -41,7 +41,12 @@ The calculation module relies on the 3 following layers:
 > Information on the layer can be found here: https://gitlab.com/hotmaps/gfa_nonres_curr_density/blob/master/README.md
 
 ## User inputs
-The user shall also give the following inputs (defauts value are also suggested).
+The user shall also give the following inputs (defauts value are also suggested) : 
+* Building sector selection
+* Space cooling diffusion rate
+* Average SEER of SC technologies
+* Measures uptake scenario
+
 
 ### Building sector
 **_Building sector selection_**, indicates the building sector selected in the current calculation. There are 3 options: residential, non-residential and both sectors.
