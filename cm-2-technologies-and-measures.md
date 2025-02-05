@@ -6,12 +6,15 @@ title: "CM 2: Technologies And Measures"
 
 This calculation module is a simplified calculator used to establish the order of magnitude of electricity consumption by air conditioning technologies to supply the space cooling needs in EU-27 area. The information is available for either the residential or non-residential sector (or both simultaneously). 
 
-The calculation principle is based on an assessment of the space cooling needs (SC needs) from the cooling degree-days (CDD) data in the selected area. The relations between CDD and SC needs (in kWh/(m^2)) are derivated from the works done by [Dittman, 2017] :
+The calculation principle is based on an assessment of the space cooling needs (SC needs) from the cooling degree-days (CDD) data in the selected area. The relations between CDD and SC needs (in kWh/(m^2)) are derivated from the works done by [Dittmann et al., 2017] :
 * for the residential sector : SC needs  = -3E-8.CDD^2 + 0.053.CDD + 6.105  
 * for the non-residential sector : SC needs = -9E-9.CDD^2 + 0.142.CDD + 40.12 
 
+The user can also get an evaluation of the cooling capacity (in kW/(m^2) that is needed to supply the considered cooling needs (based on [Dittmann et al., 2017] : 
+* for the residential sector : SC capacity  = -2E-7.CDD^2 + 0.0713.CDD + 79.625
+* for the non-residential sector : SC capacity = -5E-9.CDD^2 + 0.1416.CDD + 159.19
+
 The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors.
-Finally, the user can also get an evaluation of the cooling capacity that is needed to supply the considered cooling needs.
 
 **[Go To Top](#top)**
 
@@ -70,24 +73,24 @@ The calculation module shows the following indicators:
 
 **_Residential_ or _non-residential cooled area_ [m2]**: gives the residential and/or non-residential sectors area which is equipped with space cooling technologies.
 
-**_Cooling demand_ [MWh/year]**: gives the cooling demand of the selected cooled area (ie. of the residential and/or non-residential cooled area). The specific cooling demands for both sectors depend on the average value of CDD in the selected area and are derived from [Dittmann, 2017]
+**_Cooling demand_ [MWh/year]**: gives the cooling demand of the selected cooled area (ie. of the residential and/or non-residential cooled area). The specific cooling demands for both sectors depend on the average value of CDD in the selected area and are derived from [Dittmann et al., 2017]
 
-**_Cooling demand with measures_ [MWh/year]**: gives the cooling demand reduced by the impact of measures implemented by the occupants. The above cooling demand is reduced by two factors (for each measure) : the adoption rate and the efficiency of the measures which are extracted from [Duplessis, 2023]
+**_Cooling demand with measures_ [MWh/year]**: gives the cooling demand reduced by the impact of measures implemented by the occupants. The above cooling demand is reduced by two factors (for each measure) : the adoption rate and the efficiency of the measures which are extracted from [Duplessis et al., 2023]
 
-**_Space cooling final energy consumption_ [MWh/year]**: gives the electricity consumption of the space cooling technologies. In the current release of CoolLIFE tool, this output is based on an average SEER of SC technologies stock at EU27 scale [Dittmann, 2017]
+**_Space cooling final energy consumption_ [MWh/year]**: gives the electricity consumption of the space cooling technologies. In the current release of CoolLIFE tool, this output is based on an average SEER of SC technologies stock at EU27 scale [Dittmann et al., 2017]
 
-**_Cooling capacity_ [MW]**: gives the cooling capacity installed in the selected cooled area. The specific cooling capacities for both sectors depend on the average value of CDD in the selected area and are derived from [Dittmann, 2017]
+**_Cooling capacity_ [MW]**: gives the cooling capacity installed in the selected cooled area. The specific cooling capacities for both sectors depend on the average value of CDD in the selected area and are derived from [Dittmann e al., 2017]
 
-**_Cooling power capacity_ [MW]**: based on the cooling capacity, the power capacity of the installed SC technologies is based on an average SEER of SC technologies stock at EU27 scale [Dittmann, 2017]
+**_Cooling power capacity_ [MW]**: based on the cooling capacity, the power capacity of the installed SC technologies is based on an average SEER of SC technologies stock at EU27 scale [Dittmann et al., 2017]
 
 
 **[Go To Top](#top)**
 
 ## References
 
-[Dittmann, 2017] _Space Cooling Technology in Europe: Technology Data and Demand Modelling - HRE Deliverable 3.2_, Florian Dittmann, Philippe Rivière, Pascal Stabat, Heat Roadmap Europe project, 2017
+[Dittmann et al., 2017] _Space Cooling Technology in Europe: Technology Data and Demand Modelling - HRE Deliverable 3.2_, Florian Dittmann, Philippe Rivière, Pascal Stabat, Heat Roadmap Europe project, 2017
 
-[Duplessis, 2023] _Taxonomy of space cooling technologies and measures - CoolLIFE Deliverable 2.1_, Bruno Duplessis, Essam Elnagar, Théodore Fontenaille, Adrienn Gelesz, Riccardo Fraboni, Valentina Radice Fossati, Open Source Tools to Face the Increase in Buildings’ Space Cooling
+[Duplessis et al., 2023] _Taxonomy of space cooling technologies and measures - CoolLIFE Deliverable 2.1_, Bruno Duplessis, Essam Elnagar, Théodore Fontenaille, Adrienn Gelesz, Riccardo Fraboni, Valentina Radice Fossati, Open Source Tools to Face the Increase in Buildings’ Space Cooling
 Demand - CoolLIFE project, 2023
 
 
