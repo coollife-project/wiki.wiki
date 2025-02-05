@@ -19,7 +19,7 @@ The calculation module also offers the possibility to observe the impacts of mea
 * the solar shading, reducing solar direct radiations during the day,
 * the use of fans use, especially ceiling fans, which increase the air circulation in rooms and then the summer comfort.
 
-In the simplified approach presented here, we consider that these measures, when implemented, are taken together and make it possible to reduce the space cooling needs by more than 50%. Nevertheless, the user must bear in mind that the implementation of these measures does not provide the same service as SC technologies, but does ensure summer comfort at an acceptable level for buildings occupants, and therefore avoids the use of SC technologies.  
+The user must bear in mind that the implementation of these measures does not provide the same service as SC technologies, but does ensure summer comfort at an acceptable level for buildings occupants, and therefore avoids the use of SC technologies. In the simplified approach presented here, we consider that these measures, when implemented, are taken together and make it possible to reduce the space cooling needs by more than 50%. 
 
 **[Go To Top](#top)**
 
