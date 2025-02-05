@@ -25,21 +25,6 @@ In the simplified approach presented here, we consider that these measures, when
 
 # Inputs
 
-## Inputs layers
-The calculation module relies on the 3 following layers:
-
-* _Cooling degree days_, showing the Cooling Degree Days for the reference period 2002-2012 in EU28 on hectare (ha) level.
-
-> Information on the layer can be found here - https://gitlab.com/hotmaps/climate/CDD_ha_curr/blob/master/README.md
-
-* _Gross floor area residential_, showing the residential gross floor area in EU28 on hectare (ha) level.
-
-> Information on the layer can be found here: https://gitlab.com/hotmaps/gfa_res_curr_density/blob/master/README.md
-
-* _Gross floor area non-residential_, showing the residential gross floor area in EU28 on hectare (ha) level.
-
-> Information on the layer can be found here: https://gitlab.com/hotmaps/gfa_nonres_curr_density/blob/master/README.md
-
 ## User inputs
 The user shall also give the following inputs (defauts value are also suggested) : 
 * Building sector selection
@@ -54,6 +39,7 @@ The user shall also give the following inputs (defauts value are also suggested)
 The residential sector comprises single family houses, multifamily houses and appartment blocks.
 
 The non-residential sector comprises buildings of offices, trades, education, health, hotels and restaurants sectors as well as other non-residential buildings.
+
 > Default value: _residential_
 
 ### Space cooling technologies 
@@ -75,6 +61,7 @@ The average SEER of SC technologies stock is estimated around 4.7 in the residen
  
 > Default value: _4,7_ in the residential sector and _4,4_ in the non-residential sector (average values of installed cooling capacities in EU27) 
 
+
 ### Measures to mitigate the SC requirements
 **_Measures uptake scenario_**, represents the level of adoption by the buildings' occupants of measures that reduce the space cooling needs.
 
@@ -88,6 +75,23 @@ The average SEER of SC technologies stock is estimated around 4.7 in the residen
 
 
 **[Go To Top](#top)**
+
+
+## Inputs layers
+The calculation module relies on the 3 following layers:
+
+* _Cooling degree days_, showing the Cooling Degree Days for the reference period 2002-2012 in EU28 on hectare (ha) level.
+
+> Information on the layer can be found here - https://gitlab.com/hotmaps/climate/CDD_ha_curr/blob/master/README.md
+
+* _Gross floor area residential_, showing the residential gross floor area in EU28 on hectare (ha) level.
+
+> Information on the layer can be found here: https://gitlab.com/hotmaps/gfa_res_curr_density/blob/master/README.md
+
+* _Gross floor area non-residential_, showing the residential gross floor area in EU28 on hectare (ha) level.
+
+> Information on the layer can be found here: https://gitlab.com/hotmaps/gfa_nonres_curr_density/blob/master/README.md
+
 
 # Outputs
 The calculation module shows the following indicators:
