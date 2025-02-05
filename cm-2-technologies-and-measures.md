@@ -62,7 +62,12 @@ In the non-residential sector, similar differences can be observed. The Mediterr
 > Default value: _7,5 %_ in the residential sector and _23,5 %_ in the non-residential sector (average values of cooled area in EU27) 
 
 
-**_Average SEER of SC technologies [-]_**, indicates the average (in installed capacity) performance of the stock of space cooling technologies. 
+**_Average SEER of SC technologies [-]_**, indicates the average (in installed capacity) performance of the stock of space cooling technologies.
+
+The average SEER of SC technologies stock is estimated around 4.7 in the residential sector and around 4.4 in the service sectord ([Dittmann et al., 2027]). Nevertheless, this efficiency is expected to increase in the coming years as shown in the following picture. 
+
+![Stock EEU 28 SEER ](https://github.com/user-attachments/assets/e81dbe7f-ae48-434f-a8bd-66dd336e21dd)
+ 
 > Default value: _4,7_ in the residential sector and _4,4_ in the non-residential sector (average values of installed cooling capacities in EU27) 
 
 ### Measures to mitigate the SC requirements
