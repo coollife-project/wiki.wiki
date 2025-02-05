@@ -97,7 +97,7 @@ The calculation module shows the following indicators:
 
 * **_Cooling capacity_ [MW]**: gives the cooling capacity installed in the selected cooled area. 
 
-**_Cooling power capacity_ [MW]**: based on the cooling capacity, the power capacity of the installed SC technologies is based on an average SEER of SC technologies stock.
+* **_Cooling power capacity_ [MW]**: based on the cooling capacity, the power capacity of the installed SC technologies is based on an average SEER of SC technologies stock.
 
 
 **[Go To Top](#top)**
