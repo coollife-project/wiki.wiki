@@ -55,7 +55,9 @@ The non-residential sector comprises buildings of offices, trades, education, he
 
 **_Space cooling diffusion rate [%]_**, indicates the share (in %) of the cooled area among the total floor area of the selected sector
 
-There are considerable differences in equipment levels within the EU. The southernmost countries (Cyprus, Malta) have SC diffusion rates in excess of 60%, while the countries around the Mediterranean (Spain, Italy, Greece, South of France) know SC diffusion rates of 20 to 30%. Continental countries currently have SC diffusion rates of around 10% and this rate falls to a few percent for other countries, mainly in northern Europe ([Dittmann et al., 2017]).
+There are considerable differences in equipment levels within the EU residential sector. The southernmost countries (Cyprus, Malta) have SC diffusion rates in excess of 60%, while the countries around the Mediterranean (Spain, Italy, Greece, South of France) know SC diffusion rates of 20 to 30%. Continental countries currently have SC diffusion rates of around 10% and this rate falls to a few percent for other countries, mainly in northern Europe ([Dittmann et al., 2017]).
+
+In the non-residential sector, similar differences can be observed. The Mediterranean countries have SC diffusion rates of 70% to 85% in services sector. Most continental countries currently have SC diffusion rates of around 20%-30% in the service sector while in Northern Europe the SC diffusion rate in around 10-15 % ([Dittmann et al., 2017]).
 
 > Default value: _7,5 %_ in the residential sector and _23,5 %_ in the non-residential sector (average values of cooled area in EU27) 
 
