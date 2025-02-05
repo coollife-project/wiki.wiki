@@ -87,17 +87,17 @@ The average SEER of SC technologies stock is estimated around 4.7 in the residen
 # Outputs
 The calculation module shows the following indicators:
 
-**_Residential_ or _non-residential cooled area_ [m2]**: gives the residential and/or non-residential sectors area which is equipped with space cooling technologies.
+* **_Residential_ or _non-residential cooled area_ [m2]**: gives the residential and/or non-residential sectors area which is equipped with space cooling technologies.
 
-**_Cooling demand_ [MWh/year]**: gives the cooling demand of the selected cooled area (ie. of the residential and/or non-residential cooled area). The specific cooling demands for both sectors depend on the average value of CDD in the selected area and are derived from [Dittmann et al., 2017]
+* **_Cooling demand_ [MWh/year]**: gives the cooling demand of the selected cooled area (ie. of the residential and/or non-residential cooled area). 
 
-**_Cooling demand with measures_ [MWh/year]**: gives the cooling demand reduced by the impact of measures implemented by the occupants. The above cooling demand is reduced by two factors (for each measure) : the adoption rate and the efficiency of the measures which are extracted from [Duplessis et al., 2023]
+* **_Cooling demand with measures_ [MWh/year]**: gives the cooling demand reduced by the impact of mitigation measures implemented by the occupants.
 
-**_Space cooling final energy consumption_ [MWh/year]**: gives the electricity consumption of the space cooling technologies. In the current release of CoolLIFE tool, this output is based on an average SEER of SC technologies stock at EU27 scale [Dittmann et al., 2017]
+* **_Space cooling final energy consumption_ [MWh/year]**: gives the electricity consumption of the space cooling technologies. 
 
-**_Cooling capacity_ [MW]**: gives the cooling capacity installed in the selected cooled area. The specific cooling capacities for both sectors depend on the average value of CDD in the selected area and are derived from [Dittmann e al., 2017]
+* **_Cooling capacity_ [MW]**: gives the cooling capacity installed in the selected cooled area. 
 
-**_Cooling power capacity_ [MW]**: based on the cooling capacity, the power capacity of the installed SC technologies is based on an average SEER of SC technologies stock at EU27 scale [Dittmann et al., 2017]
+**_Cooling power capacity_ [MW]**: based on the cooling capacity, the power capacity of the installed SC technologies is based on an average SEER of SC technologies stock.
 
 
 **[Go To Top](#top)**
