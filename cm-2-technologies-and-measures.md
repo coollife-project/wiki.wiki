@@ -7,8 +7,8 @@ title: "CM 2: Technologies And Measures"
 This calculation module is a simplified calculator used to establish the order of magnitude of electricity consumption by air conditioning technologies to supply the space cooling needs in EU-27 area. The information is available for either the residential or non-residential sector (or both simultaneously). 
 
 The calculation principle is based on an assessment of the space cooling needs (SC needs) from the cooling degree-days (CDD) data in the selected area. The relations between CDD and SC needs are derivated from the works done by [Dittman, 2017] :
-* for the residential sector : SC needs  = -3E-8*CDD^2 + 0.053*CDD + 6.105  [in kWh/(m^2)]
-* for the non-residential sector : 
+* for the residential sector : SC needs  = -3E-8.CDD^2 + 0.053.CDD + 6.105  in kWh/(m^2)
+* for the non-residential sector : SC needs = -9E-9.CDD^2 + 0.142.CDD + 40.12 in kWh/(m^2)
 
 The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors.
 Finally, the user can also get an evaluation of the cooling capacity that is needed to supply the considered cooling needs.
