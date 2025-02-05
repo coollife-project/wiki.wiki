@@ -4,7 +4,7 @@ title: "CM 2: Technologies And Measures"
 
 ## Introduction
 
-This calculation module is a simplified calculator used to establish the order of magnitude of electricity consumption by air conditioning technologies to supply the space cooling needs in EU-27 area. The information is available for either the residential or non-residential sector (or both simultaneously). The residential sector comprises single family houses, multifamily houses and appartment blocks. The non-residential sector comprises buildings of offices, trades, education, health, hotels and restaurants sectors as well as other non-residential buildings.
+This calculation module is a simplified calculator used to establish the order of magnitude of electricity consumption by air conditioning technologies to supply the space cooling needs in EU-27 area. The information is available for either the residential or non-residential sector (or both simultaneously). 
 
 The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors.
 Finally, the user can also get an evaluation of the cooling capacity that is needed to supply the considered cooling needs.
@@ -31,7 +31,9 @@ The calculation module relies on the 3 following layers:
 ### User inputs
 The user shall also give the following inputs (defauts value are also suggested).
 
-**_Building sector selection_**, indicates the building sector selected in the current calculation. There are 3 options: residential, non-residential and both sectors
+**_Building sector selection_**, indicates the building sector selected in the current calculation. There are 3 options: residential, non-residential and both sectors.
+The residential sector comprises single family houses, multifamily houses and appartment blocks.
+The non-residential sector comprises buildings of offices, trades, education, health, hotels and restaurants sectors as well as other non-residential buildings.
 > Default value: _residential_
 
 **_Space cooling diffusion rate [%]_**, indicates the share (in %) of the cooled area among the total floor area of the selected sector
