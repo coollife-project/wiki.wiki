@@ -1,5 +1,5 @@
 ---
-title: "Welcome Page"
+title: "About CoolLIFE Project"
 ---
 
 ## CoolLIFE Project
