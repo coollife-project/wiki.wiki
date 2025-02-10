@@ -29,7 +29,7 @@ With the application of the tool the user will be able to:
 The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE toolbox and Knowledge HUb. It consists of the following main parts:
 
   1. Datasets
-  2. General toolbox functionalities
+  2. General functionality
   3. Calculation modules
   4. How to apply the CoolLIFE Tool (Guidelines)
   5. Learning Centre
