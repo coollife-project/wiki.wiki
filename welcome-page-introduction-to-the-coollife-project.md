@@ -2,7 +2,7 @@
 title: "Welcome Page"
 ---
 
-## About the CoolLIFE Project
+## CoolLIFE Project
 
 For decades, building space cooling (SC) demand has increased steadily in Europe (EU27) and is expected to rise even more in the coming years (2030/2050). This increasing cooling demand pattern highlights the need to prioritize cooling on an equal footing with heating in energy planning. 
 
