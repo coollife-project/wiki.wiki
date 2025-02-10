@@ -1,5 +1,5 @@
 ---
-title: "The CoolLIFE Tool"
+title: "About the Tool"
 ---
 
 ## Introduction
