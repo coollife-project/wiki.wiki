@@ -25,18 +25,18 @@ With the application of the tool the user will be able to:
 
 
 
-## CoolLIFE WIKI
+## CoolLIFE Wiki
 The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE toolbox and Knowledge HUb. It consists of the following main parts:
 
-  1. Data sets,
-  2. General toolbox functionalities,
-  3. Calculation modules,
+  1. Datasets
+  2. General toolbox functionalities
+  3. Calculation modules
   4. How to apply the CoolLIFE Tool (Guidelines)
-  5. Calculation Modules,
-  6. Learning Centre.
+  5. Learning Centre
+
 These sections are accessible in all Wiki pages in the sidebar.
 
-The Data sets section provides information about CoolLIFE data set repositories as well as methodologies for gathering these data sets.
+The Datasets section provides information about CoolLIFE dataset repositories as well as methodologies for gathering these datasets.
 
 The General tool functionalities and structure section guides the user through the interface of the toolbox. The section covers all general aspects of the toolbox, which are related to the user experience, e.g. navigating through different parts of the toolbox, layer selection, retrieving indicators, data upload and export functionalities etc.
 
