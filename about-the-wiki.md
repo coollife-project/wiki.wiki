@@ -2,7 +2,8 @@
 title: "About the Wiki"
 ---
 
-## CoolLIFE Wiki
+## Overview
+
 The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE toolbox and Knowledge HUb. It consists of the following main parts:
 
   1. Datasets
