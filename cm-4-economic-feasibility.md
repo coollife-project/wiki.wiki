@@ -112,6 +112,8 @@ This approach not only provides insights into the direct impacts of cooling tech
   - Comparison of levelized cost of cooling (Passive - Euros per MWh of saved useful energy demand; Active - Euros per MWh of supplied useful energy demand)
 
 ## Sample Run
+
+### National Level
 Here, the sample run of the calculation module for Austria is performed on a national level. 
 1. Area type selection: Select the NUTS0 on the top right area selection option.
 2. Region Selection option: Select the NUTS0 region Austria
