@@ -38,7 +38,7 @@ These sections are accessible in all Wiki pages in the sidebar.
 
 The Datasets section provides information about CoolLIFE dataset repositories as well as methodologies for gathering these datasets.
 
-The General tool functionalities and structure section guides the user through the interface of the toolbox. The section covers all general aspects of the toolbox, which are related to the user experience, e.g. navigating through different parts of the toolbox, layer selection, retrieving indicators, data upload and export functionalities etc.
+The General tool functionalities section guides the user through the interface of the toolbox. The section covers all general aspects of the toolbox, which are related to the user experience, e.g. navigating through different parts of the toolbox, layer selection, retrieving indicators, data upload and export functionalities etc.
 
 The 'How to apply CoolLIFE Tool' provides use Cases for different target groups and guideline to perform cooling analyses and planning (Comprehensive Assessments, NECPs, local strategies)
 
