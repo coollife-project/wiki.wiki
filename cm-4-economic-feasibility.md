@@ -20,6 +20,7 @@ Key parameters used in our analysis include the Levelized Cost of Cooling (LCOC)
 
 ### Building Level:
 The building-level assessment is designed to assist building owners in obtaining a preliminary understanding of potential cooling demand reductions and the associated costs for their properties. This tool enables users to select a specific building type within their region and define its size in square meters (m²).
+
 Based on these inputs, the module calculates the overall costs of cooling supply with the active measures, estimates the potential for energy savings, and provides an overview of the costs required to implement various passive cooling measures. This assessment supports informed decision-making by offering a first-level evaluation of economic feasibility, helping building owners explore cost-effective solutions for improving energy efficiency in their buildings.The module utilizes similar parameters as the national-level assessment, allowing for a consistent evaluation framework across different scales.
 
 
