@@ -10,10 +10,17 @@ CoolLIFE offers an open-source online software that allows mapping of the SC dem
 
 With the application of the tool the user will be able to: 
 1. map the SC demand of buildings (energy intensity levels – classified by specific energy demand in kWh/m2 y - and total energy need) at different spatial levels for the whole EU-27 (100 x 100 m, local administrative unit - LAU2, LAU1, the nomenclature of territorial units for statistics - NUTS3, 2, 1, and 0) 
-2. provide the user with knowledge on: ii.) how to cover the detected demand by local renewable energy sources (RES) and which technologies and measures could be utilized to cover the identified SC need – notably by innovative, integrated, holistic solutions/best available technologies (BATs) for SC purposes, iii.) data and information on how comfort, lifestyle, and user behaviour specificities in different geographical areas influence SC demand (for example energy need and air-conditioning patterns, culturally-determined comfort expectations, regional differences in work schedule structures, adaptive routine practices, among others), iv.) how feasible from an economic point of view the selected technologies/measures are (through CBA indications), as well as v.) legal and regulatory measures to be taken into consideration concerning selected interventions. Moreover, the CoolLIFE tool will inform the user also about the possibility to apply vi.) demand response (DR), shifting load from peak to off-peak hours or maximizing photovoltaics (PV)-self-consumption by SC devices.
+2. provide the user with knowledge on: 
+* how to cover the detected demand by local renewable energy sources (RES) and which technologies and measures could be utilized to cover the identified SC need – notably by innovative, integrated, holistic solutions/best available technologies (BATs) for SC purposes
+* data and information on how comfort, lifestyle, and user behaviour specificities in different geographical areas influence SC demand (for example energy need and air-conditioning patterns, culturally-determined comfort expectations, regional differences in work schedule structures, adaptive routine practices, among others) 
+* how feasible from an economic point of view the selected technologies/measures are (through CBA indications)
+* legal and regulatory measures to be taken into consideration concerning selected interventions. 
+* how to apply demand response (DR) and shift load from peak to off-peak hours or maximizing photovoltaics (PV)-self-consumption by SC devices.
 
-The CoolLIFE Toolbox was developed by leading research institutions across Europe together with city administrations. Go on the website by clicking [HERE]<<<add link>>> and discover your city’s climate-neutral energy future.
-**[Go To Top](#top)**
+The CoolLIFE Toolbox was developed by leading research institutions across Europe together with city administrations. Go on the website by clicking [here](https://coollife.revolve.media/) and discover your city’s climate-neutral energy future.
+
+***
+
 
 
 ## CoolLIFE WIKI
