@@ -54,7 +54,7 @@ This approach not only provides insights into the direct impacts of cooling tech
 ## Input and Output
 ### Input layers and parameters
 - Layers
-  - The calculation module works on a national level NUTS 0. The user needs to select the region where the analysis is to be performed. In case of an error regarding the size of the region, the user can select a sub-region (e.g. NUTS1) within the same country, which will still give results on the national level. The user needs to avoid selecting multiple regions at the same time.
+  - The calculation module works on a national level. The user needs to select the region where the analysis is to be performed. In case of an error regarding the size of the region, the user can select a sub-region (e.g. NUTS1) within the same country, which will still give results on the national level. The user needs to avoid selecting multiple regions at the same time.
 - Parameter
   - Assessment type: The user can perform the assessment either on a national level or a building level. The national level covers the overall cooling sector of the selected country, whereas the building level provides financial indicators to a homeowner regarding investment in space cooling measures and technologies.
   - Passive measure efficiency: Based on literature and existing market shares of different passive cooling measures, options on pre-defined passive measures packages at different levels of efficiency can be selected. The future possibility of user-defined packages is foreseen.  
@@ -115,8 +115,8 @@ This approach not only provides insights into the direct impacts of cooling tech
 
 ### National Level
 Here, the sample run of the calculation module for Austria is performed on a national level. 
-1. Area type selection: Select the NUTS0 on the top right area selection option.
-2. Region Selection option: Select the NUTS0 region Austria
+1. Area type selection: Select the NUTS1 on the top right area selection option.
+2. Region Selection option: Select the NUTS1 region Austria
 3. Go to the calculation module tab and select the CM-Economic Feasibility
 4. Now, we provide the input parameters to the CM. Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
    - Select the Assessment Type as National as we are performing a National level assessment. The results from the CM could be an input to the National Comprehensive Assessment Report.
