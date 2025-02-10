@@ -143,8 +143,11 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 ![CM4_4](https://github.com/user-attachments/assets/eb28801a-6ac7-48aa-b145-3191629470bc)
 ![CM4_5](https://github.com/user-attachments/assets/7cc3bd2c-c43a-4701-85b3-55f485c44474)
 
-
-
+### Building Level
+![CM4_B1](https://github.com/user-attachments/assets/7879b03b-3d41-4170-9d50-fa3f97e98e84)
+![CM4_B2](https://github.com/user-attachments/assets/d094d8c4-1af2-44f6-9338-204d87b4446e)
+![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
+![CM4_B5](https://github.com/user-attachments/assets/9401a4c6-1218-4cf0-9933-b8b6b4b62e60)
 
 
 ## How To Cite
