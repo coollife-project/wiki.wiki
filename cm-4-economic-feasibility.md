@@ -19,7 +19,10 @@ This tool allows users to compare demand trajectories under current policy frame
 Key parameters used in our analysis include the Levelized Cost of Cooling (LCOC) for cooling supply and the Levelized Cost of Energy Savings (LCES). By comparing these costs at a national scale, the tool helps determine the economic viability of investing in both passive and active cooling measures, guiding strategic decision-making in energy policy development.
 
 ### Building Level:
-The building level assessment is aimed at building owners to help them grasp a first-level overview and numbers on the possibility of demand reduction and associated costs in their buildings.
+The building-level assessment is designed to assist building owners in obtaining a preliminary understanding of potential cooling demand reductions and the associated costs for their properties. This tool enables users to select a specific building type within their region and define its size in square meters (m²).
+Based on these inputs, the module calculates the overall costs of cooling supply with the active measures, estimates the potential for energy savings, and provides an overview of the costs required to implement various passive cooling measures. This assessment supports informed decision-making by offering a first-level evaluation of economic feasibility, helping building owners explore cost-effective solutions for improving energy efficiency in their buildings.
+
+
 
 ## Method
 The approach allows the quantification of the effects of passive measures and technological advancements on space cooling demands, integrating environmental, economic, and societal impacts. The methodology is structured to utilize open-source data sets for evaluating EU-wide cooling demand trends, starting with a bottom-up estimation based on national building stock distribution. The process involves calibrating building physics parameters to reflect passive cooling measures, leading to estimates of Theoretical Useful Energy Demand (TUED) and Practical Useful Energy Demand (PUED).
