@@ -116,7 +116,7 @@ This approach not only provides insights into the direct impacts of cooling tech
 ### National Level
 Here, the sample run of the calculation module for Austria is performed on a national level. 
 1. Area type selection: Select the NUTS1 on the top right area selection option.
-2. Region Selection option: Select the NUTS1 region Austria
+2. Region Selection option: Select the NUTS1 region Praha
 3. Go to the calculation module tab and select the CM-Economic Feasibility
 4. Now, we provide the input parameters to the CM. Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
    - Select the Assessment Type as National as we are performing a National level assessment. The results from the CM could be an input to the National Comprehensive Assessment Report.
@@ -127,7 +127,7 @@ Here, the sample run of the calculation module for Austria is performed on a nat
    - Lifetime of the technology and measures can be adjusted, based on literature and average value define this as 10 years for this example
 5. Run the CM
 6. Example Results:
-   - Baseline SEER: Based on literature the current SEER value for Austria. Future scenarios are based on this
+   - Baseline SEER: Based on literature the current SEER value for Czech Republic. Future scenarios are based on this
    - Base year Useful energy demand for Base Scenario: This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
    - 2050 Useful energy demand for Base Scenario: This is the projected 2050 demand for the base scenario.
    - 2050 Useful energy demand for Selected Scenario: This is the projected 2050 demand for the scenario we have defined based on the input parameters.
@@ -144,6 +144,30 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 ![CM4_5](https://github.com/user-attachments/assets/7cc3bd2c-c43a-4701-85b3-55f485c44474)
 
 ### Building Level
+1. Area type selection: Select the NUTS1 on the top right area selection option.
+2. Region Selection option: Select the NUTS1 region Czech Republic.
+3. Go to the calculation module tab and select the CM-Economic Feasibility.
+4. Now, we provide the input parameters to the CM. Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
+   - Select the Assessment Type as Building level as we are performing a building level assessment. 
+   - Select the passive measure efficiency. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in the Czech Republic. The underlying assumptions and passive measure combination details are in the method section above.
+   - Select Diffusion Rates of Active Measures: Here, for building level assessment, we just select "Yes- the presence of active cooling measure," indicating that the building under consideration has the existence of a cooling supply technology.
+   - Select Efficiency of Active Measure: Here, you need to select the type of active measure, which is defined by the efficiency of the technology. A high level of efficiency indicates higher upfront investment but lower operation costs. 
+   - Select the building type: Here, you can choose the type of building based on which the space cooling demand for the building is calculated. Multiple residential and non-residential options of building archetypes can be selected.
+   - Enter the gross floor area of the building: Here, you need to enter the total gross floor area of your building. 
+   - Define the discount rate. For this example, we assume 5%.
+   - Lifetime of the technology and measures can be adjusted, based on literature and average value define this as 10 years for this example
+5. Run the CM
+6. Example Results:
+   - Baseline SEER: Based on the literature, the current SEER value for the Czech Republic. Future scenarios are based on this
+   - Useful Energy Demand without interventions: This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
+   - Useful energy demand with selected active and passive measure: This is the calculated demand if there is the uptake of defined passive measure and technology improvement.
+   - Useful Energy Demand Savings compared to Baseline: Percentage useful energy savings from the intervention of the measures. 
+   - Final Energy Demand savings compared to Baseline: Percentage final energy savings from the intervention of the measures. 
+   - Scenario Description: Definition of the defined scenario.
+   - Chart 1: Comparison of Baseline and selected scenario.
+   - Chart 2: Break down of the total investment required for the selected scenario compared against the baseline
+   - Chart 3: Comparison of levelized cost of cooling on useful energy demand of the two scenarios.
+
 ![CM4_B1](https://github.com/user-attachments/assets/7879b03b-3d41-4170-9d50-fa3f97e98e84)
 ![CM4_B2](https://github.com/user-attachments/assets/983fffd6-3bec-4108-9f28-4094390e2af6)
 ![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
