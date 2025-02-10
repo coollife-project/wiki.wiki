@@ -1,3 +1,6 @@
+---
+title: "About the Wiki"
+---
 
 ## CoolLIFE Wiki
 The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE toolbox and Knowledge HUb. It consists of the following main parts:
@@ -20,32 +23,87 @@ The Calculation Modules section provides an in-depth explanation of concepts and
 
 **[Go To Top](#top)**
 
-## How To Cite
 
 
-Aadit Malla,in CoolLIFE-Wiki, CoolLIFE Platform Welcome page
+## How To Edit This Wiki
 
-## Authors And Reviewers
+### First Steps
 
-This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
+To be able to edit this wiki, make sure that:
 
-This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
-## License
+- ✅ You have a GitHub account.
+- ✅ You are logged in to GitHub.
+- ✅ You have been added as a contributor to this wiki.
 
-**[Go To Top](#top)**
-Copyright © 2024-2025: Aadit Malla
-
-Creative Commons Attribution 4.0 International License
-
-This work is licensed under a Creative Commons CC BY 4.0 International License.
-
-SPDX-License-Identifier: CC-BY-4.0
-
-License-Text: https://spdx.org/licenses/CC-BY-4.0.html
-## Acknowledgement
+### Edit Page
 
 **[Go To Top](#top)**
 
-We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://www.hotmaps-project.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
+- Click `Edit Page` at top right.
+- Edit content in GitHub wiki frontend.
+- Use `Preview` to see your changes.
+- Click `Save Page` at bottom right.
+- Changes take time to be visible in read frontend.
+
+### Edit Page Title
+
+**[Go To Top](#top)**
+
+- Click `Edit Page` at top right.
+- Edit part after `title: ` in GitHub wiki frontend.
+- Use `Preview` to see your changes.
+- Click `Save Page` at bottom right.
+- Changes take time to be visible in read frontend.
+
+### Markdown How To
+
+
+- [Markdown Cheat Sheet ~ markdownguide.org](https://www.markdownguide.org/cheat-sheet/)
+- [Markdown Basic Syntax ~ markdownguide.org](https://www.markdownguide.org/basic-syntax/)
+
+### Create New Page
+
+
+- Click `Edit Page` at top right.
+- Click `New Page` in GitHub wiki frontend.
+- Use `Preview` to see your changes.
+- Click `Save Page` at bottom right.
+- Changes take time to be visible in read frontend.
+
+### Delete Page
+
+- Click `Edit Page` at top right.
+- Click `Delete page` in GitHub wiki frontend.
+- Confirm `Are you sure?` dialogue.
+- Changes take time to be visible in read frontend.
+
+### See Page History
+
+- Click `Edit Page` at top right.
+- Click `Page history` in GitHub wiki frontend.
+
+<!-- ## Link To Wiki Page
+
+**[Go To Top](#top)**
+ -->
+
+
+## Add Or Link To Image
+
+**[Go To Top](#top)**
+
+
+
+## Add Or Link To Video
+
+**[Go To Top](#top)**
+
+
+
+<!-- ## Edit Page URL / Filename
+
+**[Go To Top](#top)**
+ -->
+
 
 **[Go To Top](#top)**
