@@ -19,7 +19,7 @@ With the application of the tool the user will be able to:
     - legal and regulatory measures to be taken into consideration concerning selected interventions. 
     - how to apply demand response (DR) and shift load from peak to off-peak hours or maximizing photovoltaics (PV)-self-consumption by SC devices.
 
-The CoolLIFE Toolbox was developed by leading research institutions across Europe together with city administrations. Go on the website by clicking [here](https://coollife.revolve.media/) and discover your city’s climate-neutral energy future.
+[The CoolLIFE Toolbox](https://tool.coollifeproject.eu/map) was developed by leading research institutions across Europe together with city administrations. Go on the website by clicking [here](https://coollife.revolve.media/) and discover your city’s climate-neutral energy future.
 
 ***
 
