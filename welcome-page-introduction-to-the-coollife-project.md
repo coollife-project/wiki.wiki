@@ -24,6 +24,9 @@ In addition, the tools will be validated through stakeholder feedback and case s
 
 Finally, the project outlines a strategy to guarantee the broad usability, adaptability, and long-term application of the tool and knowledge hub, both during and after the project. This includes demonstrating how the tools can support planning documents such as National Energy and Climate Plans (NECPs) and Comprehensive Assessments.
 
+The CoolLIFE project is carried out by leading research institutions across Europe together with city administrations. 
+
+
 **[Go To Top](#top)**
 
 
@@ -42,7 +45,8 @@ With the application of the tool the user will be able to:
     - legal and regulatory measures to be taken into consideration concerning selected interventions. 
     - how to apply demand response (DR) and shift load from peak to off-peak hours or maximizing photovoltaics (PV)-self-consumption by SC devices.
 
-The CoolLIFE Toolbox was developed by leading research institutions across Europe together with city administrations. 
+To learn more about the tool, feel free to navigate through the sections on the sidebar.
+
 
 Click [here](https://tool.coollifeproject.eu/map) and start assessing the space cooling demand of your municipality!
 
@@ -51,6 +55,8 @@ Click [here](https://tool.coollifeproject.eu/map) and start assessing the space 
 ## CoolLIFE Knowledge Hub
 
 The CoolLIFE Knowledge Hub is a comprehensive online repository of curated data and resources aligned with the FAIR principle (Findable, Accessible, Interoperable, and Reusable). It provides access to quality-controlled datasets, research, and information on energy consumption, the influence of occupant behaviour, and funding opportunities, among others. The hub helps bridge data gaps in space cooling and supports informed decision-making for sustainable cooling solutions.
+
+To learn more about the Knowledge Hub, check out [this section](the-coollife-knowledge-hub.md).
  
 Go on the [project website](https://coollife.revolve.media/) or click directly [here](https://knowledgehub.coollifeproject.eu/) to access the online repository. 
 
