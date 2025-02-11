@@ -80,7 +80,7 @@ Here you can spot at first glance 3 parts of the user interface:
 
 The [**Figure 2**](#figure2)) below shows the appearance of the tools:
 
-![CoolLIFE_tools](https://github.com/coollife-project/wiki/blob/gh-pages/assets/images/cool-life-tool_Figure2_coolife_tool_layout.png)
+![CoolLIFE_tools](../assets/images/cool-life-tool_Figure2_coolife_tool_layout.png)
 
 **Figure 2:** *The layout of the tools*
 
