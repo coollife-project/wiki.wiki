@@ -18,35 +18,23 @@ Depending on the layers and region you selected results for your configuration a
 
 **[Go To Top](#top)**
 
-
-
 ## Selection of tiles and working region
 
 ### Selection of tiles
 You can choose the territorial scale that you want to analyze (NUTS regions or hectare level) and set the tile of the map
-
 There are the following configurations possible
 
-
-![select a region](https://github.com/user-attachments/assets/a4071b7b-6594-4291-bbbc-75c2adee1074)
-
-
-1. Zoom in and Zoom out the map
-2. Show the NUTS boundaries to select specific NUTS regions or use hectare to customize your [selection](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_selection-tools)
-3. Use OpenStreetMap tile or Satelite tile
-**[Go To Top](#top)**
 
 ### Selection of working region
 Once the working tiles are selected, the map is displayed in showing spatial division in terms of the selected tiles. The user can select the region of interest. 
 
 
-## Layers Ribon
-By pressing this Ribon a sidebar with different available layers is shown on the left.
+"Retrieve Indicators Of A Selected Area"
+---
 
-The following layers can be found and visualized:
-![layer_selection](https://github.com/user-attachments/assets/c9a66d15-1d3b-4170-9c39-9de502b89fac)
-![layer_list](https://github.com/user-attachments/assets/dc128bd3-1dea-4748-9aa4-83dbe1b1cb6c)
-![layer_details](https://github.com/user-attachments/assets/7432837c-7a36-4cf1-986e-8ca6fb6c640d)
+When the user loads a layer or runs a calculation module, the results appear on the right side of the screen in the results section. The results consist of two parts: Indicators and Charts. The indicators illustrate the quantitative values, whereas different charts depending on the CMs can be seen.
+
+![CM1_sample_run2](https://github.com/user-attachments/assets/a2c80490-b640-4d08-b4c6-5a8d3b788acd)
 
 
 "Access To Calculation Modules"
@@ -84,44 +72,6 @@ Below you see the currently available modules. In the lower part, the stand-alon
 4. TECHNOLOGIES AND MEASURES
 5. LEGAL AND REGULATORY LAYERS
 6. FI MAPPING
-
-
-"Retrieve Indicators Of A Selected Area"
----
-
-When the user loads a layer or runs a calculation module, the results appear on the right side of the screen in the results section. The results consist of two parts: Indicators and Charts. The indicators illustrate the quantitative values, whereas different charts depending on the CMs can be seen.
-
-![CM1_sample_run2](https://github.com/user-attachments/assets/a2c80490-b640-4d08-b4c6-5a8d3b788acd)
-
-
-## User Account Functionalities
-
-
-### Connect
-Here you can:
-- Create an account
-- Log-in into your account to save your progress
-- Or reset your password if you forget it
-
-### Login
-After [registering](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#register) and activating your account you should be able to login with your email and password (see [Fig.4](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig4) below).
-
-*Fig.4.: Login Form*
-
-### Register
-
-Here you can create an account for the CoolLIFE website. After submitting the [form](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig5) you will receive an email for activating your account. With your account, you will be able to save your progress.
-
-
-
-*Fig.5.: Registration Form*
-
-### Recover
-
-If you ever forget your password you can recover it under this menu (see [Fig.6.](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig6) below). Please be aware of setting a new password afterward.
-
-*Fig.6.: Recover Form*
-
 
 
 ## How To Cite
