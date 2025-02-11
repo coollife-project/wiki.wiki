@@ -43,19 +43,21 @@ The CoolLIFE Knowledge Hub is a comprehensive online repository of curated data 
  
 Go on the [project website](https://coollife.revolve.media/) or click directly [here](https://knowledgehub.coollifeproject.eu/) to access the online repository. 
 
-
 **[Go To Top](#top)**
 
 ## How To Cite
 
-
 Aadit Malla, in CoolLIFE Wiki, CoolLIFE Platform Welcome page
+
+**[Go To Top](#top)**
 
 ## Authors And Reviewers
 
 This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
 
 This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
+
+**[Go To Top](#top)**
 
 ## License
 
