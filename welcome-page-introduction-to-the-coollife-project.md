@@ -28,7 +28,9 @@ With the application of the tool the user will be able to:
     - legal and regulatory measures to be taken into consideration concerning selected interventions. 
     - how to apply demand response (DR) and shift load from peak to off-peak hours or maximizing photovoltaics (PV)-self-consumption by SC devices.
 
-[The CoolLIFE Toolbox](https://tool.coollifeproject.eu/map) was developed by leading research institutions across Europe together with city administrations. Click [here](https://tool.coollifeproject.eu/map) and start assessing the space cooling demand of your municipality!
+The CoolLIFE Toolbox was developed by leading research institutions across Europe together with city administrations. 
+
+Click [here](https://tool.coollifeproject.eu/map) and start assessing the space cooling demand of your municipality!
 
 **[Go To Top](#top)**
 
