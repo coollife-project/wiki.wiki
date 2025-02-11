@@ -2,7 +2,7 @@
 title: "About the Tool"
 ---
 
-## Overview
+## Purpose
 
 With the application of the CoolLIFE Tool, users will be able to:
 
@@ -24,6 +24,8 @@ With the application of the CoolLIFE Tool, users will be able to:
     - Load shifting from peak to off-peak hours
     - Maximizing PV self-consumption through SC devices.
 
+**[Go To Top](#top)**
+
 ## Accessing the Tool
 
 You can access the CoolLIFE Tool via the following link: 👉 [https://tool.coollifeproject.eu](https://tool.coollifeproject.eu)
@@ -36,6 +38,8 @@ The CoolLIFE GUI features a GIS-based interface designed for intuitive interacti
 - Links to the CoolLIFE project website and relevant data repositories
 
 ![initial_page](https://github.com/user-attachments/assets/7a0a62e2-a628-46d4-92d4-284a8628a31c)
+
+**Figure 1:** *Initial page of the CoolLIFE Tool displaying the disclaimer and supported browser information.*
 
 **[Go To Top](#top)**
 
