@@ -69,20 +69,20 @@ Here you can spot at first glance 3 parts of the user interface:
 
 ### Map Viewer
 
-- Zoom: Adjust the map scale (NUTS or hectare) and choose between map views (street or satellite).
+- Zoom: Adjust the map scale (NUTS or hectare) 
+- Style: Choose between map views (street or satellite).
 
+The [**Figure 2**](#figure2)) below shows the map viewer awith the tools:
+
+![CoolLIFE Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2_coolife_tool_layout.png)
+
+**Figure 2:** *The layout of the tools*
 
 ### Left Toolbar
 
 1. **Tools**: tools for [selecting a region](select-a-region.md)
 2. **Layers**: include various [indicators to be retrieved](retrieve-indicators-of-a-selected-area.md) for the previously selected area
 3. **Calculation Modules**: tools for specific calculations 
-
-The [**Figure 2**](#figure2)) below shows the appearance of the tools:
-
-![CoolLIFE Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2_coolife_tool_layout.png)
-
-**Figure 2:** *The layout of the tools*
 
 ### Top Toolbar
 - Link to the CoolLIFE website
