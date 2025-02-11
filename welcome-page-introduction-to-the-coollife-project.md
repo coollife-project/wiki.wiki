@@ -8,6 +8,8 @@ For decades, building space cooling (SC) demand has increased steadily in Europe
 
 The CoolLIFE project addresses the increasing demand for space cooling in the EU by promoting sustainable cooling solutions. The project has developed two main resources to support public and private decision-making, planning, and implementation processes for efficient cooling strategies: the CoolLIFE Analysis Tool (in brief, CoolLIFE Tool) and the CoolLIFE Knowledge Hub.
 
+Check out the website by clicking [here](https://coollife.revolve.media/) and discover your city’s climate-neutral energy future.
+
 ## CoolLIFE Tool
 
 The CoolLIFE Tool is an open-source online software that allows mapping of the SC demand of the EU27’s buildings from the hectare to continent level, providing indications to best meet actual and future cooling demand while promoting the implementation of innovative, efficient SC solutions (best available technologies). The tool will also provide comfort, lifestyle, and user behaviour indications for different territories, demand-side management and demand response measures, as well as economic, policy, and regulatory conditions.
@@ -23,13 +25,16 @@ With the application of the tool the user will be able to:
     - legal and regulatory measures to be taken into consideration concerning selected interventions. 
     - how to apply demand response (DR) and shift load from peak to off-peak hours or maximizing photovoltaics (PV)-self-consumption by SC devices.
 
-[The CoolLIFE Toolbox](https://tool.coollifeproject.eu/map) was developed by leading research institutions across Europe together with city administrations. Go on the website by clicking [here](https://coollife.revolve.media/) and discover your city’s climate-neutral energy future.
+[The CoolLIFE Toolbox](https://tool.coollifeproject.eu/map) was developed by leading research institutions across Europe together with city administrations. Click [here](https://tool.coollifeproject.eu/map) and start assessing the space cooling demand of your municipality!
 
 **[Go To Top](#top)**
 
 ## CoolLIFE Knowledge Hub
 
 The CoolLIFE Knowledge Hub is a comprehensive online repository of curated data and resources aligned with the FAIR principle (Findable, Accessible, Interoperable, and Reusable). It provides access to quality-controlled datasets, research, and information on energy consumption, the influence of occupant behaviour, and funding opportunities, among others. The hub helps bridge data gaps in space cooling and supports informed decision-making for sustainable cooling solutions.
+ 
+Go on the [project website](https://coollife.revolve.media/) or click directly [here](https://knowledgehub.coollifeproject.eu/) to access the online repository. 
+
 
 **[Go To Top](#top)**
 
