@@ -6,7 +6,10 @@ title: "CoolLIFE Platform Welcome page"
 
 For decades, building space cooling (SC) demand has increased steadily in Europe (EU27) and is expected to rise even more in the coming years (2030/2050). This increasing cooling demand pattern highlights the need to prioritize cooling on an equal footing with heating in energy planning. 
 
-The CoolLIFE project addresses the increasing demand for space cooling in the EU by promoting sustainable cooling solutions. The project has developed two main resources to support public and private decision-making, planning, and implementation processes for efficient cooling strategies: the CoolLIFE Analysis Tool (in brief, CoolLIFE Tool) and the CoolLIFE Knowledge Hub.
+The CoolLIFE project addresses the increasing demand for space cooling in the EU by developing and promoting two main resources that will support public and private decision-making, planning, and implementation processes for efficient cooling strategies: 
+
+- the CoolLIFE Analysis Tool (in brief, CoolLIFE Tool) 
+- the CoolLIFE Knowledge Hub.
 
 Check out the website by clicking [here](https://coollife.revolve.media/) and discover your city’s climate-neutral energy future.
 
