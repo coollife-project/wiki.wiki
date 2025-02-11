@@ -2,29 +2,48 @@
 title: "About the Tool"
 ---
 
-## Introduction
+## Overview
 
+With the application of the CoolLIFE Tool, users will be able to:
 
-CoolLIFE is an open-source online tool designed to support energy planning at both local and national levels. It provides a quick estimate of cooling demand for any European region and assesses the local renewable energy potential to meet this demand. By using detailed data and CoolLIFE’s advanced calculation modules, you can develop more in-depth cooling strategies. This tool helps you make informed decisions for areas like villages, towns, cities, regions, or even individual buildings.
+1. Map space cooling (SC) demand of buildings across the EU-27 at various spatial levels, from 100 x 100 m grids to NUTS0 (continental level), based on:
 
-Developed by top European research institutions in collaboration with city administrations, CoolLIFE is your key to planning a climate-neutral energy future. Visit the website by clicking <here> to explore your city’s energy potential.
+- Energy intensity levels (specific energy demand in kWh/m²·year)
+- Total energy needs at different administrative levels (LAU2, LAU1, NUTS3, NUTS2, NUTS1, NUTS0)
 
-**[Go To Top](#top)**
+2. Gain insights on:
 
+- Meeting SC demand using local renewable energy sources (RES) and applying innovative, integrated solutions and best available technologies
+- The impact of comfort, lifestyle, and user behaviour on SC demand across regions, considering factors like:
+    - Energy needs and air-conditioning patterns
+    - Culturally influenced comfort expectations
+    - Regional differences in work schedules and adaptive routines
+- Economic feasibility of selected technologies and measures through cost-benefit analysis (CBA).
+- Relevant legal and regulatory frameworks for implementing SC interventions.
+- Strategies for demand response (DR), including:
+    - Load shifting from peak to off-peak hours
+    - Maximizing PV self-consumption through SC devices.
 
-## Accessing the toolbox
+## Accessing the Tool
 
-Once the toolbox is opened, the disclaiming page is shown. Besides the disclaimer message, additional information regarding supported browsers, the objectives of the CoolLIFE project, the link to the CoolLIFE project website and the data repositories is provided.
-![Disclaimer](https://github.com/user-attachments/assets/dde09e05-b617-4d3a-877f-8e0909b73871)
+You can access the CoolLIFE Tool via the following link: 👉 [https://tool.coollifeproject.eu](https://tool.coollifeproject.eu)
 
+The CoolLIFE GUI features a GIS-based interface designed for intuitive interaction. Upon opening the toolbox, you’ll first encounter the disclaimer page, which provides:
 
-
-The CoolLIFE GUI is a GIS-based interface. By closing the disclaiming page, the user sees the map of Europe. By default, the cold demand density map of EU-27 countries and NUTS 2 boundaries are depicted. In addition to these two maps, some tools and buttons can be seen in GUI. These tools are illustrated in the following figure.
+- A disclaimer message
+- Information on supported browsers
+- An overview of the CoolLIFE project objectives
+- Links to the CoolLIFE project website and relevant data repositories
 
 ![initial_page](https://github.com/user-attachments/assets/7a0a62e2-a628-46d4-92d4-284a8628a31c)
 
-
 **[Go To Top](#top)**
+
+## Key Features
+
+List the main functions
+
+## User Guide Interface
 
 Here you can spot at first glance 3 parts of the user interface:
 
@@ -90,12 +109,18 @@ Depending on the layers and region you selected results for your configuration a
 ![CM1_sample_run2](https://github.com/user-attachments/assets/82ef53aa-ff07-480b-9f16-6a0d5fae37ea)
 
 
+## General workflow
+
+
+**[Go To Top](#top)**
+
 ## How To Cite
-Aadit Malla,in CoolLIFE-Wiki, The CoolLIFE Tool
+Aadit Malla, in CoolLIFE-Wiki, The CoolLIFE Tool
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
+
 This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
 
 This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
@@ -103,6 +128,7 @@ This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/e
 **[Go To Top](#top)**
 
 ## License
+
 Copyright © 2024-2025: Aadit Malla
 
 Creative Commons Attribution 4.0 International License
