@@ -1,5 +1,5 @@
 ---
-title: "CoolLIFE Platform Welcome page"
+title: "About the Project"
 ---
 
 ## CoolLIFE Project
