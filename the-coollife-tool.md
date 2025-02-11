@@ -52,7 +52,7 @@ To proceed, simply press 'GO TO APP' icon.
 Once the disclaimer is closed, the main map interface appears, displaying:
 
 - The satellite map of EU-27 countries
-- Boundaries for regional reference (with NUTS0 being the default selection)
+- Boundaries for regional reference (with NUTS0 being the default selection).
 
 This map serves as the starting point for all analyses. You can zoom, pan, and explore different regions to visualize SC demand at various spatial levels.
 
@@ -67,7 +67,7 @@ The user interface is immediately divided into three distinct sections:
 
 3. [**Top Toolbar**](#Top-Toolbar): features tools for searching locations, recentering the map, accessing relevant resources, and managing user profiles with login options.
 
-The [**Figure 2**](#figure2)) below shows the user interface and the toolbars of the Tool:
+The [**Figure 2**](#figure2) below shows the user interface and the toolbars of the Tool:
 
 ![CoolLIFE Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2_coolife_tool_layout.png)
 
@@ -80,7 +80,7 @@ The [**Figure 2**](#figure2)) below shows the user interface and the toolbars of
 
 ### Right Toolbar
 
-The following features are included:
+The following features are included here:
 
     - *Selectable areas*: Choose spatial levels such as NUTS 0–3, LAU2, or hectare grids.
     - *Background maps*: Switch between satellite imagery and road maps for different visualization styles.
@@ -89,8 +89,8 @@ The following features are included:
 ### Left Toolbar
 
 1. **Tools**: tools for [selecting a region](select-a-region.md)
-2. **Layers**: include various [indicators to be retrieved](retrieve-indicators-of-a-selected-area.md) for the previously selected area
-3. **Calculation Modules**: tools for specific calculations 
+2. **Layers**: include various [indicators to be retrieved](retrieve-indicators-of-a-selected-area.md) for the previously selected area.
+3. **Calculation Modules**: tools for specific [calculations](cm-1-space-cooling-demand.md) for the previously selected area.
 
 ### Top Toolbar
 - Link to the CoolLIFE website
