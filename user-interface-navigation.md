@@ -1,6 +1,8 @@
-## User Guide Interface
+---------------
+Title: "User Interface & Navigation"
+---------------
 
-### Accessing the Tool
+## Accessing the Tool
 
 You can access the CoolLIFE Tool via the following link: 👉 [https://tool.coollifeproject.eu](https://tool.coollifeproject.eu)
 
@@ -19,7 +21,7 @@ To proceed, simply press 'GO TO APP' icon.
 
 **[Go To Top](#top)**
 
-### Interface Layout and Navigation
+## Interface Layout and Navigation
 
 Once the disclaimer is closed, the main map interface appears, displaying:
 
@@ -47,8 +49,6 @@ The [**Figure 2**](#figure2) below shows the user interface and the toolbars of 
 
 **[Go To Top](#top)**
 
-## Key Features
-
 ### Right Toolbar
 
 The following features are included here:
@@ -69,22 +69,6 @@ The following features are included here:
 - Go To Place: Zoom in to a specific region by typing the name. 
 - Survey: Link to a survey regarding the tool. 
 - Connect: Register and login into the web application in order to save your work. 
-
-## General workflow
-
-1. Tool for the selection of regions
-2. Create a custom square region
-3. Create a custom circle region
-4. Create a custom polygon region
-5. Upload a GeoJSON object to use a custom area selection
-
-## Show Results
-**[Go To Top](#top)**
-Depending on the layers and region you selected results for your configuration are shown in a sidebar at the right of your screen
-
-![CM1_sample_run2](https://github.com/user-attachments/assets/82ef53aa-ff07-480b-9f16-6a0d5fae37ea)
-
-
 **[Go To Top](#top)**
 
 ## How To Cite
