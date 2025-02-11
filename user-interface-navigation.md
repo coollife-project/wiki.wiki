@@ -1,6 +1,7 @@
----------------
-Title: "User Interface & Navigation"
----------------
+---
+title: "User Interface & Navigation"
+---
+
 
 ## Accessing the Tool
 
