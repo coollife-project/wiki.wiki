@@ -49,27 +49,6 @@ The [**Figure 2**](#figure2) below shows the user interface and the toolbars of 
 
 **[Go To Top](#top)**
 
-### Right Toolbar
-
-The following features are included here:
-
-- **Selectable areas**: Choose spatial levels such as NUTS 0–3, LAU2, or hectare grids.
-- **Background maps**: Switch between satellite imagery and road maps for different visualization styles.
-- **Zoom Controls**: Easily zoom in and out to explore regions at various scales.
-
-### Left Toolbar
-
-1. **Tools**: tools for [selecting a region](select-a-region.md)
-2. **Layers**: include various [indicators to be retrieved](retrieve-indicators-of-a-selected-area.md) for the previously selected area.
-3. **Calculation Modules**: tools for specific [calculations](cm-1-space-cooling-demand.md) for the previously selected area.
-
-### Top Toolbar
-
-- Project logo: Link to the CoolLIFE website. 
-- Go To Place: Zoom in to a specific region by typing the name. 
-- Survey: Link to a survey regarding the tool. 
-- Connect: Register and login into the web application in order to save your work. 
-**[Go To Top](#top)**
 
 ## How To Cite
 Aadit Malla, in CoolLIFE-Wiki, The CoolLIFE Tool
