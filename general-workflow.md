@@ -2,32 +2,16 @@
 title: "General Workflow"
 ---
 
-## General workflow
+Steps:
 
-1. Tool for the selection of regions
-2. Create a custom square region
-3. Create a custom circle region
-4. Create a custom polygon region
-5. Upload a GeoJSON object to use a custom area selection
-
-## Show Results
-**[Go To Top](#top)**
-Depending on the layers and region you selected results for your configuration are shown in a sidebar at the right of your screen
-
-![CM1_sample_run2](https://github.com/user-attachments/assets/82ef53aa-ff07-480b-9f16-6a0d5fae37ea)
-
-**[Go To Top](#top)**
-
-## Selection of tiles and working region
-
-### Selection of tiles
-You can choose the territorial scale that you want to analyze (NUTS regions or hectare level) and set the tile of the map
-There are the following configurations possible
-
-
-### Selection of working region
-Once the working tiles are selected, the map is displayed in showing spatial division in terms of the selected tiles. The user can select the region of interest. 
-
+1. Define a territorial scale
+2. Select a region
+3. Enable the Layer Section
+4. Go to the Calculation Modules Tab
+5. Access your desired module
+6. Define the parameters, give a name to the run and run the module
+7. results are shown in the results bar and in the map
+cm_access.png
 
 "Retrieve Indicators Of A Selected Area"
 ---
