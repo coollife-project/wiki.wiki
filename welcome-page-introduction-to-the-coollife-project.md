@@ -13,6 +13,9 @@ The CoolLIFE project addresses the increasing demand for space cooling in the EU
 
 Check out the website by clicking [here](https://coollife.revolve.media/) and discover your city’s climate-neutral energy future.
 
+**[Go To Top](#top)**
+
+
 ## CoolLIFE Tool
 
 The CoolLIFE Tool is an open-source online software that allows mapping of the SC demand of the EU27’s buildings from the hectare to continent level, providing indications to best meet actual and future cooling demand while promoting the implementation of innovative, efficient SC solutions (best available technologies). The tool will also provide comfort, lifestyle, and user behaviour indications for different territories, demand-side management and demand response measures, as well as economic, policy, and regulatory conditions.
@@ -56,7 +59,6 @@ This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/e
 
 ## License
 
-**[Go To Top](#top)**
 Copyright © 2024-2025: Aadit Malla
 
 Creative Commons Attribution 4.0 International License
@@ -67,9 +69,9 @@ SPDX-License-Identifier: CC-BY-4.0
 
 License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 
-## Acknowledgement
-
 **[Go To Top](#top)**
+
+## Acknowledgement
 
 We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://www.hotmaps-project.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
 
