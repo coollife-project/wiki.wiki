@@ -58,7 +58,7 @@ This map serves as the starting point for all analyses. You can zoom, pan, and e
 
 The user interface is immediately divided into three distinct sections:
 
-1. Map Viewer and Right Toolbar
+1. **Map Viewer and Right Toolbar**
 
     - **Map Viewer** a GIS-based interface for visualizing spatial data, overlaying data layers, and performing interactive analyses. 
     - [**Right Toolbar**](#Right-Toolbar) provides tools for selecting spatial areas, switching basemap styles, and controlling zoom levels for interactive map navigation.
@@ -74,7 +74,6 @@ The [**Figure 2**](#figure2) below shows the user interface and the toolbars of 
 **Figure 2:** *The user interface and layout of the toolbars*
 
 **[Go To Top](#top)**
-
 
 ## Key Features
 
@@ -93,18 +92,21 @@ The following features are included here:
 3. **Calculation Modules**: tools for specific [calculations](cm-1-space-cooling-demand.md) for the previously selected area.
 
 ### Top Toolbar
-- Link to the CoolLIFE website
-- [Go To Place:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_go-to-place) zoom in to a specific region by typing the name,
-- [Feedback:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_feedback) give us feedback regarding the tool
-- [Connect:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_connect) register and login into the web application in order to save your work
+
+- Project logo: Link to the CoolLIFE website. 
+- Go To Place: Zoom in to a specific region by typing the name. 
+- Survey: Link to a survey regarding the tool. 
+- Connect: Register and login into the web application in order to save your work. 
 
 ### Connect
+
 Here you can:
-- Create an account
-- Log-in into your account to save your progress
-- Or reset your password if you forget it
+- Create an account 
+- Log-in into your account to save your progress 
+- Or reset your password if you forget it 
 
 ### Login
+
 After registering and activating your account, you should be able to log in with your email and password. The login options will be available in the CoolLIFE tool soon.
 
 ### Register
@@ -117,7 +119,7 @@ If you ever forget your password you can recover it under this menu. Please be a
 
 
 ### Go To Place
-You can zoom to a specified region by typing its name (see animation below)
+
 
 
 
