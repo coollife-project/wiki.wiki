@@ -6,7 +6,11 @@ title: "CoolLIFE Platform Welcome page"
 
 For decades, building space cooling (SC) demand has increased steadily in Europe (EU27) and is expected to rise even more in the coming years (2030/2050). This increasing cooling demand pattern highlights the need to prioritize cooling on an equal footing with heating in energy planning. 
 
-CoolLIFE offers an open-source online software that allows mapping of the SC demand of the EU27’s buildings from the hectare to continent level, providing indications to best meet actual and future cooling demand while promoting the implementation of innovative, efficient SC solutions (best available technologies). The tool will also provide comfort, lifestyle, and user behaviour indications for different territories, demand-side management and demand response measures, as well as economic, policy, and regulatory conditions.
+The CoolLIFE project addresses the increasing demand for space cooling in the EU by promoting sustainable cooling solutions. The project has developed two main resources to support public and private decision-making, planning, and implementation processes for efficient cooling strategies: the CoolLIFE Analysis Tool (in brief, CoolLIFE Tool) and the CoolLIFE Knowledge Hub.
+
+## CoolLIFE Tool
+
+The CoolLIFE Tool is an open-source online software that allows mapping of the SC demand of the EU27’s buildings from the hectare to continent level, providing indications to best meet actual and future cooling demand while promoting the implementation of innovative, efficient SC solutions (best available technologies). The tool will also provide comfort, lifestyle, and user behaviour indications for different territories, demand-side management and demand response measures, as well as economic, policy, and regulatory conditions.
 
 With the application of the tool the user will be able to: 
 
@@ -21,7 +25,13 @@ With the application of the tool the user will be able to:
 
 [The CoolLIFE Toolbox](https://tool.coollifeproject.eu/map) was developed by leading research institutions across Europe together with city administrations. Go on the website by clicking [here](https://coollife.revolve.media/) and discover your city’s climate-neutral energy future.
 
-***
+**[Go To Top](#top)**
+
+## CoolLIFE Knowledge Hub
+
+The CoolLIFE Knowledge Hub is a comprehensive online repository of curated data and resources aligned with the FAIR principle (Findable, Accessible, Interoperable, and Reusable). It provides access to quality-controlled datasets, research, and information on energy consumption, the influence of occupant behaviour, and funding opportunities, among others. The hub helps bridge data gaps in space cooling and supports informed decision-making for sustainable cooling solutions.
+
+**[Go To Top](#top)**
 
 ## How To Cite
 
@@ -33,6 +43,7 @@ Aadit Malla, in CoolLIFE Wiki, CoolLIFE Platform Welcome page
 This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
 
 This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
+
 ## License
 
 **[Go To Top](#top)**
@@ -45,6 +56,7 @@ This work is licensed under a Creative Commons CC BY 4.0 International License.
 SPDX-License-Identifier: CC-BY-4.0
 
 License-Text: https://spdx.org/licenses/CC-BY-4.0.html
+
 ## Acknowledgement
 
 **[Go To Top](#top)**
