@@ -1,5 +1,5 @@
 ---
-title: "About CoolLIFE Project"
+title: "CoolLIFE Platform Welcome page"
 ---
 
 ## CoolLIFE Project
@@ -49,7 +49,7 @@ The Calculation Modules section provides an in-depth explanation of concepts and
 ## How To Cite
 
 
-Aadit Malla,in CoolLIFE-Wiki, CoolLIFE Platform Welcome page
+Aadit Malla, in CoolLIFE Wiki, CoolLIFE Platform Welcome page
 
 ## Authors And Reviewers
 
