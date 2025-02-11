@@ -98,34 +98,8 @@ The following features are included here:
 - Survey: Link to a survey regarding the tool. 
 - Connect: Register and login into the web application in order to save your work. 
 
-### Connect
-
-Here you can:
-- Create an account 
-- Log-in into your account to save your progress 
-- Or reset your password if you forget it 
-
-### Login
-
-After registering and activating your account, you should be able to log in with your email and password. The login options will be available in the CoolLIFE tool soon.
-
-### Register
-
-Here you can create an account for the CoolLIFE website. After submitting the form you will receive an email for activating your account. With your account, you will be able to save your progress.
-
-### Recover
-
-If you ever forget your password you can recover it under this menu. Please be aware of setting a new password afterward.
-
-
-### Go To Place
-
-
-
-
-
-
 ## General workflow
+
 1. Tool for the selection of regions
 2. Create a custom square region
 3. Create a custom circle region
