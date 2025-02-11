@@ -56,27 +56,35 @@ Once the disclaimer is closed, the main map interface appears, displaying:
 
 This map serves as the starting point for all analyses. You can zoom, pan, and explore different regions to visualize SC demand at various spatial levels.
 
-Here you can spot at first glance 3 parts of the user interface:
+The user interface is immediately divided into three distinct sections:
 
-1. Map Viewer: allows users to zoom and explore different regions, and displays the selected layers, adjusting map styles, such as road or satellite, and selecting the statistical level to select a region. 
-2. Left Toolbar: Includes the tools (i.e. ribbons) for selecting a region, layers, and calculation modules.
-3. Top Toolbar: Includes the map search bar, the user menu and the feedback button.
+1. Map Viewer and Right Toolbar
+
+    - **Map Viewer** a GIS-based interface for visualizing spatial data, overlaying data layers, and performing interactive analyses. 
+    - **Right Toolbar** provides tools for selecting spatial areas, switching basemap styles, and controlling zoom levels for interactive map navigation.
+
+2. **Left Toolbar**: contains the main operations of the tool, including layer selection, retrieving indicators, and running calculations.
+
+3. **Top Toolbar**: features tools for searching locations, recentering the map, accessing relevant resources, and managing user profiles with login options.
+
+The [**Figure 2**](#figure2)) below shows the user interface and the toolbars of the Tool:
+
+![CoolLIFE Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2_coolife_tool_layout.png)
+
+**Figure 2:** *The user interface and layout of the toolbars*
 
 **[Go To Top](#top)**
 
 
 ## Key Features
 
-### Map Viewer
+### Right Toolbar
 
-- Zoom: Adjust the map scale (NUTS or hectare) 
-- Style: Choose between map views (street or satellite).
+The following features are included:
 
-The [**Figure 2**](#figure2)) below shows the map viewer awith the tools:
-
-![CoolLIFE Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2_coolife_tool_layout.png)
-
-**Figure 2:** *The layout of the tools*
+    - *Selectable areas*: Choose spatial levels such as NUTS 0–3, LAU2, or hectare grids.
+    - *Background maps*: Switch between satellite imagery and road maps for different visualization styles.
+    - *Zoom Controls*: Easily zoom in and out to explore regions at various scales.
 
 ### Left Toolbar
 
