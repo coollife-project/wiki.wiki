@@ -47,7 +47,7 @@ To proceed, simply press 'GO TO APP' icon.
 
 **[Go To Top](#top)**
 
-### Main Map Interface
+### Interface Layout and Navigation
 
 Once the disclaimer is closed, the main map interface appears, displaying:
 
@@ -59,10 +59,36 @@ This map serves as the starting point for all analyses. You can zoom, pan, and e
 Here you can spot at first glance 3 parts of the user interface:
 
 1. Map Viewer: allows users to zoom and explore different regions, and displays the selected layers, adjusting map styles, such as road or satellite, and selecting the statistical level to select a region. 
-2. Left Toolbar: Includes the tools for selecting a region, layers, and calculation modules.
+2. Left Toolbar: Includes the tools (i.e. ribbons) for selecting a region, layers, and calculation modules.
 3. Top Toolbar: Includes the map search bar, the user menu and the feedback button.
 
-### Upper Toolbar
+
+## Key Features
+
+### Left Toolbar
+
+- **Tools**: tools for [selecting a region](select-a-region.md)
+- **Layers**: include various [indicators to be retrieved](retrieve-indicators-of-a-selected-area.md) for the previously selected area
+- **Calculation Modules**: tools for specific calculations 
+
+The figure below shows the appearance of the tools:
+![CoolLIFE_tools](https://github.com/user-attachments/assets/ecbb1f77-b887-4064-b45f-5ffd538ccf63)
+
+**Figure 2:** *The layout of the tools*
+
+1. Tool for the selection of regions
+2. Create a custom square region
+3. Create a custom circle region
+4. Create a custom polygon region
+5. Upload a GeoJSON object to use a custom area selection
+
+## Show Results
+**[Go To Top](#top)**
+Depending on the layers and region you selected results for your configuration are shown in a sidebar at the right of your screen
+
+![CM1_sample_run2](https://github.com/user-attachments/assets/82ef53aa-ff07-480b-9f16-6a0d5fae37ea)
+
+### Top Toolbar
 - Link to the CoolLIFE website
 - [Go To Place:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_go-to-place) zoom in to a specific region by typing the name,
 - [Feedback:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_feedback) give us feedback regarding the tool
@@ -91,32 +117,7 @@ You can zoom to a specified region by typing its name (see animation below)
 
 
 
-## Tools Ribon
 
-By Pressing this Ribon the selection tools will appear at the left of your screen.
-
-The figure below shows the appearance of the tools:
-![CoolLIFE_tools](https://github.com/user-attachments/assets/ecbb1f77-b887-4064-b45f-5ffd538ccf63)
-
-
-
-1. Tool for the selection of regions
-2. Create a custom square region
-3. Create a custom circle region
-4. Create a custom polygon region
-5. Upload a GeoJSON object to use a custom area selection
-
-
-## Show Results
-**[Go To Top](#top)**
-Depending on the layers and region you selected results for your configuration are shown in a sidebar at the right of your screen
-
-![CM1_sample_run2](https://github.com/user-attachments/assets/82ef53aa-ff07-480b-9f16-6a0d5fae37ea)
-
-
-## Key Features
-
-List the main functions
 
 ## General workflow
 
