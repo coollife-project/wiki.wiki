@@ -46,6 +46,15 @@ The following layers can be found and visualized:
 
 ### Calculation Modules
 
+Below you see the currently available modules. In the lower part, the stand-alone calculation modules are listed. Each one has a link to his dedicated wiki page or separate wiki and to his repository, as they are not an integral part of the CoolLIFE Toolbox.
+
+1. SPACE COOLING DEMAND
+2. ECONOMIC FEASIBILITY
+3. COMFORT LIFESTYLE AND USER BEHAVIOUR
+4. TECHNOLOGIES AND MEASURES
+5. LEGAL AND REGULATORY LAYERS
+6. FI MAPPING
+
 [Link Text](installation-guide.md)
 [Link Text](installation-guide.md)
 [Link Text](installation-guide.md)
