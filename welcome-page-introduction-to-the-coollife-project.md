@@ -13,6 +13,17 @@ The CoolLIFE project addresses the increasing demand for space cooling in the EU
 
 Check out the website by clicking [here](https://coollife.revolve.media/) and discover your city’s climate-neutral energy future.
 
+CoolLIFE will concentrate on two key areas:
+
+1. Comfort, lifestyle, and user behaviour, recognising the significant potential to reduce energy consumption by influencing occupant behaviour.
+2. The residential sector, due to the notable increase in energy demand for space cooling (SC) within this sector.
+
+The project will also explore natural, passive, and free cooling solutions—including nature-based approaches—which remain largely untapped but hold great potential for widespread use. Both tools will be developed collaboratively with the target user groups to ensure relevance and usability.
+
+In addition, the tools will be validated through stakeholder feedback and case studies conducted across Southern, Central, and Northern Europe. This approach aims to deliver user-friendly software tailored to real-world needs.
+
+Finally, the project outlines a strategy to guarantee the broad usability, adaptability, and long-term application of the tool and knowledge hub, both during and after the project. This includes demonstrating how the tools can support planning documents such as National Energy and Climate Plans (NECPs) and Comprehensive Assessments.
+
 **[Go To Top](#top)**
 
 
