@@ -1,5 +1,5 @@
 ---
-title: "Methodology Of Data Collection + Cross-checking"
+title: "Data Collection & Cross-checking Method"
 ---
 
 ## Introduction
