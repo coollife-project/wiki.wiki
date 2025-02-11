@@ -43,6 +43,42 @@ The following layers can be found and visualized:
 ![layer_list](https://github.com/user-attachments/assets/dc128bd3-1dea-4748-9aa4-83dbe1b1cb6c)
 ![layer_details](https://github.com/user-attachments/assets/7432837c-7a36-4cf1-986e-8ca6fb6c640d)
 
+By pressing the Layers button, a sidebar appears on the left side of the screen, displaying various types of layers available in the CoolLIFE Tool. Each layer comes with the following tools:
+•	Symbology: Displays the legend of the layer.
+•	Information: Provides a link to the GitLab repository with more detailed information about the data.
+•	Download Dataset: Allows downloading the default dataset for the layer.
+•	Download Layer: Enables downloading the specific data of the selected layer.
+Layer Categories
+There are two main categories of layers:
+•	Raster Layers: These layers represent continuous data across a grid, such as maps for cooling density or climate information.
+•	Vector Layers: These layers represent discrete data points, lines, or polygons, such as industrial sites or renewable energy potentials.
+•	Calculation Module Layers: These layers are generated as outcome of one calculation module.
+Raster Layers
+The following raster layers can be visualized:
+Buildings
+•	Heat density total
+•	Heat density residential sector
+•	Heat density non-residential sector
+•	Cooling density total
+•	Gross floor area total
+•	Gross floor area residential
+•	Gross floor area non-residential
+•	Building volumes total
+•	Building volumes residential
+•	Building volumes non-residential
+•	Share of gross floor area - constructions before 1975
+•	Share of gross floor area - constructions between 1975 and 1990
+•	Share of gross floor area - constructions between 1990 and 2000
+•	Share of gross floor area - constructions between 2000 and 2014
+R.E.S. Potential
+•	Geothermal potential Heat Conductivity
+Climate
+•	Average temperature
+•	Cooling degree days
+•	Heating degree days
+•	Solar radiation
+•	Wind speed
+
 
 ### Calculation Modules
 
