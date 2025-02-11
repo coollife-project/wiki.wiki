@@ -62,31 +62,27 @@ Here you can spot at first glance 3 parts of the user interface:
 2. Left Toolbar: Includes the tools (i.e. ribbons) for selecting a region, layers, and calculation modules.
 3. Top Toolbar: Includes the map search bar, the user menu and the feedback button.
 
+**[Go To Top](#top)**
+
 
 ## Key Features
 
+### Map Viewer
+
+- Zoom: Adjust the map scale (NUTS or hectare) and choose between map views (street or satellite).
+
+
 ### Left Toolbar
 
-- **Tools**: tools for [selecting a region](select-a-region.md)
-- **Layers**: include various [indicators to be retrieved](retrieve-indicators-of-a-selected-area.md) for the previously selected area
-- **Calculation Modules**: tools for specific calculations 
+1. **Tools**: tools for [selecting a region](select-a-region.md)
+2. **Layers**: include various [indicators to be retrieved](retrieve-indicators-of-a-selected-area.md) for the previously selected area
+3. **Calculation Modules**: tools for specific calculations 
 
-The figure below shows the appearance of the tools:
-![CoolLIFE_tools](https://github.com/user-attachments/assets/ecbb1f77-b887-4064-b45f-5ffd538ccf63)
+The [**Figure 2**](#figure2)) below shows the appearance of the tools:
+
+![CoolLIFE_tools](https://github.com/coollife-project/wiki/blob/gh-pages/assets/images/cool-life-tool_Figure2_coolife_tool_layout.png)
 
 **Figure 2:** *The layout of the tools*
-
-1. Tool for the selection of regions
-2. Create a custom square region
-3. Create a custom circle region
-4. Create a custom polygon region
-5. Upload a GeoJSON object to use a custom area selection
-
-## Show Results
-**[Go To Top](#top)**
-Depending on the layers and region you selected results for your configuration are shown in a sidebar at the right of your screen
-
-![CM1_sample_run2](https://github.com/user-attachments/assets/82ef53aa-ff07-480b-9f16-6a0d5fae37ea)
 
 ### Top Toolbar
 - Link to the CoolLIFE website
@@ -120,6 +116,17 @@ You can zoom to a specified region by typing its name (see animation below)
 
 
 ## General workflow
+1. Tool for the selection of regions
+2. Create a custom square region
+3. Create a custom circle region
+4. Create a custom polygon region
+5. Upload a GeoJSON object to use a custom area selection
+
+## Show Results
+**[Go To Top](#top)**
+Depending on the layers and region you selected results for your configuration are shown in a sidebar at the right of your screen
+
+![CM1_sample_run2](https://github.com/user-attachments/assets/82ef53aa-ff07-480b-9f16-6a0d5fae37ea)
 
 
 **[Go To Top](#top)**
