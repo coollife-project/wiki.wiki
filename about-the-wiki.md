@@ -15,13 +15,17 @@ The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE t
 
 These sections are accessible in all Wiki pages in the sidebar.
 
-[Data for the Tool](methodology-of-data-collection-cross-checking.md) provides information about CoolLIFE dataset repositories as well as methodologies for gathering these datasets.
+[Data for the Tool](methodology-of-data-collection-cross-checking.md) outlines information about CoolLIFE dataset repositories as well as methodologies for gathering these datasets.
 
-[CoolLIFE Tool Overview and User Guide](the-coollife-tool.md) section guides the user through the interface of the toolbox. The section covers all general aspects of the toolbox, which are related to the user experience, e.g. navigating through different parts of the toolbox, layer selection, retrieving indicators, data upload and export functionalities etc.
+[CoolLIFE Tool Overview and User Guide](the-coollife-tool.md) walks the user through the interface of the toolbox, covering all general aspects related to the user experience, such as navigating different sections, layer selection, retrieving indicators, and using data upload and export functionalities.
 
-[Calculation Modules of the Tool](cm-1-space-cooling-demand.md) provides an in-depth explanation of concepts and methodologies behind the calculation modules. Besides the explanation of the methodology, the provided examples and test runs for each calculation module help the user to obtain an understanding of input parameters and output results. 
+[Calculation Modules of the Tool](cm-1-space-cooling-demand.md) offer an in-depth explanation of the concepts and methodologies behind the calculation processes. Alongside methodological explanations, examples and test runs for each module help users understand the input parameters and interpret the output results.
 
-[Practical Use of the Tool](use-cases-for-different-target-groups-see-user-stories-in-t53.md) provides use Cases for different target groups and guideline to perform cooling analyses and planning (Comprehensive Assessments, NECPs, local strategies)
+[Practical Use of the Tool](use-cases-for-different-target-groups-see-user-stories-in-t53.md) showcases use cases for different target groups and serves as a guideline for performing cooling analyses and planning, including Comprehensive Assessments, NECPs, and local strategies.
+
+[CoolLIFE Knowledge Hub](the-coollife-knowledge-hub.md) provides information on the methods and key features of the CoolLIFE Knowledge Hub
+
+[Learning Centre](learning-center.md) introduces the user with the full training material of the project.
 
 
 **[Go To Top](#top)**
