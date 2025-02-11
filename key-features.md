@@ -13,8 +13,8 @@ The following features are included here:
 ## Left Toolbar
 
 1. **Tools**: tools for selecting a region, including a tool for:
-2. **Layers**: include various [indicators to be retrieved](retrieve-indicators-of-a-selected-area.md) for the previously selected area. 
-3. **Calculation Modules**: tools for specific [calculations](cm-1-space-cooling-demand.md) for the previously selected area.
+2. **Layers**: include various indicators for selected areas. 
+3. **Calculation Modules**: tools for specific calculations in selected areas.
 
 ### (Selection) Tools
 
@@ -44,6 +44,7 @@ The following layers can be found and visualized:
 ![layer_details](https://github.com/user-attachments/assets/7432837c-7a36-4cf1-986e-8ca6fb6c640d)
 
 By pressing the Layers button, a sidebar appears on the left side of the screen, displaying various types of layers available in the CoolLIFE Tool. Each layer comes with the following tools:
+
 - Symbology: Displays the legend of the layer.
 - Information: Provides a link to the GitLab repository with more detailed information about the data.
 - Download Dataset: Allows downloading the default dataset for the layer.
