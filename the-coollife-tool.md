@@ -81,9 +81,9 @@ The [**Figure 2**](#figure2) below shows the user interface and the toolbars of 
 
 The following features are included here:
 
-    - **Selectable areas**: Choose spatial levels such as NUTS 0–3, LAU2, or hectare grids.
-    - **Background maps**: Switch between satellite imagery and road maps for different visualization styles.
-    - **Zoom Controls**: Easily zoom in and out to explore regions at various scales.
+- **Selectable areas**: Choose spatial levels such as NUTS 0–3, LAU2, or hectare grids.
+- **Background maps**: Switch between satellite imagery and road maps for different visualization styles.
+- **Zoom Controls**: Easily zoom in and out to explore regions at various scales.
 
 ### Left Toolbar
 
