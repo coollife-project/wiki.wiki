@@ -47,25 +47,20 @@ To proceed, simply press 'GO TO APP' icon.
 
 **[Go To Top](#top)**
 
-Main Map Interface
+### Main Map Interface
+
 Once the disclaimer is closed, the main map interface appears, displaying:
 
-Default Map View:
-The space cooling demand density map of EU-27 countries.
-NUTS 2 boundaries for regional reference.
+- The satellite map of EU-27 countries
+- Boundaries for regional reference (with NUTS0 being the default selection)
+
 This map serves as the starting point for all analyses. You can zoom, pan, and explore different regions to visualize SC demand at various spatial levels.
 
 Here you can spot at first glance 3 parts of the user interface:
 
-1. the map itself,
-2. Layers ribon
-3. Tools ribon
-4. Calculation module ribon
-5. some tools for changing the style of the map
-6. Nuts Level Selection
-7. CoollIFE Project Page link
-8. Go to place. Search for a location
-9. Feedback buttoon
+1. Map Viewer: allows users to zoom and explore different regions, and displays the selected layers, adjusting map styles, such as road or satellite, and selecting the statistical level to select a region. 
+2. Left Toolbar: Includes the tools for selecting a region, layers, and calculation modules.
+3. Top Toolbar: Includes the map search bar, the user menu and the feedback button.
 
 ### Upper Toolbar
 - Link to the CoolLIFE website
