@@ -61,7 +61,7 @@ The user interface is immediately divided into three distinct sections:
 1. Map Viewer and Right Toolbar
 
     - **Map Viewer** a GIS-based interface for visualizing spatial data, overlaying data layers, and performing interactive analyses. 
-    - **Right Toolbar** provides tools for selecting spatial areas, switching basemap styles, and controlling zoom levels for interactive map navigation.
+    - [**Right Toolbar**](#Right-Toolbar) provides tools for selecting spatial areas, switching basemap styles, and controlling zoom levels for interactive map navigation.
 
 2. **Left Toolbar**: contains the main operations of the tool, including layer selection, retrieving indicators, and running calculations.
 
