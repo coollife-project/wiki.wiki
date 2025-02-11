@@ -1,5 +1,5 @@
 ---
-title: "Select A Region"
+title: "Key Features"
 ---
 
 ## Selection of tiles and working region
