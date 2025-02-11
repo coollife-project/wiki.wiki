@@ -26,16 +26,20 @@ With the application of the CoolLIFE Tool, users will be able to:
 
 **[Go To Top](#top)**
 
-## Accessing the Tool
+## User Guide Interface
+
+### Accessing the Tool
 
 You can access the CoolLIFE Tool via the following link: 👉 [https://tool.coollifeproject.eu](https://tool.coollifeproject.eu)
 
-The CoolLIFE GUI features a GIS-based interface designed for intuitive interaction. Upon opening the toolbox, you’ll first encounter the disclaimer page, which provides:
+The CoolLIFE GUI features a GIS-based interface designed for intuitive interaction. Upon opening the toolbox, you’ll first encounter the disclaimer page (see [**Figure 1**](#figure1)), which provides:
 
 - A disclaimer message
 - Information on supported browsers
 - An overview of the CoolLIFE project objectives
 - Links to the CoolLIFE project website and relevant data repositories
+
+To proceed, simply press 'GO TO APP' icon.
 
 ![initial_page](https://github.com/user-attachments/assets/7a0a62e2-a628-46d4-92d4-284a8628a31c)
 
@@ -43,11 +47,13 @@ The CoolLIFE GUI features a GIS-based interface designed for intuitive interacti
 
 **[Go To Top](#top)**
 
-## Key Features
+Main Map Interface
+Once the disclaimer is closed, the main map interface appears, displaying:
 
-List the main functions
-
-## User Guide Interface
+Default Map View:
+The space cooling demand density map of EU-27 countries.
+NUTS 2 boundaries for regional reference.
+This map serves as the starting point for all analyses. You can zoom, pan, and explore different regions to visualize SC demand at various spatial levels.
 
 Here you can spot at first glance 3 parts of the user interface:
 
@@ -61,13 +67,13 @@ Here you can spot at first glance 3 parts of the user interface:
 8. Go to place. Search for a location
 9. Feedback buttoon
 
-## Upper Toolbar
+### Upper Toolbar
 - Link to the CoolLIFE website
 - [Go To Place:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_go-to-place) zoom in to a specific region by typing the name,
 - [Feedback:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_feedback) give us feedback regarding the tool
 - [Connect:](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#upper-toolbar_connect) register and login into the web application in order to save your work
 
-## Connect
+### Connect
 Here you can:
 - Create an account
 - Log-in into your account to save your progress
@@ -112,6 +118,10 @@ Depending on the layers and region you selected results for your configuration a
 
 ![CM1_sample_run2](https://github.com/user-attachments/assets/82ef53aa-ff07-480b-9f16-6a0d5fae37ea)
 
+
+## Key Features
+
+List the main functions
 
 ## General workflow
 
