@@ -1,7 +1,6 @@
 ---
-title: "Welcome Page"
+title: "Welcome to CoolLIFE!"
 ---
-
 
 ## CoolLIFE Project
 
@@ -18,8 +17,7 @@ Check out the website by clicking [here](https://coollife.revolve.media/) and di
 
 The CoolLIFE Tool is an open-source online software that maps space cooling (SC) demand across the EU-27, from the hectare to the continental level. It guides users in addressing current and future cooling needs by promoting innovative, efficient SC solutions and integrating local renewable energy sources (RES). The tool also provides insights into comfort, lifestyle, and user behaviour across regions, along with demand-side management strategies, demand response (DR) measures, and considerations of economic feasibility, policy frameworks, and regulatory conditions to support optimal decision-making.
 
-To learn more about the tool, feel free to navigate through the sections on the sidebar.
-
+To learn more about the tool, jump to [this section](about-the-tool.md)
 
 Click [here](https://tool.coollifeproject.eu/map) and start assessing the space cooling demand of your municipality!
 
@@ -27,20 +25,15 @@ Click [here](https://tool.coollifeproject.eu/map) and start assessing the space 
 
 ## CoolLIFE Knowledge Hub
 
-The CoolLIFE Knowledge Hub is a comprehensive online repository of curated data and resources aligned with the FAIR principle (Findable, Accessible, Interoperable, and Reusable). It provides access to quality-controlled datasets, research, and information on energy consumption, the influence of occupant behaviour, and funding opportunities, among others. The hub helps bridge data gaps in space cooling and supports informed decision-making for sustainable cooling solutions.
+The CoolLIFE Knowledge Hub is a comprehensive online repository of curated data and resources aligned with the FAIR principle (Findable, Accessible, Interoperable, and Reusable). It provides access to quality-controlled datasets, research, and information on energy consumption, the influence of occupant behaviour, and funding opportunities, among others. 
 
+The Hub contains: 
 
-Introduction
-The CoolLIFE Knowledge Hub is a database of quality-controlled resources related to cooling in Europe.
+- Scientific papers, datasets, and project deliverables with a focus on EU-wide and multinational European coverage
+- Publicly available CoolLIFE deliverables
+- Additional resources like conference briefs, sourced through scientific and grey literature analysis
 
-Method
-The initial selection of resources focused on scientific papers, datasets, project deliverables, and other (e.g. conference briefs) with a focus on EU-wide, or multinational European coverage. Publicly available CoolLIFE deliverables can also be found on the Knowledge Hub. This collection was carried out through a scientific as well as a grey literature analysis. For a more detailed description, please refer to https://coollife-project.github.io/wiki/methodology-of-data-collection-cross-checking/
-
-Features
 Data and information sources made available on the CoolLIFE Knowledge Hub can be easily identifiable by a simple keyword search. Each resource page displays the most pertinent metadata. Finally, when available, data can be downloaded directly from the Knowledge Hub in widely used and reusable formats, such as Excel and CSV for datasets or PDF for reports.
-
-
-To learn more about the Knowledge Hub, check out [this section](the-coollife-knowledge-hub.md).
  
 Go on the [project website](https://coollife.revolve.media/) or click directly [here](https://knowledgehub.coollifeproject.eu/) to access the online repository. 
 
