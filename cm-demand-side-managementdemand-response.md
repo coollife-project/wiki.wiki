@@ -1,5 +1,5 @@
 ---
-title: "CM 5: Demand-side Management/Demand Response"
+title: "CM Demand-side Management/Demand Response"
 ---
 
 ## Introduction
