@@ -133,11 +133,11 @@ The CMs that are currently available for use are listed below. Their detailed de
 
 3. Policy
 
-    - [Legal and regulatory layers](extra-legal-and-regulatory-layers.md)
+    - [Legal and regulatory layers](extra-legal-and-regulatory-aspects.md)
 
 4. Finance
 
-    - [Mapping of the financial instruments](extra-financial-instruments-layer.md)
+    - [Mapping of the financial instruments](extra-financial-instruments.md)
 
 
 **[Go To Top](#top)**
