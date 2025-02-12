@@ -46,31 +46,54 @@ There are two main categories of layers:
 
 2.  **Calculation Module Layers**: Appear after running a calculation (in the Calclucation Module) and contain continuous data.
 
+<a name="figure9"></a>
+![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure9b_layers.png)
+
+**Figure 9:** *Raster layers*
+
+<a name="figure10"></a>
+![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure10_calculation_layer.png)
+
+**Figure 10:** *Calculation layers*
+
+Each layer comes with the following features:
+
+- **Layer legend**: Displays the legend of the layer.
+- **Information**: Provides a link to the GitLab repository with more detailed information about the data.
+- **Download Dataset**: Allows downloading the default dataset for the layer.
+- **Download Layer**: Enables downloading the specific data of the selected layer.
+
+<a name="figure11"></a>
+![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure11a_layer_features.png)
+
+**Figure 11:** *Layer features*
 
 ### Buildings
 
 The following data layers related to Buildings are available in the CoolLIFE Tool:
  
-    - Heat density total
-    - Heat density residential sector
-    - Heat density non-residential sector
-    - Cooling density total
-    - Gross floor area total
-    - Gross floor area residential
-    - Gross floor area non-residential
-    - Building volumes total
-    - Building volumes residential
-    - Building volumes non-residential
-    - Share of gross floor area - constructions before 1975
-    - Share of gross floor area - constructions between 1975 and 1990
-    - Share of gross floor area - constructions between 1990 and 2000
-    - Share of gross floor area - constructions between 2000 and 2014
+- Heat density total
+- Heat density residential sector
+- Heat density non-residential sector
+- Cooling density total
+- Gross floor area total
+- Gross floor area residential
+- Gross floor area non-residential
+- Building volumes total
+- Building volumes residential
+- Building volumes non-residential
+- Share of gross floor area - constructions before 1975
+- Share of gross floor area - constructions between 1975 and 1990
+- Share of gross floor area - constructions between 1990 and 2000
+- Share of gross floor area - constructions between 2000 and 2014
+
 
 ### R.E.S. Potential
 
 The following data layers related to RES Potential are available in the CoolLIFE Tool:
 
     - Geothermal potential Heat Conductivity
+
 
 ### Climate
 
@@ -82,17 +105,7 @@ The following climate data layers are available in the CoolLIFE Tool:
     - Solar radiation
     - Wind speed
 
-The following layers can be found and visualized:
-![layer_selection](https://github.com/user-attachments/assets/c9a66d15-1d3b-4170-9c39-9de502b89fac)
-![layer_list](https://github.com/user-attachments/assets/dc128bd3-1dea-4748-9aa4-83dbe1b1cb6c)
-![layer_details](https://github.com/user-attachments/assets/7432837c-7a36-4cf1-986e-8ca6fb6c640d)
-
- Each layer comes with the following tools:
-
-- Symbology: Displays the legend of the layer.
-- Information: Provides a link to the GitLab repository with more detailed information about the data.
-- Download Dataset: Allows downloading the default dataset for the layer.
-- Download Layer: Enables downloading the specific data of the selected layer.
+ 
 
 
 ## Calculation Modules
@@ -112,10 +125,6 @@ Below you see the currently available modules. In the lower part, the stand-alon
 [Link Text](installation-guide.md)
 
 
-
-*Fig.4.: Login Form*
-*Fig.5.: Registration Form*
-*Fig.6.: Recover Form*
 
 **[Go To Top](#top)**
 
