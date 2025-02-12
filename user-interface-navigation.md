@@ -48,6 +48,8 @@ The [**Figure 2**](#figure2) below shows the user interface and the toolbars of 
 
 **Figure 2:** *The user interface and layout of the toolbars*
 
+Upon selecting a Tool icon, a side panel appears on the left side, enabling users to adjust parameters or interact with tool-specific features.
+
 **[Go To Top](#top)**
 
 
