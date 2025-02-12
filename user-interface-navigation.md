@@ -65,9 +65,6 @@ The following features are included here:
 
 Upon selecting a respective icon on the Left Toolbar, a side panel appears on the left side, enabling users to adjust parameters or interact with tool-specific features.
 
-**[Go To Top](#top)**
-
-
 ### Top Toolbar
 
 - Project logo: Link to the CoolLIFE website. 
