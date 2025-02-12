@@ -2,11 +2,13 @@
 title: "User Interface & Navigation"
 ---
 
+
 ## Introduction
 
 This page provides instructions on how to access the CoolLIFE Tool and introduces its GIS-based interface. It guides users through the initial disclaimer page and offers an overview of the tool’s navigation structure, including key components like the Map Viewer, Toolbars, and interactive features.
 
 **[Go To Top](#top)**
+
 
 ## Accessing the Tool
 
@@ -22,9 +24,12 @@ The CoolLIFE GUI features a GIS-based interface designed for intuitive interacti
 To proceed, simply press 'GO TO APP' icon.
 <a name="figure1"></a>
 ![Figure 1](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure1_disclaimer.png)
+
 **Figure 1:** *Initial page of the CoolLIFE Tool displaying the disclaimer and supported browser information.*
 
+
 **[Go To Top](#top)**
+
 
 ## Interface Layout and Navigation
 
@@ -50,6 +55,7 @@ The user interface is immediately divided into three distinct sections:
 
 <a name="figure2"></a>
 ![CoolLIFE Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2a_coolife_tool_layout.png)
+
 **Figure 2:** *The user interface and layout of the toolbars*
 
 
@@ -61,6 +67,7 @@ The following features are included here:
 - **Background maps**: Switch between satellite imagery and road maps for different visualization styles.
 - **Zoom Controls**: Easily zoom in and out to explore regions at various scales.
 
+
 ### Left Toolbar
 
 1. **Tools**: tools for selecting a region.
@@ -71,7 +78,9 @@ Upon selecting a respective icon on the Left Toolbar, a side panel appears on th
 
 <a name="figure3"></a>
 ![left_panel](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure3_left_side_pane.png)
+
 **Figure 3:** *Left side panel*
+
 
 ### Top Toolbar
 
@@ -89,19 +98,27 @@ The following **User Account Functionalities** are available in the Tool:
 
 <a name="figure4"></a>
 ![register](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure4_register.png) 
+
 **Figure 4:** *Registration form*
+
 
 <a name="figure5"></a>
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure5_login.png" alt="login" width="70%">
+
 **Figure 5:** *Sign in page*
+
 
 <a name="figure6"></a>
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure6_reset_password.png" alt="reset_password" width="70%">
+
 **Figure 6:** *Reset password*
+
 
 <a name="figure7"></a>
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure7_reset_password_email.png" alt=""reset_password_email" width="70%">
+
 **Figure 7:** *Reset password*
+
 
 **[Go To Top](#top)**
 
