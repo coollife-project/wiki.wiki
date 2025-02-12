@@ -1,10 +1,8 @@
 ---
-title: "CM Comfort, Lifestyle, And User Behaviour"
+title: "CM: Comfort, Lifestyle, And User Behaviour"
 ---
 
 ## Introduction
-
-**[Go To Top](#top)**
 
 This calculation module provides information for the user on typical summer thermal comfort requirements and expectations, typical lifestyle and user behavioural patterns that influence space cooling (SC) demand within the buildings through the different member states of the EU27 area. 
 Additionally, active behavioural SC interventions and adaptive routine practices that have proven to be successful in reducing SC demand in Europe and globally are displayed. 
@@ -17,9 +15,10 @@ The calculation module provides the following types of information:
 
 The CM is available on multiple scales. The user can select one or more territorial areas from the map using the selection tool. The calculation module is available on the NUTS0 - NUTS3, LAU and Hectare levels. The result provided correspond to the country level. 
 
+**[Go To Top](#top)**
+
 ## Inputs and outputs
 
-**[Go To Top](#top)**
 ### Traditional behavioural patterns and lifestyle choices 
 As part of human adaptation to hot temperatures (mainly in regions in a warmer climatic zone), traditional practices
 passed down through generations have been mainly focused on features of the building design that helped people
