@@ -1,5 +1,5 @@
 ---
-title: "CM 3: Comfort, Lifestyle, And User Behaviour"
+title: "CM Comfort, Lifestyle, And User Behaviour"
 ---
 
 ## Introduction
