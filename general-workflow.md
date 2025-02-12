@@ -2,7 +2,9 @@
 title: "General Workflow"
 ---
 
-Steps:
+## Introduction
+
+## Steps
 
 1. Define a territorial scale
 2. Select a region
