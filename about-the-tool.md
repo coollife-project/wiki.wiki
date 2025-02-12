@@ -1,10 +1,10 @@
 ---
-title: "Overview"
+title: "Key Capabilities"
 ---
 
 ## Introduction
 
-This page outlines the core capabilities of the CoolLIFE Tool and the datasets that support its functionalities. 
+This page outlines the core capabilities of the CoolLIFE Tool.
 
 ## Capabilities of the CoolLIFE Tool
 
@@ -29,10 +29,6 @@ With the application of the CoolLIFE Tool, users will be able to:
         - Maximizing PV self-consumption through SC devices.
 
 **[Go To Top](#top)**
-
-## Data for the CoolLIFE Tool
-
-TBD
 
 
 ## How To Cite
