@@ -73,7 +73,7 @@ The following layers can be found and visualized:
 ![layer_list](https://github.com/user-attachments/assets/dc128bd3-1dea-4748-9aa4-83dbe1b1cb6c)
 ![layer_details](https://github.com/user-attachments/assets/7432837c-7a36-4cf1-986e-8ca6fb6c640d)
 
-### Calculation Modules
+## Calculation Modules
 
 Below you see the currently available modules. In the lower part, the stand-alone calculation modules are listed. Each one has a link to his dedicated wiki page or separate wiki and to his repository, as they are not an integral part of the CoolLIFE Toolbox.
 
