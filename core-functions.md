@@ -121,7 +121,7 @@ The CMs that are currently available for use are listed below. Their detailed de
 
 1. District Heating/Cooling
 
-    - [District Cooling](installation-guide.md)
+    - District Cooling
 
 2. Demand
 
