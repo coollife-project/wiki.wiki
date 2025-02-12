@@ -29,7 +29,7 @@ Once the disclaimer is closed, the main map interface appears, displaying:
 - The satellite map of EU-27 countries
 - Boundaries for regional reference (with NUTS0 being the default selection).
 
-This map serves as the starting point for all analyses. You can zoom, pan, and explore different regions to visualize SC demand at various spatial levels.
+This map serves as the starting point for all analyses. You can zoom, pan, and explore different regions to visualize SC demand at various spatial levels. 
 
 The user interface is immediately divided into three distinct sections:
 
