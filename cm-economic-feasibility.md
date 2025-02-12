@@ -1,5 +1,5 @@
 ---
-title: "CM 2: Economic Feasibility"
+title: "CM Economic Feasibility"
 ---
 
 ## In a glance
