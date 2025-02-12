@@ -25,7 +25,7 @@ Two further functions are available on the ledt sidebar after selecting the work
 - **Clear Zone**: deselects the previously selected regions.
 
 <a name="figure8"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2a_coolife_tool_layout.png)
+![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
 
 **Figure 8:** *Selection tool*
 
