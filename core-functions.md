@@ -99,36 +99,54 @@ The following data layers related to RES Potential are available in the CoolLIFE
 
 The following climate data layers are available in the CoolLIFE Tool:
 
-    - Average temperature
-    - Cooling degree days
-    - Heating degree days
-    - Solar radiation
-    - Wind speed
+- Average temperature
+- Cooling degree days
+- Heating degree days
+- Solar radiation
+- Wind speed
 
- 
+**[Go To Top](#top)**
 
 
 ## Calculation Modules
 
-Below you see the currently available modules. In the lower part, the stand-alone calculation modules are listed. Each one has a link to his dedicated wiki page or separate wiki and to his repository, as they are not an integral part of the CoolLIFE Toolbox.
+One of the core functions of this Tool is to calculate and visualize different indicators important for cooling planning. The calculation modules are structured into four main thematic categories:
 
-1. SPACE COOLING DEMAND
-2. ECONOMIC FEASIBILITY
-3. COMFORT LIFESTYLE AND USER BEHAVIOUR
-4. TECHNOLOGIES AND MEASURES
-5. LEGAL AND REGULATORY LAYERS
-6. FI MAPPING
+1. District Heating/Cooling 
+2. Demand
+3. Policy
+4. Finance
+
+The CMs that are currently available for use are listed below. Their detailed descriptions are provided in the respective sections that can ba accessed by clicking on the CM names.
+
+1. District Heating/Cooling
+
+    - [District Cooling](installation-guide.md)
+
+2. Demand
+
+    - [Space Cooling Demand](cm-space-cooling-demand.md)
+    - [Economic Feasibility](cm-technologies-and-measures/.md)
+    - [Comfort Lifestyle and User Behaviour](cm-comfort-lifestyle-and-user-behaviour.md)
+    - [Technologies and Measures](cm-technologies-and-measures.md)
+
+3. Policy
+
+    - [Legal and regulatory layers](extra-legal-and-regulatory-layer.md)
+
+4. Finance
+
+    - [Mapping of the financial instruments](installation-guide.md)
+
 
 [Link Text](installation-guide.md)
-[Link Text](installation-guide.md)
-[Link Text](installation-guide.md)
-[Link Text](installation-guide.md)
-
 
 
 **[Go To Top](#top)**
 
+
 ## How To Cite
+
 Aadit Malla in CoolLIFE-Wiki, CM Select a region
 
 **[Go To Top](#top)**
