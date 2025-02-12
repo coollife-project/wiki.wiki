@@ -2,6 +2,8 @@
 title: "Core Functions"
 ---
 
+## Introduction
+
 ## (Selection) Tools
 
 You can choose the territorial scale that you want to analyze (NUTS regions or hectare level) or select a custom region (i.e. Hectare level). There are the following configurations for selection: 
