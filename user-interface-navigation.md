@@ -101,12 +101,12 @@ The following **User Account Functionalities** are available in the Tool:
 **Figure 5:** *Sign in page*
 
 <a name="figure6"></a>
-![reset_password](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure6_reset_password.png) 
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure6_reset_password.png" alt="reset_password" width="70%">
 
 **Figure 6:** *Reset password*
 
 <a name="figure7"></a>
-![reset_password_email](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure7_reset_password_email.png) 
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure7_reset_password_email.png" alt=""reset_password_email" width="70%") 
 
 **Figure 7:** *Reset password*
 
