@@ -67,10 +67,10 @@ Upon selecting a respective icon on the Left Toolbar, a side panel appears on th
 
 ### Top Toolbar
 
-- Project logo: Link to the CoolLIFE website. 
-- Go To Place: Zoom in to a specific region by typing the name. 
-- Survey: Link to a survey regarding the tool. 
-- User Account Functionalities: Register and login into the web application in order to save your work. 
+- **Project logo**: Link to the CoolLIFE website. 
+- **Go to Place**: Zoom in to a specific region by typing the name. 
+- **Survey**: Link to a survey regarding the tool. 
+- **User Account Functionalities**: Register and login into the web application in order to save your work. 
 
 The following **User Account Functionalities** are available in the Tool:
 
