@@ -41,18 +41,14 @@ Go on the [project website](https://coollife.revolve.media/) or click directly [
 
 ## CoolLIFE Wiki
 
-The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE toolbox and Knowledge HUb. It consists of the following main parts:
+The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE toolbox. It consists of the following main parts:
 
-1. [Data for the Tool](methodology-of-data-collection-cross-checking.md)
-2. [CoolLIFE Tool Overview and User Guide](the-coollife-tool.md)
-3. [Calculation Modules of the Tool](cm-1-space-cooling-demand.md)
-4. [Practical Use of the Tool](use-cases-for-different-target-groups-see-user-stories-in-t53.md)
-5. [CoolLIFE Knowledge Hub](the-coollife-knowledge-hub.md)
-6. [Learning Centre](learning-center.md)
+1. [CoolLIFE Tool Overview and User Guide](the-coollife-tool.md)
+2. [Calculation Modules of the Tool](cm-1-space-cooling-demand.md)
+3. [How to Apply the CoolLIFE Tool](use-cases-for-different-target-groups-see-user-stories-in-t53.md)
+4. [Learning Center](learning-center.md)
 
 These sections are accessible in all Wiki pages in the sidebar.
-
-[Data for the Tool](methodology-of-data-collection-cross-checking.md) outlines information about CoolLIFE dataset repositories as well as methodologies for gathering these datasets.
 
 [CoolLIFE Tool Overview and User Guide](the-coollife-tool.md) walks the user through the interface of the toolbox, covering all general aspects related to the user experience, such as navigating different sections, layer selection, retrieving indicators, and using data upload and export functionalities.
 
@@ -62,7 +58,7 @@ These sections are accessible in all Wiki pages in the sidebar.
 
 [CoolLIFE Knowledge Hub](the-coollife-knowledge-hub.md) provides information on the methods and key features of the CoolLIFE Knowledge Hub
 
-[Learning Centre](learning-center.md) introduces the user with the full training material of the project.
+[Learning Centre](learning-center.md) introduces the user the full training material of the project.
 
 **[Go To Top](#top)**
 
