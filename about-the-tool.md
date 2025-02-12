@@ -3,7 +3,8 @@ title: "Overview"
 ---
 
 ## Introduction
-This section
+
+This page outlines the core capabilities of the CoolLIFE Tool and the datasets that support its functionalities. 
 
 ## Capabilities of the CoolLIFE Tool
 
