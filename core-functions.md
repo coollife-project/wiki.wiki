@@ -4,7 +4,7 @@ title: "Core Functions"
 
 ## Introduction
 
-This page introduces the core tools and functionalities of the CoolLIFE Tool for region selection, layer management, and data visualization. It explains how to select territories at different scales, upload custom regions, and manage spatial data through raster and vector layers. Additionally, it covers the tools for downloading datasets, viewing symbology, and accessing detailed information about each data layer.
+This page introduces the core tools and functionalities of the CoolLIFE Tool for region selection, layer management, calculation and data visualization. It explains how to select territories at different scales, upload custom regions, and manage spatial data through raster and vector layers. Additionally, it covers the tools for downloading datasets, viewing symbology, and accessing detailed information about each data layer.
 
 **[Go To Top](#top)**
 
@@ -15,27 +15,26 @@ You can choose the territorial scale that you want to analyze (NUTS regions or h
 - Create a custom square region
 - Create a custom circle region
 - Create a custom polygon region
-- Upload a GeoJSON object to use a custom area selection
+- Upload a GeoJSON object to use a custom area selection (Hectare only)
 
-Working region is now selected and the information about it is demonstrated on a sidebar at the left of your screen. 
+Working region is now selected and the information about it is demonstrated on a sidebar at the left of your screen (see [**Figure 8**](#figure8)). 
 
-Two further functions are available:
+Two further functions are available on the ledt sidebar after selecting the working area:
 
-- Load Results: shows further information on a sidebar to the right of your screen. 
-- Clear Zone: deselects the previously selected regions.
+- **Load Results**: shows further information on a sidebar to the right of your screen. 
+- **Clear Zone**: deselects the previously selected regions.
 
-![CM1_sample_run2](https://github.com/user-attachments/assets/82ef53aa-ff07-480b-9f16-6a0d5fae37ea)
+<a name="figure8"></a>
+![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2a_coolife_tool_layout.png)
+
+**Figure 8:** *Selection tool*
 
 **[Go To Top](#top)**
 
+
 ## Layers
 
-By pressing the Layers button, a sidebar appears on the left side of the screen, displaying various types of layers available in the CoolLIFE Tool. Each layer comes with the following tools:
-
-- Symbology: Displays the legend of the layer.
-- Information: Provides a link to the GitLab repository with more detailed information about the data.
-- Download Dataset: Allows downloading the default dataset for the layer.
-- Download Layer: Enables downloading the specific data of the selected layer.
+By pressing the Layers button, a sidebar appears on the left side of the screen, displaying various types of layers available in the CoolLIFE Tool.
 
 There are two main categories of layers:
 - Raster Layers: These layers represent continuous data across a grid, such as maps for cooling density or climate information.
@@ -78,6 +77,15 @@ The following layers can be found and visualized:
 ![layer_selection](https://github.com/user-attachments/assets/c9a66d15-1d3b-4170-9c39-9de502b89fac)
 ![layer_list](https://github.com/user-attachments/assets/dc128bd3-1dea-4748-9aa4-83dbe1b1cb6c)
 ![layer_details](https://github.com/user-attachments/assets/7432837c-7a36-4cf1-986e-8ca6fb6c640d)
+
+
+ Each layer comes with the following tools:
+
+- Symbology: Displays the legend of the layer.
+- Information: Provides a link to the GitLab repository with more detailed information about the data.
+- Download Dataset: Allows downloading the default dataset for the layer.
+- Download Layer: Enables downloading the specific data of the selected layer.
+
 
 ## Calculation Modules
 
