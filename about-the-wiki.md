@@ -2,30 +2,23 @@
 title: "About the Wiki"
 ---
 
-## CoolLIFE Wiki
+## CoolLIFE Project - more info
 
-The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE toolbox and Knowledge HUb. It consists of the following main parts:
+CoolLIFE will concentrate on two key areas:
 
-1. [Data for the Tool](methodology-of-data-collection-cross-checking.md)
-2. [CoolLIFE Tool Overview and User Guide](the-coollife-tool.md)
-3. [Calculation Modules of the Tool](cm-1-space-cooling-demand.md)
-4. [Practical Use of the Tool](use-cases-for-different-target-groups-see-user-stories-in-t53.md)
-5. [CoolLIFE Knowledge Hub](the-coollife-knowledge-hub.md)
-6. [Learning Centre](learning-center.md)
+1. Comfort, lifestyle, and user behaviour, recognising the significant potential to reduce energy consumption by influencing occupant behaviour.
+2. The residential sector, due to the notable increase in energy demand for space cooling (SC) within this sector.
 
-These sections are accessible in all Wiki pages in the sidebar.
+The project will also explore natural, passive, and free cooling solutions—including nature-based approaches—which remain largely untapped but hold great potential for widespread use. Both tools will be developed collaboratively with the target user groups to ensure relevance and usability.
 
-[Data for the Tool](methodology-of-data-collection-cross-checking.md) outlines information about CoolLIFE dataset repositories as well as methodologies for gathering these datasets.
+In addition, the tools will be validated through stakeholder feedback and case studies conducted across Southern, Central, and Northern Europe. This approach aims to deliver user-friendly software tailored to real-world needs.
 
-[CoolLIFE Tool Overview and User Guide](the-coollife-tool.md) walks the user through the interface of the toolbox, covering all general aspects related to the user experience, such as navigating different sections, layer selection, retrieving indicators, and using data upload and export functionalities.
+Finally, the project outlines a strategy to guarantee the broad usability, adaptability, and long-term application of the tool and knowledge hub, both during and after the project. This includes demonstrating how the tools can support planning documents such as National Energy and Climate Plans (NECPs) and Comprehensive Assessments.
 
-[Calculation Modules of the Tool](cm-1-space-cooling-demand.md) offer an in-depth explanation of the concepts and methodologies behind the calculation processes. Alongside methodological explanations, examples and test runs for each module help users understand the input parameters and interpret the output results.
+The CoolLIFE project is carried out by leading research institutions across Europe together with city administrations. 
 
-[Practical Use of the Tool](use-cases-for-different-target-groups-see-user-stories-in-t53.md) showcases use cases for different target groups and serves as a guideline for performing cooling analyses and planning, including Comprehensive Assessments, NECPs, and local strategies.
 
-[CoolLIFE Knowledge Hub](the-coollife-knowledge-hub.md) provides information on the methods and key features of the CoolLIFE Knowledge Hub
-
-[Learning Centre](learning-center.md) introduces the user with the full training material of the project.
+**[Go To Top](#top)**
 
 
 **[Go To Top](#top)**
