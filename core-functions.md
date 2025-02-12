@@ -6,6 +6,8 @@ title: "Core Functions"
 
 This page introduces the core tools and functionalities of the CoolLIFE Tool for region selection, layer management, and data visualization. It explains how to select territories at different scales, upload custom regions, and manage spatial data through raster and vector layers. Additionally, it covers the tools for downloading datasets, viewing symbology, and accessing detailed information about each data layer.
 
+**[Go To Top](#top)**
+
 ## (Selection) Tools
 
 You can choose the territorial scale that you want to analyze (NUTS regions or hectare level) or select a custom region (i.e. Hectare level). There are the following configurations for selection: 
@@ -98,6 +100,8 @@ Below you see the currently available modules. In the lower part, the stand-alon
 *Fig.4.: Login Form*
 *Fig.5.: Registration Form*
 *Fig.6.: Recover Form*
+
+**[Go To Top](#top)**
 
 ## How To Cite
 Aadit Malla in CoolLIFE-Wiki, CM Select a region
