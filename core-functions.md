@@ -1,5 +1,5 @@
 ---
-title: "Key Features"
+title: "Core Functions"
 ---
 
 ## Right Toolbar
