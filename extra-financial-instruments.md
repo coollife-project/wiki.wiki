@@ -1,5 +1,5 @@
 ---
-title: "Extra: Financial Instruments Layer"
+title: "Extra: Mapping Financial Instruments"
 ---
 
 ## Introduction
