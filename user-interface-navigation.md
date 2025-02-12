@@ -72,7 +72,6 @@ Upon selecting a respective icon on the Left Toolbar, a side panel appears on th
 
 <a name="figure3"></a>
 ![left_panel](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure3_left_side_pane.png)
-
 **Figure 3:** *Left side panel*
 
 ### Top Toolbar
