@@ -64,25 +64,45 @@ The following features are included here:
 
 ### Left Toolbar
 
-1. **Tools**: tools for selecting a region, including a tool for:
+1. **Tools**: tools for selecting a region.
 2. **Layers**: include various indicators for selected areas. 
 3. **Calculation Modules**: tools for specific calculations in selected areas.
 
-Upon selecting a respective icon on the Left Toolbar, a side panel appears on the left side, enabling users to adjust parameters or interact with tool-specific features.
+Upon selecting a respective icon on the Left Toolbar, a side panel appears on the left side, enabling users to adjust parameters or interact with tool-specific features (see [**Figure 3**](#figure3)).
+
+![left_panel](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure3_left_side_panel.png)
+
+**Figure 3:** *Left side panel*
 
 ### Top Toolbar
 
 - **Project logo**: Link to the CoolLIFE website. 
 - **Go to Place**: Zoom in to a specific region by typing the name. 
+- **Wiki**: Link to this Wiki.
 - **Survey**: Link to a survey regarding the tool. 
 - **User Account Functionalities**: Register and login into the web application in order to save your work. 
 
 The following **User Account Functionalities** are available in the Tool:
 
-- **Connect**: Create an account, log-in into your account to save your progress, or reset your password if you forget it.
-- **Login**: After registering and activating your account you should be able to login with your email and password (see [Fig.4](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig4) below).
-- **Register**: You can create an account for the CoolLIFE website. After submitting the [form](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig5) you will receive an email for activating your account. With your account, you will be able to save your progress.
-- **Recover**: If you ever forget your password you can recover it under this menu (see [Fig.6.](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig6) below). Please be aware of setting a new password afterward.
+- **Register**: You can create an account for the CoolLIFE website. After submitting the form, shown in [**Figure 4**](#figure4), you will receive an email for activating your account.
+- **Sign In**: After registering and activating your account you should be able to sign in with your email and password (see [**Figure 5**](#figure5) below).
+- **Recover**: If you ever forget your password you can recover it, as illustrated in [**Figure 6**](#figure6). You will receive an email like in  [**Figure 7**](#figure7). Please be aware of setting a new password afterward. 
+
+![register](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure4_register.png) 
+
+**Figure 4:** *Registration form*
+
+![login](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure5_login.png) 
+
+**Figure 5:** *Sign in page*
+
+![reset_password](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure6_reset_password.png) 
+
+**Figure 6:** *Reset password*
+
+![reset_password_email](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure7_reset_password_email.png) 
+
+**Figure 7:** *Reset password*
 
 **[Go To Top](#top)**
 
