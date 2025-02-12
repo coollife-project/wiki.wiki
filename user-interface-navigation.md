@@ -36,11 +36,11 @@ The user interface is immediately divided into three distinct sections:
 1. **Map Viewer and Right Toolbar**
 
     - **Map Viewer** a GIS-based interface for visualizing spatial data, overlaying data layers, and performing interactive analyses. 
-    - [**Right Toolbar**](key-features.md#Right-Toolbar) provides tools for selecting spatial areas, switching basemap styles, and controlling zoom levels for interactive map navigation.
+    - [**Right Toolbar**](#Right-Toolbar) provides tools for selecting spatial areas, switching basemap styles, and controlling zoom levels for interactive map navigation.
 
-2. [**LeftToolbar**](key-features.md#Left-Toolbar): contains the main operations of the tool, including layer selection, retrieving indicators, and running calculations.
+2. [**LeftToolbar**](#Left-Toolbar): contains the main operations of the tool, including layer selection, retrieving indicators, and running calculations.
 
-3. [**Top Toolbar**](key-features.md#Top-Toolbar): features tools for searching locations, recentering the map, accessing relevant resources, and managing user profiles with login options.
+3. [**Top Toolbar**](#Top-Toolbar): features tools for searching locations, recentering the map, accessing relevant resources, and managing user profiles with login options.
 
 The [**Figure 2**](#figure2) below shows the user interface and the toolbars of the Tool:
 
@@ -48,7 +48,22 @@ The [**Figure 2**](#figure2) below shows the user interface and the toolbars of 
 
 **Figure 2:** *The user interface and layout of the toolbars*
 
-Upon selecting a Tool icon, a side panel appears on the left side, enabling users to adjust parameters or interact with tool-specific features.
+
+## Right Toolbar
+
+The following features are included here:
+
+- **Selectable areas**: Choose spatial levels such as NUTS 0–3, LAU2, or hectare grids.
+- **Background maps**: Switch between satellite imagery and road maps for different visualization styles.
+- **Zoom Controls**: Easily zoom in and out to explore regions at various scales.
+
+## Left Toolbar
+
+1. **Tools**: tools for selecting a region, including a tool for:
+2. **Layers**: include various indicators for selected areas. 
+3. **Calculation Modules**: tools for specific calculations in selected areas.
+
+Upon selecting a respective icon on the Left Toolbar, a side panel appears on the left side, enabling users to adjust parameters or interact with tool-specific features.
 
 **[Go To Top](#top)**
 
