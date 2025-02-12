@@ -20,7 +20,7 @@ The CoolLIFE GUI features a GIS-based interface designed for intuitive interacti
 - Links to the CoolLIFE project website and relevant data repositories
 
 To proceed, simply press 'GO TO APP' icon.
-
+<a name="figure1"></a>
 ![Figure 1](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure1_disclaimer.png)
 
 **Figure 1:** *Initial page of the CoolLIFE Tool displaying the disclaimer and supported browser information.*
