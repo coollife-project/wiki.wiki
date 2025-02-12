@@ -37,15 +37,20 @@ Two further functions are available on the ledt sidebar after selecting the work
 By pressing the Layers button, a sidebar appears on the left side of the screen, displaying various types of layers available in the CoolLIFE Tool.
 
 There are two main categories of layers:
-- Raster Layers: These layers represent continuous data across a grid, such as maps for cooling density or climate information.
-- Vector Layers: These layers represent discrete data points, lines, or polygons, such as industrial sites or renewable energy potentials.
 
-Calculation Module Layers: These layers are generated as outcome of one calculation module.
+1. **Raster Layers**: Represent continuous data across a grid, including the data about:
 
-The following **raster layers** can be visualized:
+    - Buildings
+    - Renewable Energy Systems (RES) potential
+    - Climate 
 
-- Buildings
+2.  **Calculation Module Layers**: Appear after running a calculation (in the Calclucation Module) and contain continuous data.
 
+
+### Buildings
+
+The following data layers related to Buildings are available in the CoolLIFE Tool:
+ 
     - Heat density total
     - Heat density residential sector
     - Heat density non-residential sector
@@ -61,11 +66,15 @@ The following **raster layers** can be visualized:
     - Share of gross floor area - constructions between 1990 and 2000
     - Share of gross floor area - constructions between 2000 and 2014
 
-- R.E.S. Potential
-    
+### R.E.S. Potential
+
+The following data layers related to RES Potential are available in the CoolLIFE Tool:
+
     - Geothermal potential Heat Conductivity
 
-- Climate
+### Climate
+
+The following climate data layers are available in the CoolLIFE Tool:
 
     - Average temperature
     - Cooling degree days
@@ -77,7 +86,6 @@ The following layers can be found and visualized:
 ![layer_selection](https://github.com/user-attachments/assets/c9a66d15-1d3b-4170-9c39-9de502b89fac)
 ![layer_list](https://github.com/user-attachments/assets/dc128bd3-1dea-4748-9aa4-83dbe1b1cb6c)
 ![layer_details](https://github.com/user-attachments/assets/7432837c-7a36-4cf1-986e-8ca6fb6c640d)
-
 
  Each layer comes with the following tools:
 
