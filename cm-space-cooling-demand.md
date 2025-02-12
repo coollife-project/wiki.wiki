@@ -1,5 +1,5 @@
 ---
-title: "CM Space Cooling Demand"
+title: "CM: Space Cooling Demand"
 ---
 
 ## Introduction
