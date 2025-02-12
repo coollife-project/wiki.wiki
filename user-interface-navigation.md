@@ -97,6 +97,7 @@ The following **User Account Functionalities** are available in the Tool:
 
 <a name="figure5"></a>
 ![login](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure5_login.png) 
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure5_login" alt="login" width="50%">
 
 **Figure 5:** *Sign in page*
 
