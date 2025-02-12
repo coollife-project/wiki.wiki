@@ -117,7 +117,7 @@ One of the core functions of this Tool is to calculate and visualize different i
 3. Policy
 4. Finance
 
-The CMs that are currently available for use are listed below. Their detailed descriptions are provided in the respective sections that can ba accessed by clicking on the CM names.
+The CMs that are currently available for use are listed below. Their detailed descriptions are provided in the respective sections that can be accessed by clicking on the CM names.
 
 1. District Heating/Cooling
 
@@ -129,6 +129,7 @@ The CMs that are currently available for use are listed below. Their detailed de
     - [Economic Feasibility](cm-technologies-and-measures/.md)
     - [Comfort Lifestyle and User Behaviour](cm-comfort-lifestyle-and-user-behaviour.md)
     - [Technologies and Measures](cm-technologies-and-measures.md)
+    - [Demand-side management/demand-response](cm-demand-side-management-demand-response.md)
 
 3. Policy
 
@@ -137,9 +138,6 @@ The CMs that are currently available for use are listed below. Their detailed de
 4. Finance
 
     - [Mapping of the financial instruments](extra-financial-instruments-layer.md)
-
-
-[Link Text](installation-guide.md)
 
 
 **[Go To Top](#top)**
@@ -152,6 +150,7 @@ Aadit Malla in CoolLIFE-Wiki, CM Select a region
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
+
 This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
 
 This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
