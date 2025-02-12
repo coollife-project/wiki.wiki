@@ -72,7 +72,7 @@ The following features are included here:
 Upon selecting a respective icon on the Left Toolbar, a side panel appears on the left side, enabling users to adjust parameters or interact with tool-specific features (see [**Figure 3**](#figure3)).
 
 <a name="figure3"></a>
-![left_panel](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure3_left_side_panel.png)
+![left_panel](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure3_left_side_pane.png)
 
 **Figure 3:** *Left side panel*
 
