@@ -49,7 +49,7 @@ The [**Figure 2**](#figure2) below shows the user interface and the toolbars of 
 **Figure 2:** *The user interface and layout of the toolbars*
 
 
-## Right Toolbar
+### Right Toolbar
 
 The following features are included here:
 
@@ -57,7 +57,7 @@ The following features are included here:
 - **Background maps**: Switch between satellite imagery and road maps for different visualization styles.
 - **Zoom Controls**: Easily zoom in and out to explore regions at various scales.
 
-## Left Toolbar
+### Left Toolbar
 
 1. **Tools**: tools for selecting a region, including a tool for:
 2. **Layers**: include various indicators for selected areas. 
@@ -68,7 +68,24 @@ Upon selecting a respective icon on the Left Toolbar, a side panel appears on th
 **[Go To Top](#top)**
 
 
+### Top Toolbar
+
+- Project logo: Link to the CoolLIFE website. 
+- Go To Place: Zoom in to a specific region by typing the name. 
+- Survey: Link to a survey regarding the tool. 
+- User Account Functionalities: Register and login into the web application in order to save your work. 
+
+The following **User Account Functionalities** are available in the Tool:
+
+- **Connect**: Create an account, log-in into your account to save your progress, or reset your password if you forget it.
+- **Login**: After registering and activating your account you should be able to login with your email and password (see [Fig.4](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig4) below).
+- **Register**: You can create an account for the CoolLIFE website. After submitting the [form](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig5) you will receive an email for activating your account. With your account, you will be able to save your progress.
+- **Recover**: If you ever forget your password you can recover it under this menu (see [Fig.6.](https://wiki.hotmaps.hevs.ch/en/Introduction-to-user-interface#fig6) below). Please be aware of setting a new password afterward.
+
+**[Go To Top](#top)**
+
 ## How To Cite
+
 Aadit Malla, in CoolLIFE-Wiki, The CoolLIFE Tool
 
 **[Go To Top](#top)**
@@ -80,6 +97,7 @@ This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
 This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
 
 **[Go To Top](#top)**
+
 
 ## License
 
