@@ -115,7 +115,7 @@ The following **User Account Functionalities** are available in the Tool:
 
 
 <a name="figure7"></a>
-<img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure7_reset_password_email.png" alt=""reset_password_email" width="70%">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure7_reset_password_email.png" alt="reset_password_email" width="70%">
 
 **Figure 7:** *Reset password*
 
