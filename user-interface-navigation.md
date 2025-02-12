@@ -6,6 +6,8 @@ title: "User Interface & Navigation"
 
 This page provides instructions on how to access the CoolLIFE Tool and introduces its GIS-based interface. It guides users through the initial disclaimer page and offers an overview of the tool’s navigation structure, including key components like the Map Viewer, Toolbars, and interactive features.
 
+**[Go To Top](#top)**
+
 ## Accessing the Tool
 
 You can access the CoolLIFE Tool via the following link: 👉 [https://tool.coollifeproject.eu](https://tool.coollifeproject.eu)
