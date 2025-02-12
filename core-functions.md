@@ -2,21 +2,7 @@
 title: "Core Functions"
 ---
 
-## Right Toolbar
-
-The following features are included here:
-
-- **Selectable areas**: Choose spatial levels such as NUTS 0–3, LAU2, or hectare grids.
-- **Background maps**: Switch between satellite imagery and road maps for different visualization styles.
-- **Zoom Controls**: Easily zoom in and out to explore regions at various scales.
-
-## Left Toolbar
-
-1. **Tools**: tools for selecting a region, including a tool for:
-2. **Layers**: include various indicators for selected areas. 
-3. **Calculation Modules**: tools for specific calculations in selected areas.
-
-### (Selection) Tools
+## (Selection) Tools
 
 You can choose the territorial scale that you want to analyze (NUTS regions or hectare level) or select a custom region (i.e. Hectare level). There are the following configurations for selection: 
 
@@ -36,7 +22,7 @@ Two further functions are available:
 
 **[Go To Top](#top)**
 
-### Layers
+## Layers
 
 By pressing the Layers button, a sidebar appears on the left side of the screen, displaying various types of layers available in the CoolLIFE Tool. Each layer comes with the following tools:
 
