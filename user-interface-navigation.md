@@ -49,7 +49,7 @@ The user interface is immediately divided into three distinct sections:
 
 The [**Figure 2**](#figure2) below shows the user interface and the toolbars of the Tool:
 
-![CoolLIFE Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2_coolife_tool_layout.png)
+![CoolLIFE Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2a_coolife_tool_layout.png)
 
 **Figure 2:** *The user interface and layout of the toolbars*
 
