@@ -47,8 +47,9 @@ The user interface is immediately divided into three distinct sections:
 
 3. [**Top Toolbar**](#Top-Toolbar): features tools for searching locations, recentering the map, accessing relevant resources, and managing user profiles with login options.
 
-The [**Figure 2**](#figure2) below shows the user interface and the toolbars of the Tool:
+The [**Figure 2**](#figure2) below shows the user interface and the toolbars of the CoolLIFE Tool.
 
+<a name="figure2"></a>
 ![CoolLIFE Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2a_coolife_tool_layout.png)
 
 **Figure 2:** *The user interface and layout of the toolbars*
@@ -70,6 +71,7 @@ The following features are included here:
 
 Upon selecting a respective icon on the Left Toolbar, a side panel appears on the left side, enabling users to adjust parameters or interact with tool-specific features (see [**Figure 3**](#figure3)).
 
+<a name="figure3"></a>
 ![left_panel](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure3_left_side_panel.png)
 
 **Figure 3:** *Left side panel*
@@ -80,7 +82,7 @@ Upon selecting a respective icon on the Left Toolbar, a side panel appears on th
 - **Go to Place**: Zoom in to a specific region by typing the name. 
 - **Wiki**: Link to this Wiki.
 - **Survey**: Link to a survey regarding the tool. 
-- **User Account Functionalities**: Register and login into the web application in order to save your work. 
+- **User Account Functionalities**: Register and sign in to the web application. 
 
 The following **User Account Functionalities** are available in the Tool:
 
@@ -88,18 +90,22 @@ The following **User Account Functionalities** are available in the Tool:
 - **Sign In**: After registering and activating your account you should be able to sign in with your email and password (see [**Figure 5**](#figure5) below).
 - **Recover**: If you ever forget your password you can recover it, as illustrated in [**Figure 6**](#figure6). You will receive an email like in  [**Figure 7**](#figure7). Please be aware of setting a new password afterward. 
 
+<a name="figure4"></a>
 ![register](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure4_register.png) 
 
 **Figure 4:** *Registration form*
 
+<a name="figure5"></a>
 ![login](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure5_login.png) 
 
 **Figure 5:** *Sign in page*
 
+<a name="figure6"></a>
 ![reset_password](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure6_reset_password.png) 
 
 **Figure 6:** *Reset password*
 
+<a name="figure7"></a>
 ![reset_password_email](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure7_reset_password_email.png) 
 
 **Figure 7:** *Reset password*
