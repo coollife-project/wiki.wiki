@@ -33,22 +33,21 @@ With the application of the CoolLIFE Tool, users will be able to:
 
 ## How To Cite
 
-Aadit Malla, in CoolLIFE-Wiki, The CoolLIFE Tool
-Eric Wilczynski, in CoolLIFE-Wiki, Open Data Repository
+Aadit Malla and Ardak Akhatova, in CoolLIFE-Wiki
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 
-This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
+This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/) and Ardak Akhatova [e-think](https://e-think.ac.at/).
 
-This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
+This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en).
 
 **[Go To Top](#top)**
 
 ## License
 
-Copyright © 2024-2025: Aadit Malla
+Copyright © 2024-2025: Ardak Akhatova
 
 Creative Commons Attribution 4.0 International License
 
