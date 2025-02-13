@@ -84,12 +84,12 @@ Once the calculation is complete, the scaled demand density map will be displaye
 Once you are in the CM, select the value by the amount you want to scale up or down in the Multiplication Factor input. By default, the scaling factor is 1. Press "RUN CM". Once the calculation is completed, the scaled-up demand density map will be visible on the map, and the newly calculated demand will be available in the result section. If you want to download this layer, go to the "Layers" tab, scroll to the bottom under the "Calculation module" section, and you will find the layer generated from the CM run as "Layers of Cold_density".
 
 <a name="figure15"></a>
-![sm_space_cooling_results](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure15_cm_space_cooling_after_run_results.png)
+![cm_space_cooling](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure15_cm_space_cooling_after_run_results.png)
 
 **Figure 15:** *CM - Space cooling Demand:  After the Run - Results*
 
 <a name="figure16"></a>
-![sm_space_cooling_results](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure16_cm_space_cooling_after_run_download_layer.png)
+![cm_space_cooling_results](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure16_cm_space_cooling_after_run_download_layer.png)
 
 **Figure 16:** *CM - Space cooling Demand:  After the Run - Download Layer*
 
