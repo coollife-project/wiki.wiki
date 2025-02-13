@@ -51,7 +51,7 @@ View Results on the map interface and in the Results pane on the right. The resu
 
 ## How To Cite
 
-Aadit Malla in CoolLIFE-Wiki, CM Select a region
+Aadit Malla and Ardak Akhatova in CoolLIFE-Wiki, CM Select a region
 
 **[Go To Top](#top)**
 
