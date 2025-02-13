@@ -33,7 +33,7 @@ With the application of the CoolLIFE Tool, users will be able to:
 
 ## How To Cite
 
-Aadit Malla and Ardak Akhatova, in CoolLIFE-Wiki
+Aadit Malla and Ardak Akhatova, in CoolLIFE-Wiki, Key Capabilities
 
 **[Go To Top](#top)**
 
