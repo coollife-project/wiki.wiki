@@ -2,6 +2,7 @@
 title: "General Workflow"
 ---
 
+
 ## Introduction
 
 This section provides a general workflow to guide users through the essential steps of using the tool, from selecting regions and enabling data layers to running calculations and viewing results. Whether you're conducting regional energy planning, performing cost-benefit analyses, or exploring cooling demand patterns, this workflow will help streamline your process.
