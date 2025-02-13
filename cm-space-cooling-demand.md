@@ -20,7 +20,7 @@ Each cell's value of the input raster is multiplied by the multiplication factor
 **[Go To Top](#top)**
 
 
-## Inputs
+## Input
 
 The following **input parameters** should be defined prior to the run:
 
@@ -35,7 +35,7 @@ An **input layer** has to be selected from a dropdown menu. This input layer wil
 It is possible to scale up or down personal heating and cooling density maps.
 
 
-## Outputs 
+## Output
 
 The output of this CM consists of the following:
 
