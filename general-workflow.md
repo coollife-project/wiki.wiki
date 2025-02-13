@@ -56,7 +56,7 @@ Aadit Malla in CoolLIFE-Wiki, CM Select a region
 
 ## Authors And Reviewers
 
-This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
+This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/) and Ardak Akhatova [e-think](https://e-think.ac.at/) 
 
 This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
 
