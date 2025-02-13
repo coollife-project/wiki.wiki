@@ -30,7 +30,7 @@ The following **input parameters** should be defined prior to the run:
 
 An **input layer** has to be selected from a dropdown menu. This input layer will be scaled up or down, depending on the multiplication factor. It is a map in raster format (*.tif). The following input layers are available at the monent: 
 
-    - Cooling density total
+- Cooling density total
 
 It is possible to scale up or down personal heating and cooling density maps.
 
