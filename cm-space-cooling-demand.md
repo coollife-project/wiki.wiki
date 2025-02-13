@@ -76,16 +76,16 @@ In the CM interface, write a session name. Then enter the Multiplication Factor 
 
 ### Step 6: View and Download Results
 
-Once the calculation is complete, the scaled demand density map will be displayed on the map. The newly calculated demand values will be available in the Results section (See [**Figure 15**](#figure15). To download the generated layer:
+Once the calculation is complete, the scaled demand density map will be displayed on the map. The newly calculated demand values will be available in the Results section (See [**Figure 15**](#figure15)). To download the generated layer:
 
 - Open the "Layers" tab.
 - Scroll down to the "Calculation Module" section.
-- Locate the generated layer under "Layers of Cold_density" and download it (See [**Figure 16**](#figure16)
+- Locate the generated layer under "Layers of Cold_density" and download it (See [**Figure 16**](#figure16)).
 
-Once you are in the CM, select the value by the amount you want to scale up or down in the Multiplication Factor input. By default, the scaling factor is 1. Press "RUN CM". Once the calculation is completed, the scaled-up demand density map will be visible on the map, and the newly calculated demand will be available in the result section. If you want to download this layer, go to the "Layers" tab, scroll to the bottom under the "Calculation module" section, and you will find the layer generated from the CM run as "Layers of Cold_density"
+Once you are in the CM, select the value by the amount you want to scale up or down in the Multiplication Factor input. By default, the scaling factor is 1. Press "RUN CM". Once the calculation is completed, the scaled-up demand density map will be visible on the map, and the newly calculated demand will be available in the result section. If you want to download this layer, go to the "Layers" tab, scroll to the bottom under the "Calculation module" section, and you will find the layer generated from the CM run as "Layers of Cold_density".
 
 <a name="figure15"></a>
-![cm_cooling_demand](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure15_cm_space_cooling_after_run_results.png)
+![sm_space_cooling_results](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure15_cm_space_cooling_after_run_results.png)
 
 **Figure 15:** *CM - Space cooling Demand:  After the Run - Results*
 
