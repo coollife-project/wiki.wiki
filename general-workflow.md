@@ -14,20 +14,14 @@ This section provides a general workflow to guide users through the essential st
 
 Follow these steps to effectively use the CoolLIFE Tool:
 
-1. **Define a Territorial Scale**
-
-Begin by selecting the territorial scale that best fits your analysis. Options include:
+1. **Define a Territorial Scale**: Begin by selecting the territorial scale that best fits your analysis. Options include:
 
     - NUTS regions (NUTS0–NUTS3) for broader administrative levels.
     - LAU2 for more localized areas.
     - Hectare-level grids for custom, high-resolution spatial analysis.
 
 The first two options will select working area that corresponds to administrative boundaries, while the hectare level will allow the selection of custom area not bound by administrative regions. 
-
-2. **Select a Region**
-
-Use the [selection tools](core-functions.md#selection-tools) to choose your target region. Draw a custom square, circle, or polygon or upload a GeoJSON file for custom area selection. While with square, circle, or polygon shapes several administrative regions are selected.
-
+2. **Select a Region**: Use the [selection tools](core-functions.md#selection-tools) to choose your target region. Draw a custom square, circle, or polygon or upload a GeoJSON file for custom area selection. While with square, circle, or polygon shapes several administrative regions are selected.
 3. **Enable the Layer Section**
 
 Go to [Layer](core-functions.md#layers) Tab to visualize the relevant data. Choose from raster layers (e.g., cooling density, climate data). Check out the legend, view metadata, or download datasets for deeper analysis. Go back to the Tools tab and Load Results for viewing the numerical data. On the right side, you will see the Results pane with the information. You can export the indicators in excel file format.
