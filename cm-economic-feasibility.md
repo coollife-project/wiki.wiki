@@ -4,21 +4,13 @@ title: "CM: Economic Feasibility"
 
 ## Introduction
 
-Calculation module on economic and financial assessment: This module will provide the option to do an economic and financial assessment of a
-certain investment in SC facilities, considering different financing opportunities. Either based on default data on typical
-investment costs in €/kW of various technologies or considering more specific information of
-concrete project data the user may derive key financial information - based on cost-benefit analysis (CBA) indications
-on the project considering different financing support options.
+This Calculation Module (CM) enables users to conduct an economic and financial assessment of investments in space cooling (SC) facilities, considering various financing options. Users can either rely on default data on typical investment costs (€/kW) for different cooling technologies or input specific project data for a more tailored analysis. The module provides key financial insights based on cost-benefit analysis (CBA), evaluating projects under different financing support schemes.
 
-The **national-level assessment** is designed for energy planners to formulate and analyze various policy scenarios, focusing on the evolution of cooling demand and associated costs.
+This module offers two types of assessments: 
 
-This tool allows users to compare demand trajectories under current policy frameworks with scenarios that envision both high and low uptake of active cooling technologies. It also examines how advancements in technology efficiency impact overall demand over time. For financial assessments, the tool evaluates the costs associated with energy savings and investments in active cooling technologies.
+- **National-level assessment**: for policymakers and energy planners to analyze policy scenarios and investment strategies, focusing on the evolution of cooling demand and associated costs.
+- **Building-level assessment**: for property owners to evaluate cooling demand reductions and associated costs at an individual building scale.
 
-Key parameters used in our analysis include the Levelized Cost of Cooling (LCOC) for cooling supply and the Levelized Cost of Energy Savings (LCES). By comparing these costs at a national scale, the tool helps determine the economic viability of investing in both passive and active cooling measures, guiding strategic decision-making in energy policy development.
-
-The **building-level assessment** is designed to assist building owners in obtaining a preliminary understanding of potential cooling demand reductions and the associated costs for their properties. This tool enables users to select a specific building type within their region and define its size in square meters (m²).
-
-Based on these inputs, the module calculates the overall costs of cooling supply with the active measures, estimates the potential for energy savings, and provides an overview of the costs required to implement various passive cooling measures. This assessment supports informed decision-making by offering a first-level evaluation of economic feasibility, helping building owners explore cost-effective solutions for improving energy efficiency in their buildings.The module utilizes similar parameters as the national-level assessment, allowing for a consistent evaluation framework across different scales.
 
 
 ## Method
@@ -49,12 +41,15 @@ This approach not only provides insights into the direct impacts of cooling tech
 
 
 ## Inputs
-### Input layers and parameters
-- Layers
-  - The calculation module works on a national level. The user needs to select the region where the analysis is to be performed. In case of an error regarding the size of the region, the user can select a sub-region (e.g. NUTS1) within the same country, which will still give results on the national level. The user needs to avoid selecting multiple regions at the same time.
-- Parameter
-  - Assessment type: The user can perform the assessment either on a national level or a building level. The national level covers the overall cooling sector of the selected country, whereas the building level provides financial indicators to a homeowner regarding investment in space cooling measures and technologies.
-  - Passive measure efficiency: Based on literature and existing market shares of different passive cooling measures, options on pre-defined passive measures packages at different levels of efficiency can be selected. The future possibility of user-defined packages is foreseen.  
+The following input parameters must be selected: 
+
+- Assessment type: The user can perform the assessment either on a national level (covers the overall cooling sector of the selected country) or a building level (provides financial indicators to a homeowner). 
+    - **National-level assessments** allow users to compare demand trajectories under current policy frameworks with scenarios that envision both high and low uptake of active cooling technologies. It also examines how advancements in technology efficiency impact overall demand over time. For financial assessments, the tool evaluates the costs associated with energy savings and investments in active cooling technologies. Key parameters used in our analysis include the Levelized Cost of Cooling (LCOC) for cooling supply and the Levelized Cost of Energy Savings (LCES). By comparing these costs at a national scale, the tool helps determine the economic viability of investing in both passive and active cooling measures, guiding strategic decision-making in energy policy development.
+    - **Building-level assessment** enables users to select a specific building type within their region and define its size in square meters (m²). 
+Based on these inputs, the module calculates the overall costs of cooling supply with the active measures, estimates the potential for energy savings, and provides an overview of the costs required to implement various passive cooling measures. This assessment supports informed decision-making by offering a first-level evaluation of economic feasibility, helping building owners explore cost-effective solutions for improving energy efficiency in their buildings.The module utilizes similar parameters as the national-level assessment, allowing for a consistent evaluation framework across different scales.
+- **Passive measure efficiency**: Based on literature and existing market shares of different passive cooling measures, options on pre-defined passive measures packages at different levels of efficiency can be selected. The future possibility of user-defined packages is foreseen (See Table below).  
+- **Diffusion rates of Active Measures**: The parameter indicates the rate of diffusion of cooling technologies. Scenarios can be developed based on different rates of diffusion of the technology. 
+- **Active measure efficiency**: This parameter indicates the SEER values of the individual supply technology, allowing the user to define the development of cooling technologies.
 
 
 <table>
@@ -97,8 +92,9 @@ This approach not only provides insights into the direct impacts of cooling tech
 </table>
 
 
-   - Diffusion rates of Active Measures: The parameter indicates the rate of diffusion of cooling technologies. Scenarios can be developed based on different rates of diffusion of the technology. 
-   - Active measure efficiency: This parameter indicates the SEER values of the individual supply technology, allowing the user to define the development of cooling technologies.
+
+- Layers
+  - The calculation module works on a national level. The user needs to select the region where the analysis is to be performed. In case of an error regarding the size of the region, the user can select a sub-region (e.g. NUTS1) within the same country, which will still give results on the national level. The user needs to avoid selecting multiple regions at the same time.
 
 
 ## Output Parameters
@@ -113,6 +109,7 @@ This approach not only provides insights into the direct impacts of cooling tech
   - Total Final Energy demand of the scenario vs. Baseline for years 2030,2040 and 2050
   - Break down of total investment in active and passive measures (scenario vs. Baseline)
   - Comparison of levelized cost of cooling (Passive - Euros per MWh of saved useful energy demand; Active - Euros per MWh of supplied useful energy demand)
+
 
 
 ## Sample Run
