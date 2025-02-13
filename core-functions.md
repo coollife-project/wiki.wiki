@@ -117,7 +117,7 @@ One of the core functions of this Tool is to calculate and visualize different i
 3. Policy
 4. Finance
 
-The CMs that are currently available for use are listed below. Their detailed descriptions are provided in the respective sections that can be accessed by clicking on the CM names.
+The CMs that are currently available for use are listed below (See [**Figure 12**](#figure12)). Their detailed descriptions are provided in the respective sections that can be accessed by clicking on the CM names.
 
 1. District Heating/Cooling
 
@@ -138,6 +138,11 @@ The CMs that are currently available for use are listed below. Their detailed de
 4. Finance
 
     - [Mapping of the financial instruments](extra-financial-instruments.md)
+
+<a name="figure12"></a>
+![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure12_calculation_modules.png)
+
+**Figure 12:** *Calculation Modules*
 
 
 **[Go To Top](#top)**
