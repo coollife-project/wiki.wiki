@@ -130,9 +130,9 @@ Aadit Malla, in CoolLIFE-Wiki, The CoolLIFE Tool
 
 ## Authors And Reviewers
 
-This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
+This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/) and Ardak Akhatova [e-think](https://e-think.ac.at/).
 
-This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
+This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en).
 
 **[Go To Top](#top)**
 
