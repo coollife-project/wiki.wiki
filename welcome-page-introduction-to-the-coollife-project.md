@@ -44,7 +44,7 @@ Go on the [project website](https://coollife.revolve.media/) or click directly [
 The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE toolbox. It consists of the following main parts:
 
 1. [CoolLIFE Tool Overview and User Guide](the-coollife-tool.md)
-2. [Calculation Modules of the Tool](cm-1-space-cooling-demand.md)
+2. [Calculation Modules of the CoolLIFE Tool](cm-space-cooling-demand.md)
 3. [How to Apply the CoolLIFE Tool](use-cases-for-different-target-groups-see-user-stories-in-t53.md)
 4. [Learning Center](learning-center.md)
 
@@ -52,11 +52,9 @@ These sections are accessible in all Wiki pages in the sidebar.
 
 [CoolLIFE Tool Overview and User Guide](the-coollife-tool.md) walks the user through the interface of the toolbox, covering all general aspects related to the user experience, such as navigating different sections, layer selection, retrieving indicators, and using data upload and export functionalities.
 
-[Calculation Modules of the Tool](cm-1-space-cooling-demand.md) offer an in-depth explanation of the concepts and methodologies behind the calculation processes. Alongside methodological explanations, examples and test runs for each module help users understand the input parameters and interpret the output results.
+[Calculation Modules of the Tool](cm-space-cooling-demand.md) offer an in-depth explanation of the concepts and methodologies behind the calculation processes. Alongside methodological explanations, examples and test runs for each module help users understand the input parameters and interpret the output results.
 
 [Practical Use of the Tool](use-cases-for-different-target-groups-see-user-stories-in-t53.md) showcases use cases for different target groups and serves as a guideline for performing cooling analyses and planning, including Comprehensive Assessments, NECPs, and local strategies.
-
-[CoolLIFE Knowledge Hub](the-coollife-knowledge-hub.md) provides information on the methods and key features of the CoolLIFE Knowledge Hub
 
 [Learning Centre](learning-center.md) introduces the user the full training material of the project.
 
