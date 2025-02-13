@@ -23,7 +23,7 @@ Begin by selecting the territorial scale that best fits your analysis. Options i
 The first two options will select working area that corresponds to administrative boundaries, while the hectare level will allow the selection of custom area not bound by administrative regions. 
 
 2. **Select a Region**
-Use the selection tools to choose your target region. Draw a custom square, circle, or polygon or upload a GeoJSON file for custom area selection. While with square, circle, or polygon shapes several administrative regions are selected.
+Use the [selection tools](core-functions.md#selection-tools) to choose your target region. Draw a custom square, circle, or polygon or upload a GeoJSON file for custom area selection. While with square, circle, or polygon shapes several administrative regions are selected.
 
 3. **Enable the Layer Section**
 Go to Layer Tab to visualize the relevant data. Choose from raster layers (e.g., cooling density, climate data). Check out the legend, view metadata, or download datasets for deeper analysis. Go back to the Tools tab and Load Results for viewing the numerical data. On the right side, you will see the Results pane with the information. You can export the indicators in excel file format.
