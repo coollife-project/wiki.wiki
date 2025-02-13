@@ -69,7 +69,7 @@ Click on the "Calculation Module" tab. In the list of calculation modules, selec
 In the CM interface, write a session name. Then enter the Multiplication Factor to scale up or down the cooling demand. By default, the scaling factor is set to 1 (no change). Adjust this value as needed, then press "RUN CM". See [**Figure 14**](#figure14).
 
 <a name="figure14"></a>
-![sm_space_cooling_run](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure14_cm_space_cooling_before_run.png)
+![cm_space_cooling](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure14_cm_space_cooling_before_run.png)
 
 **Figure 14:** *CM - Space cooling Demand:  Before the Run*
 
@@ -89,7 +89,7 @@ Once you are in the CM, select the value by the amount you want to scale up or d
 **Figure 15:** *CM - Space cooling Demand:  After the Run - Results*
 
 <a name="figure16"></a>
-![cm_space_cooling_results](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure16_cm_space_cooling_after_run_download_layer.png)
+![cm_space_cooling](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure16_cm_space_cooling_after_run_download_layer.png)
 
 **Figure 16:** *CM - Space cooling Demand:  After the Run - Download Layer*
 
