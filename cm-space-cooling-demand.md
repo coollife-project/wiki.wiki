@@ -37,7 +37,8 @@ It is possible to scale up or down personal heating and cooling density maps.
 
 ## Outputs 
 
-Output layers and parameters are:
+The output of this CM consists of the following:
+
 - An output raster (*.tif), corresponding to the input scaled by the multiplication factor.
 
 **[Go To Top](#top)**
@@ -50,13 +51,15 @@ Here, the calculation module is run for the case study of Vienna, Austria. First
 Once you are in the CM, select the value by the amount you want to scale up or down in the Multiplication Factor input. By default, the scaling factor is 1. Press "RUN CM". Once the calculation is completed, the scaled-up demand density map will be visible on the map, and the newly calculated demand will be available in the result section. If you want to download this layer, go to the "Layers" tab, scroll to the bottom under the "Calculation module" section, and you will find the layer generated from the CM run as "Layers of Cold_density"
 
 
-![CM1_sample_run1](https://github.com/user-attachments/assets/c68b616a-be29-41a3-a749-0d6f8723b94e)
-![CM1_sample_run2](https://github.com/user-attachments/assets/f89f4aad-003c-46ee-8e4c-7f6e0c4c90ea)
-![CM1_sample_run3](https://github.com/user-attachments/assets/95d44f1e-c2f3-468d-88ca-01b1c6082ac1)
+<a name="figure12"></a>
+![cm_cooling_demand](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
+
+**Figure 12:** * *
 
 **[Go To Top](#top)**
 
 ## How To Cite
+
 Aadit Malla, Mostafa Fallahnejad, in CoolLIFE-Wiki, CM Space Cooling Demand
 
 **[Go To Top](#top)**
