@@ -167,6 +167,11 @@ Here, the sample run of the calculation module for Austria is performed on a nat
    - Chart 2: Break down of the total investment required for the selected scenario compared against the baseline
    - Chart 3: Comparison of levelized cost of cooling on useful energy demand of the two scenarios.
 
+<a name="figure13"></a>
+![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
+
+**Figure 13:** *Selection tool (example of using square selection tool by hectare)*
+
 ![CM4_B1](https://github.com/user-attachments/assets/7879b03b-3d41-4170-9d50-fa3f97e98e84)
 ![CM4_B2](https://github.com/user-attachments/assets/983fffd6-3bec-4108-9f28-4094390e2af6)
 ![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
