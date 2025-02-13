@@ -53,11 +53,11 @@ The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE t
 
 These sections are accessible in all Wiki pages in the sidebar.
 
-[CoolLIFE Tool Overview and User Guide](the-coollife-tool.md) walks the user through the interface of the toolbox, covering all general aspects related to the user experience, such as navigating different sections, layer selection, retrieving indicators, and using data upload and export functionalities.
+[CoolLIFE Tool Overview and User Guide](key-capabilities.md) walks the user through the interface of the toolbox, covering all general aspects related to the user experience, such as navigating different sections, layer selection, retrieving indicators, and using data upload and export functionalities.
 
-[Calculation Modules of the Tool](cm-space-cooling-demand.md) offer an in-depth explanation of the concepts and methodologies behind the calculation processes. Alongside methodological explanations, examples and test runs for each module help users understand the input parameters and interpret the output results.
+[Calculation Modules of the CoolLIFE Tool](cm-space-cooling-demand.md) offer an in-depth explanation of the concepts and methodologies behind the calculation processes. Alongside methodological explanations, examples and test runs for each module help users understand the input parameters and interpret the output results.
 
-[Practical Use of the Tool](use-cases-for-different-target-groups-see-user-stories-in-t53.md) showcases use cases for different target groups and serves as a guideline for performing cooling analyses and planning, including Comprehensive Assessments, NECPs, and local strategies.
+[How to Apply the CoolLIFE Tool](use-cases-for-different-target-groups-see-user-stories-in-t53.md) showcases use cases for different target groups and serves as a guideline for performing cooling analyses and planning, including Comprehensive Assessments, NECPs, and local strategies.
 
 [Learning Centre](learning-center.md) introduces the user the full training material of the project.
 
