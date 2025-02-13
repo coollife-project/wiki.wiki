@@ -13,29 +13,38 @@ This functionality supports urban planners, policymakers, and researchers in dev
 **[Go To Top](#top)**
 
 
+## Method 
+
+Each cell's value of the input raster is multiplied by the multiplication factor. 
+
+**[Go To Top](#top)**
+
+
 ## Inputs
 
-The following input parameters should be defined prior to the run:
+The following **input parameters** should be defined prior to the run:
 
 - Multiplication factor [-]: a real value between 0 and 1000
     - if the multiplication factor is > 1, the output raster is greater than the input.
     - if the multiplication factor is < 1, the output raster is smaller than the input.
 
-Input layers to be scaled:
-   - Cooling density map in raster format (*.tif): It is possible to scale up or down custom heat and cool density maps.
+An **input layer** has to be selected from a dropdown menu. This input layer will be scaled up or down, depending on the multiplication factor. It is a map in raster format (*.tif). The following input layers are available at the monent: 
+
+    - Cooling density total
+
+It is possible to scale up or down personal heating and cooling density maps.
+
 
 ## Outputs 
 
 Output layers and parameters are:
 - An output raster (*.tif), corresponding to the input scaled by the multiplication factor.
 
-## Method 
-
-Each cell's value of the input raster is multiplied by the multiplication factor.
-
 **[Go To Top](#top)**
 
+
 ## Sample Run
+
 Here, the calculation module is run for the case study of Vienna, Austria. First, use the "Go To Place" bar to navigate to Vienna and select the city. Click on the "Layers" button to open the "Layers" window and then click on the "CALCULATION MODULE" tab. In the list of calculation modules, select "CM - Space Cooling Demand".
 
 Once you are in the CM, select the value by the amount you want to scale up or down in the Multiplication Factor input. By default, the scaling factor is 1. Press "RUN CM". Once the calculation is completed, the scaled-up demand density map will be visible on the map, and the newly calculated demand will be available in the result section. If you want to download this layer, go to the "Layers" tab, scroll to the bottom under the "Calculation module" section, and you will find the layer generated from the CM run as "Layers of Cold_density"
