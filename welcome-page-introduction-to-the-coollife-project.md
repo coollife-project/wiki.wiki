@@ -46,7 +46,7 @@ Go on the [project website](https://coollife.revolve.media/) or click directly [
 
 The CoolLIFE Wiki hosts the documentation, guidance and manual of the CoolLIFE toolbox. It consists of the following main parts:
 
-1. [CoolLIFE Tool Overview and User Guide](key-capabilities.md)
+1. [CoolLIFE Tool Overview and User Guide](calculation-modules/) 
 2. [Calculation Modules of the CoolLIFE Tool](cm-space-cooling-demand.md)
 3. [How to Apply the CoolLIFE Tool](use-cases-for-different-target-groups-see-user-stories-in-t53.md)
 4. [Learning Center](learning-center.md)
