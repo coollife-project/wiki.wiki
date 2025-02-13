@@ -66,7 +66,7 @@ Click on the "Calculation Module" tab. In the list of calculation modules, selec
 
 ### Step 5: Configure and Run the Calculation
 
-In the CM interface, enter the Multiplication Factor to scale up or down the cooling demand. By default, the scaling factor is set to 1 (no change). Adjust this value as needed, then press "RUN CM".
+In the CM interface, write a session name. Then enter the Multiplication Factor to scale up or down the cooling demand. By default, the scaling factor is set to 1 (no change). Adjust this value as needed, then press "RUN CM". See 
 
 ### Step 6: View and Download Results
 
@@ -79,10 +79,20 @@ Once the calculation is complete, the scaled demand density map will be displaye
 Once you are in the CM, select the value by the amount you want to scale up or down in the Multiplication Factor input. By default, the scaling factor is 1. Press "RUN CM". Once the calculation is completed, the scaled-up demand density map will be visible on the map, and the newly calculated demand will be available in the result section. If you want to download this layer, go to the "Layers" tab, scroll to the bottom under the "Calculation module" section, and you will find the layer generated from the CM run as "Layers of Cold_density"
 
 
-<a name="figure12"></a>
-![cm_cooling_demand](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
+<a name="figure14"></a>
+![cm_cooling_demand](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure14_cm_space_cooling_before_run.png)
 
-**Figure 12:** * *
+**Figure 14:** *CM - Space cooling Demand:  Before the Run*
+
+<a name="figure15"></a>
+![cm_cooling_demand](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure15_cm_space_cooling_after_run_results.png)
+
+**Figure 15:** *CM - Space cooling Demand:  After the Run - Results*
+
+<a name="figure16"></a>
+![cm_cooling_demand](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure16_cm_space_cooling_after_run_download_layer.png)
+
+**Figure 16:** *CM - Space cooling Demand:  After the Run - Download Layer*
 
 **[Go To Top](#top)**
 
