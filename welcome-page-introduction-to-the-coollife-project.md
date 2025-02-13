@@ -65,21 +65,22 @@ These sections are accessible in all Wiki pages in the sidebar.
 
 ## How To Cite
 
-Aadit Malla, in CoolLIFE Wiki, CoolLIFE Platform Welcome page
+Aadit Malla and Ardak Akhatova, in CoolLIFE Wiki, Welcome to CoolLIFE!
+
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 
-This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
+This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/) and Ardak Akhatova [e-think](https://e-think.ac.at/).
 
-This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
+This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en).
 
 **[Go To Top](#top)**
 
 ## License
 
-Copyright © 2024-2025: Aadit Malla
+Copyright © 2024-2025: Aadit Malla and Ardak Akhatova
 
 Creative Commons Attribution 4.0 International License
 
