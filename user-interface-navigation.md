@@ -124,7 +124,7 @@ The following **User Account Functionalities** are available in the Tool:
 
 ## How To Cite
 
-Aadit Malla, in CoolLIFE-Wiki, The CoolLIFE Tool
+Aadit Malla and Ardak Akhatova, in CoolLIFE-Wiki, User Interface & Navigation
 
 **[Go To Top](#top)**
 
@@ -139,7 +139,7 @@ This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/e
 
 ## License
 
-Copyright © 2024-2025: Aadit Malla
+Copyright © 2024-2025: Aadit Malla, Ardak Akhatova
 
 Creative Commons Attribution 4.0 International License
 
