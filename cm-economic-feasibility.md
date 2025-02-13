@@ -34,7 +34,7 @@ This approach not only provides insights into the direct impacts of cooling tech
 
 
 
-## Inputs
+## Input
 
 The following **input parameters** must be selected: 
 
@@ -92,7 +92,7 @@ The user needs to select the **input layer** , i.e. the region where the analysi
 **[Go To Top](#top)**
 
 
-## Output Parameters
+## Output
 
 The following outputs will be obtained from this analysis:
 
