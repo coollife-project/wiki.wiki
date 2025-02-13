@@ -51,7 +51,7 @@ View Results on the map interface and in the Results pane on the right. The resu
 
 ## How To Cite
 
-Aadit Malla and Ardak Akhatova in CoolLIFE-Wiki, CM Select a region
+Aadit Malla and Ardak Akhatova, in CoolLIFE-Wiki, General Workflow
 
 **[Go To Top](#top)**
 
@@ -66,7 +66,7 @@ This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/e
 
 ## License
 
-Copyright © 2024-2025: Aadit Malla
+Copyright © 2024-2025: Aadit Malla, Ardak Akhatova
 
 Creative Commons Attribution 4.0 International License
 
