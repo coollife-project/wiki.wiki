@@ -11,6 +11,7 @@ This module offers two types of assessments:
 - **National-level assessment**: for policymakers and energy planners to analyze policy scenarios and investment strategies, focusing on the evolution of cooling demand and associated costs.
 - **Building-level assessment**: for property owners to evaluate cooling demand reductions and associated costs at an individual building scale.
 
+**[Go To Top](#top)**
 
 
 ## Method
@@ -29,10 +30,13 @@ This approach not only provides insights into the direct impacts of cooling tech
     - Active OPEX
     - Passive CAPEX
 
+**[Go To Top](#top)**
+
+
 
 ## Inputs
 
-The following input parameters must be selected: 
+The following **input parameters** must be selected: 
 
 - Assessment type: The user can perform the assessment either on a national level (covers the overall cooling sector of the selected country) or a building level (provides financial indicators to a homeowner). 
     - **National-level assessments**: allow users to compare demand trajectories under current policy frameworks with scenarios that envision both high and low uptake of active cooling technologies. It also examines how advancements in technology efficiency impact overall demand over time. For financial assessments, the tool evaluates the costs associated with energy savings and investments in active cooling technologies. Key parameters used in our analysis include the Levelized Cost of Cooling (LCOC) for cooling supply and the Levelized Cost of Energy Savings (LCES). By comparing these costs at a national scale, the tool helps determine the economic viability of investing in both passive and active cooling measures, guiding strategic decision-making in energy policy development.
@@ -83,24 +87,27 @@ Based on these inputs, the module calculates the overall costs of cooling supply
   </tr>
 </table>
 
+The user needs to select the **input layer** , i.e. the region where the analysis is to be performed. In case of an error regarding the size of the region, the user can select a sub-region (e.g. NUTS1) within the same country, which will still give results on the national level. The user needs to avoid selecting multiple regions at the same time.
 
-- Layers
-  - The calculation module works on a national level. The user needs to select the region where the analysis is to be performed. In case of an error regarding the size of the region, the user can select a sub-region (e.g. NUTS1) within the same country, which will still give results on the national level. The user needs to avoid selecting multiple regions at the same time.
+**[Go To Top](#top)**
 
 
 ## Output Parameters
 
-- Parameters
-  - Total Final Energy demand from the scenario
-  - Useful Energy saving potential from the selected scenario in the year 2050
-  - Percentage Final Energy demand savings
-  - Description of the Scenario
-- Charts
-  - Total Useful Energy demand of the scenario vs. Baseline for years 2030,2040 and 2050 
-  - Total Final Energy demand of the scenario vs. Baseline for years 2030,2040 and 2050
-  - Break down of total investment in active and passive measures (scenario vs. Baseline)
-  - Comparison of levelized cost of cooling (Passive - Euros per MWh of saved useful energy demand; Active - Euros per MWh of supplied useful energy demand)
+The following outputs will be obtained from this analysis:
 
+- Indicators: 
+    - Total Final Energy demand from the scenario
+    - Useful Energy saving potential from the selected scenario in the year 2050
+    - Percentage Final Energy demand savings
+    - Description of the Scenario
+- Charts:
+    - Total Useful Energy demand of the scenario vs. Baseline for years 2030,2040 and 2050 
+    - Total Final Energy demand of the scenario vs. Baseline for years 2030,2040 and 2050
+    - Break down of total investment in active and passive measures (scenario vs. Baseline)
+    - Comparison of levelized cost of cooling (Passive - Euros per MWh of saved useful energy demand; Active - Euros per MWh of supplied useful energy demand)
+
+**[Go To Top](#top)**
 
 
 ## Sample Run
@@ -165,8 +172,11 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 ![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
 ![CM4_B5](https://github.com/user-attachments/assets/9401a4c6-1218-4cf0-9933-b8b6b4b62e60)
 
+**[Go To Top](#top)**
+
 
 ## How To Cite
+
 Aadit Malla, in CoolLIFE-Wiki, CM Economic Feasibility
 
 **[Go To Top](#top)**
