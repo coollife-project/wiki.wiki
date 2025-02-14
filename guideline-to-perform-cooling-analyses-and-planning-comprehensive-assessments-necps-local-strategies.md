@@ -35,28 +35,28 @@ In the subsequent phase of the assessment, the user can focus on the cooling ene
 
 
 Pre-defined scenario assumptions theoretical cooling requirement with region-specific values:
-| Parameter | Region | Baseline | Moderate Efficiency (Manual Systems) | High Efficiency (Radiation-Controlled Systems) |
-|-----------|--------|----------|-----|------|
-|  Activation of sun protection systems (South) | Category Mediterranean | 0.66 | 0.67 | 0.88 |
-| | Category Rest | 0.66 | 0.67 | 0.79 |
-| Activation of sun protection systems (East-West)  | Category Mediterranean | 0.39 | 0.54 | 0.81 |
-| | Category Rest | 0.24 | 0.36 | 0.7 |
-| Activation of sun protection systems (North)| Category Mediterranean | 0 | 0.03 | 0.43 |
-| | Category Rest | 0 | 0 | 0 |
-| Proportion of shading devices on window surfaces (South) | Category Mediterranean | 0.5 | 0.67 | 1 |
-| | Category Rest | 0.5 | 0.5 | 0.8 |
-|  Proportion of shading devices on window surfaces (East-West) | Category Mediterranean | 0.33 | 0.39 | 0.5 |
-| | Category Rest | 0.33 | 0.33 | 0.5 |
-|Proportion of shading devices on window surfaces (North) | Category Mediterranean | 0 | 0.03 | 0.43 |
-| | Category Rest | 0 | 0 | 0 |
-|  Reduction factor z for movable sun protection systems  | Category Mediterranean | 0.7 | 0.62 | 0.24 |
-| | Category Rest | 1 | 0.8 | 0.24 |
-| g-value | Category Mediterranean | 0.75 | 0.52 | 0.25 |
-| | Category Rest | 0.65 | 0.35 | 0.25 |
-| Night ventilation (Air exchange rate during night ventilation) | Category Mediterranean | Baseline | Baseline | Baseline |
-| | Category Rest | Baseline | Baseline * 1.5 | Baseline * 2 |
-| Average indoor temperature of cooled building areas | Category Mediterranean | Baseline | Baseline + 1 | Baseline + 2 |
-| | Category Rest | Baseline | Baseline + 2 | Baseline + 4 |
+| Parameter                                              | Region                 | Baseline | Moderate Efficiency (Manual Systems) | High Efficiency (Radiation-Controlled Systems) |
+|--------------------------------------------------------|------------------------|----------|--------------------------------------|----------------------------------------------|
+| Activation of sun protection systems (South)          | Category Mediterranean | 0.66     | 0.67                                 | 0.88                                         |
+|                                                        | Category Rest         | 0.66     | 0.67                                 | 0.79                                         |
+| Activation of sun protection systems (East-West)      | Category Mediterranean | 0.39     | 0.54                                 | 0.81                                         |
+|                                                        | Category Rest         | 0.24     | 0.36                                 | 0.7                                          |
+| Activation of sun protection systems (North)          | Category Mediterranean | 0        | 0.03                                 | 0.43                                         |
+|                                                        | Category Rest         | 0        | 0                                    | 0                                            |
+| Proportion of shading devices on window surfaces (South) | Category Mediterranean | 0.5      | 0.67                                 | 1                                            |
+|                                                        | Category Rest         | 0.5      | 0.5                                  | 0.8                                          |
+| Proportion of shading devices on window surfaces (East-West) | Category Mediterranean | 0.33     | 0.39                                 | 0.5                                          |
+|                                                        | Category Rest         | 0.33     | 0.33                                 | 0.5                                          |
+| Proportion of shading devices on window surfaces (North) | Category Mediterranean | 0        | 0.03                                 | 0.43                                         |
+|                                                        | Category Rest         | 0        | 0                                    | 0                                            |
+| Reduction factor z for movable sun protection systems | Category Mediterranean | 0.7      | 0.62                                 | 0.24                                         |
+|                                                        | Category Rest         | 1        | 0.8                                  | 0.24                                         |
+| g-value                                               | Category Mediterranean | 0.75     | 0.52                                 | 0.25                                         |
+|                                                        | Category Rest         | 0.65     | 0.35                                 | 0.25                                         |
+| Night ventilation (Air exchange rate during night ventilation) | Category Mediterranean | Baseline | Baseline                            | Baseline                                     |
+|                                                        | Category Rest         | Baseline | Baseline * 1.5                      | Baseline * 2                                 |
+| Average indoor temperature of cooled building areas   | Category Mediterranean | Baseline | Baseline + 1                        | Baseline + 2                                 |
+|                                                        | Category Rest         | Baseline | Baseline + 2                        | Baseline + 4                                 |
 
 The pre-defined assumption for practical and useful energy demand and need:
 | Scenario Dimension | Name | Range of Scenario Design |
