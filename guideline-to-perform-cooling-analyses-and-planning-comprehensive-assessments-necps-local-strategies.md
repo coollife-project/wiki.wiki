@@ -35,6 +35,8 @@ In the subsequent phase of the assessment, the user can focus on the cooling ene
 
 
 Pre-defined scenario assumptions theoretical cooling requirement with region-specific values:
+
+
 | Parameter                                              | Region                 | Baseline | Moderate Efficiency (Manual Systems) | High Efficiency (Radiation-Controlled Systems) |
 |--------------------------------------------------------|------------------------|----------|--------------------------------------|----------------------------------------------|
 | Activation of sun protection systems (South)          | Category Mediterranean | 0.66     | 0.67                                 | 0.88                                         |
