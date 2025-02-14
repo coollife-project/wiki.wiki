@@ -25,10 +25,11 @@ The approach allows the quantification of the effects of passive measures and te
 
 This approach not only provides insights into the direct impacts of cooling technologies but also highlights their broader implications for energy efficiency and social well-being within the EU-27 context.
 
-- Economic Parameters 
+- **Economic Parameters**: Based on the impact of the predefined scenarios of the active and passive measures, the module calculates costs for implementing such scenarios in terms of the cooling provided as well as the costs per unit of energy savings. The overall costs of the scenarios are categorized into three components 
     - Active CAPEX: The investment in new technology for each year is annualized over its lifetime.
-    - Active OPEX
-    - Passive CAPEX
+    - Active OPEX: The operation costs of the technologies
+    - Passive CAPEX: The investment costs on passive cooling measures
+Based on these costs, the calculation module provides the economic indicators for the scenario in terms of the levelized cost of cooling supply and the levelized costs of savings in terms of the useful energy demand. 
 
 **[Go To Top](#top)**
 
