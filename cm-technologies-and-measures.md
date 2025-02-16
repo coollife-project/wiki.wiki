@@ -14,8 +14,10 @@ The calculation is based on Cooling Degree Days (CDD) and predefined SC demand r
 
 The calculation principle is based on an assessment of the space cooling needs (SC needs) from the cooling degree-days (CDD) data in the selected area. The relations between CDD and SC needs (in kWh/(m^2)) are derivated from the works done by [Dittmann et al., 2017] for:
 
-- **the residential sector**: $$ SC_{needs} = -3 \times 10^{-8} \times CDD^2 + 0.053 \times CDD + 6.105 $$.
-- **the non-residential sector**: $$ SC_{needs} = -9 \times 10^{-9} \times CDD^2 + 0.142 \times CDD + 40.12 $$.
+- **the residential sector**: 
+$$ SC_{needs} = -3 \times 10^{-8} \times CDD^2 + 0.053 \times CDD + 6.105 $$.
+- **the non-residential sector**: 
+$$ SC_{needs} = -9 \times 10^{-9} \times CDD^2 + 0.142 \times CDD + 40.12 $$.
 
 
 - residential sector : SC needs  = -3E-8.CDD^2 + 0.053.CDD + 6.105  
