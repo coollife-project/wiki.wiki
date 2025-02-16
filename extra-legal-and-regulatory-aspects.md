@@ -3,16 +3,52 @@ title: "Extra: Mapping Legal And Regulatory Aspects"
 ---
 
 ## Introduction
+
 This module provides access to policy-relevant data collected within the scope of the CoolLIFE project. The users can search for information about the current EU policy framework and national legislation, planning and strategies relevant to sustainable space cooling solutions.
 
 The module summarizes information available in EU legislation, as well as in Member State's reporting to the European Commission about strategies, policies and regulations relevant to sustainable space cooling, complemented by targeted searches on national building regulations and financing schemes (public and private).
 
 By now, information is included for the following EU Member States: Austria, Croatia, France, Germany, Greece, Hungary, Italy and Spain.
 More countries will be added in the coming weeks.
+**[Go To Top](#top)**
 
-## Input and Output
 
-### Input layers
+## Method 
+
+TBD
+
+**[Go To Top](#top)**
+
+
+## Input
+
+TBD
+
+**[Go To Top](#top)**
+
+## Output
+
+- Running the CM generates a **summary on background and policies** in the selected country, structured **according to "Indicators of Interest"**:
+    - National background and strategy
+    - Governance
+    - Links with Adaptation
+    - EU planning processes
+    - National planning processes
+    - How space cooling is addressed in the building regulations
+    - Main provisions relevant to space cooling needs or summer comfort
+    - Main provisions relevant to the use of space cooling
+    - EU regulations and provisions
+    - National implementation
+    - Overview of public schemes
+    - Overview of private schemes
+
+![CM5_1](https://github.com/user-attachments/assets/b513857c-486b-4080-bb98-43fb4edc0d4d)
+![CM5_2](https://github.com/user-attachments/assets/7db76045-5130-492d-9891-1a6aae59fffe)
+
+**[Go To Top](#top)**
+
+
+## Sample Run 
 
 **Step 1**: The user **selects on the map the region** whose data is required. This can be done for all NUTS regions.
 
@@ -41,42 +77,7 @@ You can scroll down to see the whole information available about the selected in
 
 If you are interested in getting all information at once with more details, you can download the country file (see Output indicators and layers below).
 
-
-### Output indicators and layers
-**[Go To Top](#top)**
-
-- Running the CM generates a **summary on background and policies** in the selected country, structured **according to "Indicators of Interest"**:
-
-     - National background and strategy
-
-     - Governance
-
-     - Links with Adaptation
-
-     - EU planning processes
-
-     - National planning processes
-
-     - How space cooling is addressed in the building regulations
-
-     - Main provisions relevant to space cooling needs or summer comfort
-
-     - Main provisions relevant to the use of space cooling
-
-     - EU regulations and provisions
-
-     - National implementation
-
-     - Overview of public schemes
-
-     - Overview of private schemes
-
-![CM5_1](https://github.com/user-attachments/assets/b513857c-486b-4080-bb98-43fb4edc0d4d)
-![CM5_2](https://github.com/user-attachments/assets/7db76045-5130-492d-9891-1a6aae59fffe)
-
-
-
-- If the user needs more detailed data or all data at once, the Calculation Module (CM) can also generate an additional layer in the layer tab to **download the country file**. 
+If the user needs more detailed data or all data at once, the Calculation Module (CM) can also generate an additional layer in the layer tab to **download the country file**. 
 
 **Step 1**: the user goes in "Layers" in the menu on the bottom left.
 
@@ -129,8 +130,6 @@ Note: The data collection process is ongoing, and data on more countries will be
 ### Overview of private schemes
 
 
-
-
 ## Structure of the country files (attachment to download)
 
 **[Go To Top](#top)**
@@ -177,6 +176,7 @@ Quality Assurance was done by Jean-Sébastien Broc (IEECP).
 This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
 
 ## License
+
 Copyright © 2024-2025: Jean-Sébastien Broc
 
 Creative Commons Attribution 4.0 International License
