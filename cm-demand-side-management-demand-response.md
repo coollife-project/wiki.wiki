@@ -4,35 +4,36 @@ title: "CM: Demand-side Management/Demand Response"
 
 ## Introduction
 
-**[Go To Top](#top)**
-
 The CoolLife Demand-side Management/Demand Response calculation module provides users with quick and accurate impression of cooling demand response potential. The CM is designed to assess the DR potential of cooling demand for a user-defined region by utilizing pre-cooling strategies and the thermal properties of the region’s building stock to provide an analysis of PV self-consumption, where DR is used to shift cooling demand to match PV supply. 
 
-## Inputs and Outputs
-
 **[Go To Top](#top)**
-
-Input:
-User location
-
-Output:
-Chart displaying typical summer day with business as usual (BAU) cooling demand, cooling demand with demand response, and the PV supply curve.
 
 ## Method
 
+The CM utilizes a 5R1C model to calculate building cooling demand based on a new construction archetype (both for the BAU simulation as described in ISO 13790 [1] and for the optimization model described by Wilczynski et al. 2023 [2]) -- utilizing climate data from PVGIS [3]. The suggested PV system nominal power is computed at NUTS0 resolution based on pre-processed optimization results as described by Dallapiccola et al 2022 [4]. Finally, a linear optimization model matches cooling demand with PV supply utilizing the flexibility of the building envelope.
+
 **[Go To Top](#top)**
 
-The CM utilizes a 5R1C model to calculate building cooling demand based on a new construction archetype (both for the BAU simulation as described in ISO 13790 [1] and for the optimization model described by Wilczynski et al. 2023 [2]) -- utilizing climate data from PVGIS [3]. The suggested PV system nominal power is computed at NUTS0 resolution based on pre-processed optimization results as described by Dallapiccola et al 2022 [4]. Finally, a linear optimization model matches cooling demand with PV supply utilizing the flexibility of the building envelope.
+## Input
+
+User location
+
+**[Go To Top](#top)**
+
+## Output
+
+Chart displaying typical summer day with business as usual (BAU) cooling demand, cooling demand with demand response, and the PV supply curve.
+
+**[Go To Top](#top)**
 
 ## Sample Run
 
-**[Go To Top](#top)**
-
 Write your content here
 
-## References
-
 **[Go To Top](#top)**
+
+
+## References
 
 [1] International Organization for Standardization (2008). EN ISO 13790:2008 thermal performance of buildings - calculation of energy use for space heating and cooling. 
 
@@ -42,19 +43,24 @@ Write your content here
 
 [4] Dallapiccola et al. (2022). A Simple Guide for Designing a Photovoltaic and Battery System Coupled with a Heat Pump Across Europe, WCPEC-8 ; Milan ; 26.9.2022 - 30.9.2022. https://doi.org/10.4229/wcpec-82022-5co.10.2
 
+**[Go To Top](#top)**
 
 ## How To Cite
+
 Eric Wilczynski, in CoolLIFE-Wiki, CM Demand response
+
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
-This page was written by Eric Wilczynskio [EURAC Research](https://www.eurac.edu/en)
+
+This page was written by Eric Wilczynski [EURAC Research](https://www.eurac.edu/en)
 
 This page was reviewed by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
 
 **[Go To Top](#top)**
 
 ## License
+
 Copyright © 2024-2025: Aadit Malla
 
 Creative Commons Attribution 4.0 International License
@@ -68,8 +74,6 @@ License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 **[Go To Top](#top)**
 
 ## Acknowledgement
-
-**[Go To Top](#top)**
 
 We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://www.hotmaps-project.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
 
