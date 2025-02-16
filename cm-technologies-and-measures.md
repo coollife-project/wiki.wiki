@@ -20,12 +20,8 @@ The calculation principle is based on an assessment of the space cooling needs (
 
 The user can also obtain an **evaluation of the cooling capacity (kW/m²)** needed to supply the estimated cooling needs, based on [Dittmann et al., 2017] for: 
 
-- **the residential sector**: $$ SC_{capacity} = -2 \times 10^{-7} \times CDD^2 + 0.0713 \times CDD + 79.625 $$
-
-- **the non-residential sector**: $$ SC_{capacity} = -5 \times 10^{-9} \times CDD^2 + 0.1416 \times CDD + 159.19 $$
-
-- residential sector : SC capacity  = -2E-7.CDD^2 + 0.0713.CDD + 79.625
-- non-residential sector : SC capacity = -5E-9.CDD^2 + 0.1416.CDD + 159.19
+- **the residential sector**: SC_{capacity} = -2E-7 × CDD<sup>2</sup> + 0.0713 × CDD + 79.625  
+- **the non-residential sector**: SC_{capacity} = -5E-9 × CDD<sup>2</sup> + 0.1416 × CDD + 159.19  
 
 The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors. Based on the findings of the deliverable 2.1 ([Duplessis et al., 2023]), the following mitigation measures have been considered : 
 
