@@ -8,21 +8,24 @@ This calculation module provides information for the user on typical summer ther
 Additionally, active behavioural SC interventions and adaptive routine practices that have proven to be successful in reducing SC demand in Europe and globally are displayed. 
 
 The calculation module provides the following types of information:
+
 - traditional behavioural patterns and lifestyle choices that are adopted in the country specific climatic context, confirmed by empirical studies, 
 - summer thermal comfort expectations of the building occupants, demonstrated through legislative and standard based setpoints or overheating limits, 
 - summer thermal comfort expectations reported in empirical studies, 
-- and successful intervention strategies that have proven to lead to increased acceptance of the thermal environment, or reduction of space cooling demand. 
+- successful intervention strategies that have proven to lead to increased acceptance of the thermal environment, or reduction of space cooling demand. 
+
 
 The CM is available on multiple scales. The user can select one or more territorial areas from the map using the selection tool. The calculation module is available on the NUTS0 - NUTS3, LAU and Hectare levels. The result provided correspond to the country level. 
 
 **[Go To Top](#top)**
 
-## Inputs and outputs
+## Input
 
 ### Traditional behavioural patterns and lifestyle choices 
+
 As part of human adaptation to hot temperatures (mainly in regions in a warmer climatic zone), traditional practices
 passed down through generations have been mainly focused on features of the building design that helped people
-to live comfortably in the hot periods of the year. The passive and lifestyle measures for coping with summer weather and high temperatures have been compiled during the CoolLIFE project. The geographical distribution of traditional behavioural practices and passive solutions is incorporated into this module from the literature. Please see D3.1 section D4.4 in more detail.
+to live comfortably in the hot periods of the year. The passive and lifestyle measures for coping with summer weather and high temperatures have been compiled during the CoolLIFE project. The geographical distribution of traditional behavioural practices and passive solutions is incorporated into this module from the literature. Please see [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) section 4.4 in more detail.
  
 The user can select whether these should be displayed or not. 
 
@@ -63,6 +66,9 @@ The displayed data contains a more detailed description of the intervention, det
 
 **[Go To Top](#top)**
 
+## Output
+
+TBD
 
 ## Sources
 
@@ -70,8 +76,7 @@ CoolLIFE project deliverables:
 
 Laura Hurtado-Verazaín, Adrienn Gelesz, Adrienne Csizmady Henriett Szabó, Zoltán Ferencz, Anikó Vincze, Lea Kőszeghy, Nicolas Caballero, András Reith: D3.1 Knowledgebase for occupant-centric space cooling, section 4.5. Differences in space cooling-related comfort requirements
 
-Adrienn Gelesz, András Reith, Henriett Szabó, Laura Hurtado-Verazaín,
-Lukas Kranzl, Bruno Duplessis, Nicolas Caballero, Simon Pezzutto: D3.2. Analysis of behavioural interventions in Europe
+Adrienn Gelesz, András Reith, Henriett Szabó, Laura Hurtado-Verazaín,Lukas Kranzl, Bruno Duplessis, Nicolas Caballero, Simon Pezzutto: D3.2. Analysis of behavioural interventions in Europe
 
 D4.1 - *under finalization*
 
