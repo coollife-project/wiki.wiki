@@ -10,13 +10,23 @@ Each scheme is classified and provided with details per country, level (European
 
 For private schemes, if a suitable instrument is not currently available, it is interesting to note that anyway the credit and investment institutes listed in the mapping are engaged in green finance and could offer other options or be open to bilateral negotiations.
 
-## Input and Output
+**[Go To Top](#top)**
 
-### Input
+## Method 
+
+TBD
+
+**[Go To Top](#top)**
+
+
+## Input
 
 The user selects on the map a region at the NUTS1 until LAU2 levels. The CM gets activated in the CM menu and the user can select it. The user then selects in the CM box if the EU-level schemes should be included, and if the schemes should be filtered per public, private or all.
 
-### Output indicators and layers
+**[Go To Top](#top)**
+
+
+## Output
 
 Running the CM provides in the result box the total number of schemes, the link to the overall mapping and all the scheme titles for the filtered region/selection. An additional layer can be found in the layer tab, which can be downloaded as a zip file, including a selection-specific Excel and CSV file.
 
@@ -34,7 +44,7 @@ Giulia Conforto, in CoolLIFE-Wiki, Financial Instruments Layer (October 2024)
 
 This page was written by Giulia Conforto, [e-think energy research](https://e-think.ac.at/).
 
-☑ This page was reviewed by ......... [...](...).
+This page was reviewed by Ardak Akhatova, [e-think energy research](https://e-think.ac.at/).
 
 **[Go To Top](#top)**
 
