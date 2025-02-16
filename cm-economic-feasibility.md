@@ -190,20 +190,18 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 
 **Figure 22:** *CM - Economic feasibility, Building-level Assessment, Input parameters, part 2*
 
-
-
 5. **Run the CM**
-6. **Example Results**:
+6. **Example Results** (see [**Figure 23**](#figure23) and [**Figure 24**](#figure24)):
 
-    - Baseline Seasonal Energy Efficiency (SEER) Ratio: The value is based on literature (the current average SEER value for the Czech Republic.) Future scenarios are based on the scaling of these average SEER values.
-    - Useful Energy Demand without interventions: This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
-    - Useful energy demand with selected active and passive measure: This is the calculated demand if there is the uptake of defined passive measure and technology improvement.
-    - Useful Energy Demand Savings compared to Baseline: Percentage useful energy savings from the intervention of the measures. 
-    - Final Energy Demand Savings Compared to Baseline: Percentage of final energy savings from the intervention of the measures. 
-    - Scenario Description: Definition of the defined scenario.
-    - Chart 1: Comparison of Baseline and selected scenario.
-    - Chart 2: Break down of the total investment required for the selected scenario compared against the baseline
-    - Chart 3: Comparison of levelized cost of cooling on useful energy demand of the two scenarios.
+    - **Baseline Seasonal Energy Efficiency (SEER) Ratio**: The value is based on literature (the current average SEER value for the Czech Republic.) Future scenarios are based on the scaling of these average SEER values.
+    - **Useful Energy Demand without interventions**: This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
+    - **Useful energy demand with selected active and passive measure**: This is the calculated demand if there is the uptake of defined passive measure and technology improvement. 
+    - **Useful Energy Demand Savings compared to Baseline**: Percentage useful energy savings from the intervention of the measures. 
+    - **Final Energy Demand Savings Compared to Baseline**: Percentage of final energy savings from the intervention of the measures. 
+    - **Scenario Description**: Definition of the defined scenario.
+    - **Chart 1**: Comparison of Baseline and selected scenario.
+    - **Chart 2**: Break down of the total investment required for the selected scenario compared against the baseline.
+    - **Chart 3**: Comparison of levelized cost of cooling on useful energy demand of the two scenarios.
 
 <a name="figure23"></a>
 ![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
