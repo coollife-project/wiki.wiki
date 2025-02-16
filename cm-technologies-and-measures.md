@@ -41,7 +41,7 @@ The user shall define the following inputs (defauts value are also suggested):
 
 - Building sector selection
 - Space cooling diffusion rate
-- Average SEER of SC technologies
+- Average Seasonal Energy Efficiency Ratio (SEER) of SC technologies
 - Measures uptake scenario.
 
 **Building sector selection** indicates the building sector selected in the current calculation. There are 3 options: residential, non-residential and both sectors. The residential sector comprises single family houses, multifamily houses and appartment blocks. The non-residential sector comprises buildings of offices, trades, education, health, hotels and restaurants sectors as well as other non-residential buildings. Default value: _residential_.
