@@ -12,7 +12,7 @@ The calculation is based on Cooling Degree Days (CDD) and predefined SC demand r
 
 ## Method
 
-The calculation principle is based on an assessment of the space cooling needs (SC needs) from the cooling degree-days (CDD) data in the selected area. The relations between CDD and SC needs (in kWh/(m^2)) are derivated from the works done by [Dittmann et al., 2017] for:
+The calculation principle is based on an assessment of the space cooling needs (SC needs) from the cooling degree-days (CDD) data in the selected area. The relations between CDD and SC needs (in kWh/(m^2)) are derivated from the works done by [Dittmann et al., 2017](https://heatroadmap.eu/wp-content/uploads/2018/11/HRE4_D3.2.pdf) for:
 
 - **the residential sector**: SC needs = -3E-8 × CDD<sup>2</sup> + 0.053 × CDD + 6.105  
 
@@ -23,7 +23,7 @@ The user can also obtain an **evaluation of the cooling capacity (kW/m²)** need
 - **the residential sector**: SC_{capacity} = -2E-7 × CDD<sup>2</sup> + 0.0713 × CDD + 79.625  
 - **the non-residential sector**: SC_{capacity} = -5E-9 × CDD<sup>2</sup> + 0.1416 × CDD + 159.19  
 
-The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors. Based on the findings of the deliverable 2.1 ([Duplessis et al., 2023]), the following mitigation measures have been considered : 
+The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors. Based on the findings of the deliverable 2.1 ([Duplessis et al., 2023](https://coollife.revolve.media/wp-content/uploads/2024/10/D2.1-Taxonomy-of-space-cooling-technologies-and-measures.pdf)), the following mitigation measures have been considered : 
 
 - the window opening, allowing natural free cooling durint the night, the evening and the early morning,
 - the solar shading, reducing solar direct radiations during the day,
@@ -93,15 +93,6 @@ The calculation module shows the following indicators:
 - **Cooling capacity [MW]**: gives the cooling capacity installed in the selected cooled area. 
 - **Cooling power capacity [MW]**: based on the cooling capacity, the power capacity of the installed SC technologies is based on an average SEER of SC technologies stock.
 
-
-**[Go To Top](#top)**
-
-## References
-
-[Dittmann et al., 2017] _Space Cooling Technology in Europe: Technology Data and Demand Modelling - HRE Deliverable 3.2_, Florian Dittmann, Philippe Rivière, Pascal Stabat, Heat Roadmap Europe project, 2017
-
-[Duplessis et al., 2023] _Taxonomy of space cooling technologies and measures - CoolLIFE Deliverable 2.1_, Bruno Duplessis, Essam Elnagar, Théodore Fontenaille, Adrienn Gelesz, Riccardo Fraboni, Valentina Radice Fossati, Open Source Tools to Face the Increase in Buildings’ Space Cooling
-Demand - CoolLIFE project, 2023
 
 **[Go To Top](#top)**
 
