@@ -16,10 +16,10 @@ The calculation principle is based on an assessment of the space cooling needs (
 
 - **the residential sector**: 
 
-$$ SC_{needs} = -3 \times 10^{-8} \times CDD^2 + 0.053 \times CDD + 6.105 $$.
+$ SC_{needs} = -3 \times 10^{-8} \times CDD^2 + 0.053 \times CDD + 6.105 $.
 - **the non-residential sector**: 
 
-$$ SC_{needs} = -9 \times 10^{-9} \times CDD^2 + 0.142 \times CDD + 40.12 $$.
+$ SC_{needs} = -9 \times 10^{-9} \times CDD^2 + 0.142 \times CDD + 40.12 $.
 
 
 - residential sector : SC needs  = -3E-8.CDD^2 + 0.053.CDD + 6.105  
