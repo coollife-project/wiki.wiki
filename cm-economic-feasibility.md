@@ -162,6 +162,8 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 
 **Figure 20:** *CM - Economic feasibility,  National-level assessment, Example Results, Charts*
 
+**[Go To Top](#top)**
+
 
 ### Building Level
 
@@ -224,6 +226,7 @@ Aadit Malla, in CoolLIFE-Wiki, CM Economic Feasibility
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
+
 This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
 
 This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
@@ -231,6 +234,7 @@ This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/e
 **[Go To Top](#top)**
 
 ## License
+
 Copyright © 2024-2025: Aadit Malla
 
 Creative Commons Attribution 4.0 International License
@@ -244,8 +248,6 @@ License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 **[Go To Top](#top)**
 
 ## Acknowledgement
-
-**[Go To Top](#top)**
 
 We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://www.hotmaps-project.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
 
