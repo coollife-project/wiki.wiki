@@ -31,13 +31,13 @@ The user can select whether these should be displayed or not.
 
 ### Thermal expectations
 
-Thermal expectations on the national level were collected and summarized during the CoolLIFE project, published in deliverables D3.1 and D3.2 and D4.1.
+Thermal expectations on the national level were collected and summarized during the CoolLIFE project, published in deliverables [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) and [D3.2](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) and [D4.1]().
 Information for legislative and standard values are displayed as indicators. Custom indicators are displayed for each country, aligned with the country specific legislative environment, for example, legislative setpoints values for areas with space cooling, or overheating limits for specific building types. Indicator values are stored and retrieved from the database on NUTS0 level.
 
 Additionally, preferred indoor temperatures in summer for residential buildings, where available, are displayed in the Charts tab. The current version of the tool includes these values for Germany, France, Spain and Hungary, aligned with the availability of results from representative surveys.
 
 ### Behavioural interventions
-Behavioural interventions collected and presented in the D3.2 deliverable are presented in the indicator list. The user has the possibility to filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select to display all of the interventions. Additionally, the users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest, or they would like to see all case studies  regardless of the geographical context.
+Behavioural interventions collected and presented in the [D3.2 deliverable](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) are presented in the indicator list. The user has the possibility to filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select to display all of the interventions. Additionally, the users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest, or they would like to see all case studies  regardless of the geographical context.
 
 The *type of behaviour* explains what behaviour was targetted of the intervention. This can be selected from the following list:
 - thermostat setpoints,
@@ -70,15 +70,8 @@ The displayed data contains a more detailed description of the intervention, det
 
 TBD
 
-## Sources
 
-CoolLIFE project deliverables:
-
-Laura Hurtado-Verazaín, Adrienn Gelesz, Adrienne Csizmady Henriett Szabó, Zoltán Ferencz, Anikó Vincze, Lea Kőszeghy, Nicolas Caballero, András Reith: D3.1 Knowledgebase for occupant-centric space cooling, section 4.5. Differences in space cooling-related comfort requirements
-
-Adrienn Gelesz, András Reith, Henriett Szabó, Laura Hurtado-Verazaín,Lukas Kranzl, Bruno Duplessis, Nicolas Caballero, Simon Pezzutto: D3.2. Analysis of behavioural interventions in Europe
-
-D4.1 - *under finalization*
+## Sample Run
 
 ## How To Cite
 Adrienn Gelesz, in CoolLIFE-Wiki, CM Comfort lifestyle and user behaviour
