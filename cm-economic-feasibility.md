@@ -119,7 +119,7 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 1. **Area type selection**: Select the NUTS1 on the top right area selection option.
 2. **Region Selection option**: Select the NUTS1 region Praha.
 3. Go to the calculation module tab and select the **CM-Economic Feasibility**.
-4. Now, we provide the **input parameters** to the CM. Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
+4. Now, we provide the **input parameters** to the CM. Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature. See [**Figure 17**](#figure17) and [**Figure 18**](#figure18)) to see where the input parameters are inserted in the Tool.
 
     - Select the **Assessment Type** as National as we are performing a National level assessment. The results from the CM could be an input to the National Comprehensive Assessment Report.
     - Select the **passive measure efficiency**. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in Austria up to 2050. The underlying assumptions and passive measure combination details are in the method section above.
@@ -143,15 +143,20 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 
 <a name="figure17"></a>
 ![CM4_1](https://github.com/user-attachments/assets/4c53a18e-8c7a-4400-9909-b1556adc113b)
+**Figure 17:** *CM - Economic feasibility, Input parameters, part 1*
 
 <a name="figure18"></a>
 ![CM4_2](https://github.com/user-attachments/assets/53c1996b-4715-4672-a301-c604dc1129cd)
+**Figure 18:** *CM - Economic feasibility, Input parameters, part 2*
 
 <a name="figure19"></a>
 ![CM4_4](https://github.com/user-attachments/assets/eb28801a-6ac7-48aa-b145-3191629470bc)
+**Figure 19:** *CM - Economic feasibility, Example Results, table*
 
 <a name="figure20"></a>
 ![CM4_5](https://github.com/user-attachments/assets/7cc3bd2c-c43a-4701-85b3-55f485c44474)
+**Figure 19:** *CM - Economic feasibility, Example Results, charts*
+
 
 ### Building Level
 1. **Area type selection**: Select the NUTS1 on the top right area selection option.
