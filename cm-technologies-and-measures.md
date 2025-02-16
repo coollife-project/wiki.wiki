@@ -18,7 +18,7 @@ The calculation principle is based on an assessment of the space cooling needs (
 
 - **the non-residential sector**: = -9E-9 × CDD<sup>2</sup> + 0.142 × CDD + 40.12  
 
-The user can also obtain an **evaluation of the cooling capacity (kW/m²)** needed to supply the estimated cooling needs, based on [Dittmann et al., 2017] for: 
+The user can also obtain an **evaluation of the cooling capacity (kW/m²)** needed to supply the estimated cooling needs, based on [Dittmann et al., 2017](https://heatroadmap.eu/wp-content/uploads/2018/11/HRE4_D3.2.pdf) for: 
 
 - **the residential sector**: SC_{capacity} = -2E-7 × CDD<sup>2</sup> + 0.0713 × CDD + 79.625  
 - **the non-residential sector**: SC_{capacity} = -5E-9 × CDD<sup>2</sup> + 0.1416 × CDD + 159.19  
@@ -48,13 +48,13 @@ The user shall define the following inputs (defauts value are also suggested):
 
 **Space cooling diffusion rate [%]** indicates the share (in %) of the cooled area among the total floor area of the selected sector. **Default value**: _7,5 %_ in the residential sector and _23,5 %_ in the non-residential sector (average values of cooled area in EU27). 
 
-There are considerable differences in equipment levels within the EU residential sector. The southernmost countries (Cyprus, Malta) have SC diffusion rates in excess of 60%, while the countries around the Mediterranean (Spain, Italy, Greece, South of France) know SC diffusion rates of 20 to 30%. Continental countries currently have SC diffusion rates of around 10% and this rate falls to a few percent for other countries, mainly in northern Europe ([Dittmann et al., 2017]).
+There are considerable differences in equipment levels within the EU residential sector. The southernmost countries (Cyprus, Malta) have SC diffusion rates in excess of 60%, while the countries around the Mediterranean (Spain, Italy, Greece, South of France) know SC diffusion rates of 20 to 30%. Continental countries currently have SC diffusion rates of around 10% and this rate falls to a few percent for other countries, mainly in northern Europe ([Dittmann et al., 2017](https://heatroadmap.eu/wp-content/uploads/2018/11/HRE4_D3.2.pdf)).
 
-In the non-residential sector, similar differences can be observed. The Mediterranean countries have SC diffusion rates of 70% to 85% in services sector. Most continental countries currently have SC diffusion rates of around 20%-30% in the service sector while in Northern Europe the SC diffusion rate in around 10-15 % ([Dittmann et al., 2017]). 
+In the non-residential sector, similar differences can be observed. The Mediterranean countries have SC diffusion rates of 70% to 85% in services sector. Most continental countries currently have SC diffusion rates of around 20%-30% in the service sector while in Northern Europe the SC diffusion rate in around 10-15 % ([Dittmann et al., 2017](https://heatroadmap.eu/wp-content/uploads/2018/11/HRE4_D3.2.pdf)). 
 
 **Average SEER of SC technologies [-]**, indicates the average (in installed capacity) performance of the space cooling technologies stock. Default value: _4,7_ in the residential sector and _4,4_ in the non-residential sector (average values of installed cooling capacities in EU27) 
 
-The average SEER of SC technologies stock is estimated around 4.7 in the residential sector and around 4.4 in the service sectord ([Dittmann et al., 2027]). Nevertheless, this efficiency is expected to increase in the coming years as shown in ([**Figure 25**](#figure25)). 
+The average SEER of SC technologies stock is estimated around 4.7 in the residential sector and around 4.4 in the service sectord ([Dittmann et al., 2017](https://heatroadmap.eu/wp-content/uploads/2018/11/HRE4_D3.2.pdf)). Nevertheless, this efficiency is expected to increase in the coming years as shown in ([**Figure 25**](#figure25)). 
 
 <a name="figure25"></a>
 ![Stock EEU 28 SEER ](https://github.com/user-attachments/assets/e81dbe7f-ae48-434f-a8bd-66dd336e21dd)
