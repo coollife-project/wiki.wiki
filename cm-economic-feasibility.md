@@ -147,29 +147,32 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 ![CM4_5](https://github.com/user-attachments/assets/7cc3bd2c-c43a-4701-85b3-55f485c44474)
 
 ### Building Level
-1. Area type selection: Select the NUTS1 on the top right area selection option.
-2. Region Selection option: Select the NUTS1 region Czech Republic.
-3. Go to the calculation module tab and select the CM-Economic Feasibility.
-4. Now, we provide the input parameters to the CM. Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
-   - Select the Assessment Type as Building level as we are performing a building level assessment. 
-   - Select the passive measure efficiency. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in the Czech Republic. The underlying assumptions and passive measure combination details are in the method section above.
-   - Select Diffusion Rates of Active Measures: Here, for building level assessment, we just select "Yes- the presence of active cooling measure," indicating that the building under consideration has the existence of a cooling supply technology.
-   - Select Efficiency of Active Measure: Here, you need to select the type of active measure, which is defined by the efficiency of the technology. A high level of efficiency indicates higher upfront investment but lower operation costs. 
-   - Select the building type: Here, you can choose the type of building based on which the space cooling demand for the building is calculated. Multiple residential and non-residential options of building archetypes can be selected.
-   - Enter the gross floor area of the building: Here, you need to enter the total gross floor area of your building. 
-   - Define the discount rate. For this example, we assume 5%.
-   - Lifetime of the technology and measures can be adjusted, based on literature and average value define this as 10 years for this example
-5. Run the CM
-6. Example Results:
-   - Baseline Seasonal Energy Efficiency (SEER) Ratio: The value is based on literature (the current average SEER value for the Czech Republic.) Future scenarios are based on the scaling of these average SEER values.
-   - Useful Energy Demand without interventions: This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
-   - Useful energy demand with selected active and passive measure: This is the calculated demand if there is the uptake of defined passive measure and technology improvement.
-   - Useful Energy Demand Savings compared to Baseline: Percentage useful energy savings from the intervention of the measures. 
-   - Final Energy Demand Savings Compared to Baseline: Percentage of final energy savings from the intervention of the measures. 
-   - Scenario Description: Definition of the defined scenario.
-   - Chart 1: Comparison of Baseline and selected scenario.
-   - Chart 2: Break down of the total investment required for the selected scenario compared against the baseline
-   - Chart 3: Comparison of levelized cost of cooling on useful energy demand of the two scenarios.
+1. **Area type selection**: Select the NUTS1 on the top right area selection option.
+2. **Region Selection option**: Select the NUTS1 region Czech Republic.
+3. Go to the calculation module tab and select the **CM-Economic Feasibility**.
+4. Now, we provide the **input parameters** to the CM. Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
+
+    - Select the Assessment Type as Building level as we are performing a building level assessment. 
+    - Select the passive measure efficiency. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in the Czech Republic. The underlying assumptions and passive measure combination details are in the method section above.
+    - Select Diffusion Rates of Active Measures: Here, for building level assessment, we just select "Yes- the presence of active cooling measure," indicating that the building under consideration has the existence of a cooling supply technology.
+    - Select Efficiency of Active Measure: Here, you need to select the type of active measure, which is defined by the efficiency of the technology. A high level of efficiency indicates higher upfront investment but lower operation costs. 
+    - Select the building type: Here, you can choose the type of building based on which the space cooling demand for the building is calculated. Multiple residential and non-residential options of building archetypes can be selected.
+    - Enter the gross floor area of the building: Here, you need to enter the total gross floor area of your building. 
+    - Define the discount rate. For this example, we assume 5%.
+    - Lifetime of the technology and measures can be adjusted, based on literature and average value define this as 10 years for this example.
+
+5. **Run the CM**
+6. **Example Results**:
+
+    - Baseline Seasonal Energy Efficiency (SEER) Ratio: The value is based on literature (the current average SEER value for the Czech Republic.) Future scenarios are based on the scaling of these average SEER values.
+    - Useful Energy Demand without interventions: This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
+    - Useful energy demand with selected active and passive measure: This is the calculated demand if there is the uptake of defined passive measure and technology improvement.
+    - Useful Energy Demand Savings compared to Baseline: Percentage useful energy savings from the intervention of the measures. 
+    - Final Energy Demand Savings Compared to Baseline: Percentage of final energy savings from the intervention of the measures. 
+    - Scenario Description: Definition of the defined scenario.
+    - Chart 1: Comparison of Baseline and selected scenario.
+    - Chart 2: Break down of the total investment required for the selected scenario compared against the baseline
+    - Chart 3: Comparison of levelized cost of cooling on useful energy demand of the two scenarios.
 
 <a name="figure17"></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
@@ -178,23 +181,16 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 
 ![CM4_B1](https://github.com/user-attachments/assets/7879b03b-3d41-4170-9d50-fa3f97e98e84)
 
-![CM4_B2](https://github.com/user-attachments/assets/983fffd6-3bec-4108-9f28-4094390e2af6)
-![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
-![CM4_B5](https://github.com/user-attachments/assets/9401a4c6-1218-4cf0-9933-b8b6b4b62e60)
-
 <a name="figure18"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
-
+![CM4_B2](https://github.com/user-attachments/assets/983fffd6-3bec-4108-9f28-4094390e2af6)
 **Figure 18:** *Selection tool (example of using square selection tool by hectare)*
 
 <a name="figure19"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
-
+![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
 **Figure 19:** *Selection tool (example of using square selection tool by hectare)*
 
 <a name="figure20"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
-
+![CM4_B5](https://github.com/user-attachments/assets/9401a4c6-1218-4cf0-9933-b8b6b4b62e60)
 **Figure 20:** *Selection tool (example of using square selection tool by hectare)*
 
 
