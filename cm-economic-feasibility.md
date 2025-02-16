@@ -143,22 +143,27 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 
 <a name="figure17"></a>
 ![CM4_1](https://github.com/user-attachments/assets/4c53a18e-8c7a-4400-9909-b1556adc113b)
-**Figure 17:** *CM - Economic feasibility, Input parameters, part 1*
+
+**Figure 17:** *CM - Economic feasibility, National-level assessment, Input parameters, part 1*
 
 <a name="figure18"></a>
 ![CM4_2](https://github.com/user-attachments/assets/53c1996b-4715-4672-a301-c604dc1129cd)
-**Figure 18:** *CM - Economic feasibility, Input parameters, part 2*
+
+**Figure 18:** *CM - Economic feasibility,  National-level assessment, Input parameters, part 2*
 
 <a name="figure19"></a>
 ![CM4_4](https://github.com/user-attachments/assets/eb28801a-6ac7-48aa-b145-3191629470bc)
-**Figure 19:** *CM - Economic feasibility, Example Results, table*
+
+**Figure 19:** *CM - Economic feasibility,  National-level assessment, Example Results, Indicators*
 
 <a name="figure20"></a>
 ![CM4_5](https://github.com/user-attachments/assets/7cc3bd2c-c43a-4701-85b3-55f485c44474)
-**Figure 19:** *CM - Economic feasibility, Example Results, charts*
+
+**Figure 19:** *CM - Economic feasibility,  National-level assessment, Example Results, Charts*
 
 
 ### Building Level
+
 1. **Area type selection**: Select the NUTS1 on the top right area selection option.
 2. **Region Selection option**: Select the NUTS1 region Czech Republic.
 3. Go to the calculation module tab and select the **CM-Economic Feasibility**.
@@ -188,19 +193,23 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 
 <a name="figure21"></a>
 ![CM4_B1](https://github.com/user-attachments/assets/7879b03b-3d41-4170-9d50-fa3f97e98e84)
-**Figure 21:** *Selection tool (example of using square selection tool by hectare)*
+
+**Figure 21:** *CM - Economic feasibility, Building-level Assessment, Input parameters, part 1*
 
 <a name="figure22"></a>
 ![CM4_B2](https://github.com/user-attachments/assets/983fffd6-3bec-4108-9f28-4094390e2af6)
-**Figure 22:** *Selection tool (example of using square selection tool by hectare)*
+
+**Figure 22:** *CM - Economic feasibility, Building-level Assessment, Input parameters, part 2*
 
 <a name="figure23"></a>
 ![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
-**Figure 23:** *Selection tool (example of using square selection tool by hectare)*
+
+**Figure 23:** *CM - Economic feasibility, Building-level Assessment, Example Results, Indicators*
 
 <a name="figure24"></a>
 ![CM4_B5](https://github.com/user-attachments/assets/9401a4c6-1218-4cf0-9933-b8b6b4b62e60)
-**Figure 24:** *Selection tool (example of using square selection tool by hectare)*
+
+**Figure 24:** *CM - Economic feasibility, Building-level Assessment, Example Results, Charts*
 
 
 **[Go To Top](#top)**
