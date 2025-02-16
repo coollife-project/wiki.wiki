@@ -115,35 +115,42 @@ The following outputs will be obtained from this analysis.
 
 ### National Level
 Here, the sample run of the calculation module for Austria is performed on a national level. 
-1. Area type selection: Select the NUTS1 on the top right area selection option.
-2. Region Selection option: Select the NUTS1 region Praha
-3. Go to the calculation module tab and select the CM-Economic Feasibility
-4. Now, we provide the input parameters to the CM. Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
 
-    - Select the Assessment Type as National as we are performing a National level assessment. The results from the CM could be an input to the National Comprehensive Assessment Report.
-    - Select the passive measure efficiency. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in Austria up to 2050. The underlying assumptions and passive measure combination details are in the method section above.
-    - Select Diffusion Rates of Active Measures. Choose 'Moderate Diffusion'. This means we are assessing a scenario where there is a moderate increase in the diffusion of technology until 2050. The underlying assumptions and rates of active measure uptakes are available in the method section above.
-    - Select Active Measure Efficiency. Choose 'High Efficiency'. This means we are assessing a scenario where there is considerable improvement in the efficiency of the active cooling technology. The underlying assumptions and rates of active measure efficiency improvements are available in the method section above.
-    - Define the discount rate. For this example, we assume 5%.
-    - Lifetime of the technology and measures can be adjusted, based on literature and average value define this as 10 years for this example.
+1. **Area type selection**: Select the NUTS1 on the top right area selection option.
+2. **Region Selection option**: Select the NUTS1 region Praha.
+3. Go to the calculation module tab and select the **CM-Economic Feasibility**.
+4. Now, we provide the **input parameters** to the CM. Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
 
-5. Run the CM
-6. Example Results:
+    - Select the **Assessment Type** as National as we are performing a National level assessment. The results from the CM could be an input to the National Comprehensive Assessment Report.
+    - Select the **passive measure efficiency**. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in Austria up to 2050. The underlying assumptions and passive measure combination details are in the method section above.
+    - Select **Diffusion Rates of Active Measures**. Choose 'Moderate Diffusion'. This means we are assessing a scenario where there is a moderate increase in the diffusion of technology until 2050. The underlying assumptions and rates of active measure uptakes are available in the method section above.
+    - Select **Active Measure Efficiency**. Choose 'High Efficiency'. This means we are assessing a scenario where there is considerable improvement in the efficiency of the active cooling technology. The underlying assumptions and rates of active measure efficiency improvements are available in the method section above.
+    - Define the **discount rate**. For this example, we assume 5%.
+    - **Lifetime of the technology and measures** can be adjusted, based on literature and average value define this as 10 years for this example.
 
-   - Baseline Seasonal Energy Efficiency Ratio (SEER): Based on literature the current SEER value for Czech Republic. Future scenarios are based on this
-   - Base year Useful energy demand for Base Scenario: Base Scenario refers to the no-change scenario. This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
-   - 2050 Useful energy demand for Base Scenario: This is the projected 2050 demand for the base scenario.
-   - 2050 Useful energy demand for Selected Scenario: This is the projected 2050 demand for the scenario we have defined based on the input parameters.
-   - Final Energy Demand (FED) savings estimated in the scenario 2050: Compared to the baseline, here are the savings in the final energy demand with the defined uptake and development of active and passive cooling measures.
-   - Scenario Description: Definition of the defined scenario.
-   - Chart 1: Comparison of Baseline and selected scenario over the time horizon
-   - Chart 2: Break down of the total investment required for the selected scenario compared against the baseline
-   - Chart 3: Comparison of levelized cost of cooling on useful energy demand of the two scenarios. In this example, it is obvious that the passive measures are more appealing, and hence, it could be argued to orient the policy framework toward promoting its uptake. 
+5. **Run the CM**
+6. **Example Results**:
 
+    - Baseline Seasonal Energy Efficiency Ratio (SEER): Based on literature the current SEER value for Czech Republic. Future scenarios are based on this
+    - Base year Useful energy demand for Base Scenario: Base Scenario refers to the no-change scenario. This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
+    - 2050 Useful energy demand for Base Scenario: This is the projected 2050 demand for the base scenario.
+    - 2050 Useful energy demand for Selected Scenario: This is the projected 2050 demand for the scenario we have defined based on the input parameters.
+    - Final Energy Demand (FED) savings estimated in the scenario 2050: Compared to the baseline, here are the savings in the final energy demand with the defined uptake and development of active and passive cooling measures.
+    - Scenario Description: Definition of the defined scenario.
+    - Chart 1: Comparison of Baseline and selected scenario over the time horizon
+    - Chart 2: Break down of the total investment required for the selected scenario compared against the baseline
+    - Chart 3: Comparison of levelized cost of cooling on useful energy demand of the two scenarios. In this example, it is obvious that the passive measures are more appealing, and hence, it could be argued to orient the policy framework toward promoting its uptake. 
 
+<a name="figure17"></a>
 ![CM4_1](https://github.com/user-attachments/assets/4c53a18e-8c7a-4400-9909-b1556adc113b)
+
+<a name="figure18"></a>
 ![CM4_2](https://github.com/user-attachments/assets/53c1996b-4715-4672-a301-c604dc1129cd)
+
+<a name="figure19"></a>
 ![CM4_4](https://github.com/user-attachments/assets/eb28801a-6ac7-48aa-b145-3191629470bc)
+
+<a name="figure20"></a>
 ![CM4_5](https://github.com/user-attachments/assets/7cc3bd2c-c43a-4701-85b3-55f485c44474)
 
 ### Building Level
@@ -174,24 +181,21 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - Chart 2: Break down of the total investment required for the selected scenario compared against the baseline
     - Chart 3: Comparison of levelized cost of cooling on useful energy demand of the two scenarios.
 
-<a name="figure17"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
-
-**Figure 17:** *Selection tool (example of using square selection tool by hectare)*
-
+<a name="figure21"></a>
 ![CM4_B1](https://github.com/user-attachments/assets/7879b03b-3d41-4170-9d50-fa3f97e98e84)
+**Figure 21:** *Selection tool (example of using square selection tool by hectare)*
 
-<a name="figure18"></a>
+<a name="figure22"></a>
 ![CM4_B2](https://github.com/user-attachments/assets/983fffd6-3bec-4108-9f28-4094390e2af6)
-**Figure 18:** *Selection tool (example of using square selection tool by hectare)*
+**Figure 22:** *Selection tool (example of using square selection tool by hectare)*
 
-<a name="figure19"></a>
+<a name="figure23"></a>
 ![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
-**Figure 19:** *Selection tool (example of using square selection tool by hectare)*
+**Figure 23:** *Selection tool (example of using square selection tool by hectare)*
 
-<a name="figure20"></a>
+<a name="figure24"></a>
 ![CM4_B5](https://github.com/user-attachments/assets/9401a4c6-1218-4cf0-9933-b8b6b4b62e60)
-**Figure 20:** *Selection tool (example of using square selection tool by hectare)*
+**Figure 24:** *Selection tool (example of using square selection tool by hectare)*
 
 
 **[Go To Top](#top)**
