@@ -26,7 +26,6 @@ to live comfortably in the hot periods of the year. The passive and lifestyle me
  
 The user can select whether these should be displayed or not. 
 
-
 ### Thermal expectations
 
 Thermal expectations on the national level were collected and summarized during the CoolLIFE project, published in deliverables D3.1 and D3.2 and D4.1.
@@ -62,9 +61,10 @@ The *intervention type* categories have been aligned with the literature review 
 Based on the selected combination, information regarding the successful interventions will be displayed on the indicator tab. 
 The displayed data contains a more detailed description of the intervention, details on the results of the behavioural change, the geographical context of the case studies and a link to the scientific publication of the case study results.
 
-## Sources
-
 **[Go To Top](#top)**
+
+
+## Sources
 
 CoolLIFE project deliverables:
 
@@ -88,6 +88,7 @@ This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/e
 **[Go To Top](#top)**
 
 ## License
+
 Copyright © 2024-2025: Adrienn Gelesz
 
 Creative Commons Attribution 4.0 International License
