@@ -3,10 +3,11 @@ title: "CM: Technologies And Measures"
 ---
 ## Introduction 
 
-
 This page provides an overview of the methodology, inputs, and outputs of the Space Cooling Demand Calculation Module. The module estimates the electricity consumption of air conditioning technologies required to meet space cooling (SC) needs across the EU-27. It allows users to analyze cooling demand for both the residential and non-residential sectors and evaluate the impact of energy efficiency measures in mitigating cooling needs.
 
 The calculation is based on Cooling Degree Days (CDD) and predefined SC demand relationships, enabling users to explore different diffusion rates, technology efficiencies, and mitigation strategies. The module also supports scenario-based assessments, helping policymakers, planners, and researchers understand the effects of cooling adoption and efficiency improvements on overall energy demand.
+
+**[Go To Top](#top)**
 
 
 ## Method
@@ -60,7 +61,7 @@ The average SEER of SC technologies stock is estimated around 4.7 in the residen
 **Figure 25:** *CM - Technologies and Measures, Average performance of the space cooling technologies stock.*
 
 
-**Measures uptake scenario_**, represents the level of adoption by the buildings' occupants of measures that reduce the space cooling needs. Default value: *no measure*. 
+**Measures uptake scenario**, represents the level of adoption by the buildings' occupants of measures that reduce the space cooling needs. Default value: *no measure*. 
 
 - *No measure*: the buildings' occupants take no action to reduce the cooling needs
 - *Low adoption*: the buildings' occupants moderatly use a mix of measures to reduce the cooling needs. 40% of occupants use systematically windows opening strategies for reducing cooling needs, and 20% among them also use both fans and shading.
@@ -76,24 +77,20 @@ The calculation module relies on the 3 following layers:
 
 1. **Cooling degree days** shows the Cooling Degree Days for the reference period 2002-2012 in EU28 on hectare (ha) level. Information on the layer can be found [here](https://gitlab.com/hotmaps/climate/CDD_ha_curr/blob/master/README.md).
 2. **Gross floor area residential** shows the residential gross floor area in EU28 on hectare (ha) level. Information on the layer can be found [here](https://gitlab.com/hotmaps/gfa_res_curr_density/blob/master/README.md).
-3. Gross floor area non-residential_, showing the residential gross floor area in EU28 on hectare (ha) level. Information on the layer can be found [here](https://gitlab.com/hotmaps/gfa_nonres_curr_density/blob/master/README.md).
+3. **Gross floor area non-residential** shows the residential gross floor area in EU28 on hectare (ha) level. Information on the layer can be found [here](https://gitlab.com/hotmaps/gfa_nonres_curr_density/blob/master/README.md).
 
+**[Go To Top](#top)**
 
 ## Outputs
 
 The calculation module shows the following indicators:
 
-* **_Residential_ or _non-residential cooled area_ [m2]**: gives the residential and/or non-residential sectors area which is equipped with space cooling technologies.
-
-* **_Cooling demand_ [MWh/year]**: gives the cooling demand of the selected cooled area (ie. of the residential and/or non-residential cooled area). 
-
-* **_Cooling demand with measures_ [MWh/year]**: gives the cooling demand reduced by the impact of mitigation measures implemented by the occupants.
-
-* **_Space cooling final energy consumption_ [MWh/year]**: gives the electricity consumption of the space cooling technologies. 
-
-* **_Cooling capacity_ [MW]**: gives the cooling capacity installed in the selected cooled area. 
-
-* **_Cooling power capacity_ [MW]**: based on the cooling capacity, the power capacity of the installed SC technologies is based on an average SEER of SC technologies stock.
+- **Residential** or **non-residential cooled area [m2]**: gives the residential and/or non-residential sectors area which is equipped with space cooling technologies.
+- **Cooling demand [MWh/year]**: gives the cooling demand of the selected cooled area (ie. of the residential and/or non-residential cooled area). 
+- **Cooling demand with measures [MWh/year]**: gives the cooling demand reduced by the impact of mitigation measures implemented by the occupants.
+- **Space cooling final energy consumption [MWh/year]**: gives the electricity consumption of the space cooling technologies. 
+- **Cooling capacity [MW]**: gives the cooling capacity installed in the selected cooled area. 
+- **Cooling power capacity [MW]**: based on the cooling capacity, the power capacity of the installed SC technologies is based on an average SEER of SC technologies stock.
 
 
 **[Go To Top](#top)**
@@ -105,22 +102,24 @@ The calculation module shows the following indicators:
 [Duplessis et al., 2023] _Taxonomy of space cooling technologies and measures - CoolLIFE Deliverable 2.1_, Bruno Duplessis, Essam Elnagar, Théodore Fontenaille, Adrienn Gelesz, Riccardo Fraboni, Valentina Radice Fossati, Open Source Tools to Face the Increase in Buildings’ Space Cooling
 Demand - CoolLIFE project, 2023
 
-
 **[Go To Top](#top)**
 
 ## How To Cite
-Bruno Duplessis in CoolLIFE-Wiki, CM Technologies and Measures
+
+Bruno Duplessis in CoolLIFE-Wiki, CM Technologies and Measures.
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
+
 This page was written by Bruno Duplessis ARMINES / Mines Paris - PSL University
 
-This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
+This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en) and Ardak Akhatova[e-think](https://www.e-think.ac.at/).
 
 **[Go To Top](#top)**
 
 ## License
+
 Copyright © 2024-2025: Bruno Duplessis
 
 Creative Commons Attribution 4.0 International License
