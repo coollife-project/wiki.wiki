@@ -31,7 +31,7 @@ The user can select whether these should be displayed or not.
 
 ### Thermal expectations
 
-Thermal expectations on the national level were collected and summarized during the CoolLIFE project, published in deliverables [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) and [D3.2](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) and [D4.1]().
+Thermal expectations on the national level were collected and summarized during the CoolLIFE project, published in deliverables [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) and [D3.2](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) and [D4.1](https://coollife.revolve.media/resources/).
 Information for legislative and standard values are displayed as indicators. Custom indicators are displayed for each country, aligned with the country specific legislative environment, for example, legislative setpoints values for areas with space cooling, or overheating limits for specific building types. Indicator values are stored and retrieved from the database on NUTS0 level.
 
 Additionally, preferred indoor temperatures in summer for residential buildings, where available, are displayed in the Charts tab. The current version of the tool includes these values for Germany, France, Spain and Hungary, aligned with the availability of results from representative surveys.
