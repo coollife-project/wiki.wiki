@@ -128,15 +128,18 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - Define the **discount rate**. For this example, we assume 5%.
     - **Lifetime of the technology and measures** can be adjusted, based on literature and average value define this as 10 years for this example.
 
+*Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1*
+
 <a name="fig-cm_econ_nat_input1"></a>
 ![CM4_1](https://github.com/user-attachments/assets/4c53a18e-8c7a-4400-9909-b1556adc113b)
 
-*Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1*
+
+*Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2*
+
 
 <a name="fig-cm_econ_nat_input2"></a>
 ![CM4_2](https://github.com/user-attachments/assets/53c1996b-4715-4672-a301-c604dc1129cd)
 
-*Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2*
 
 5. **Run the CM**
 6. **Example Results** (see [Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators](#fig-cm_econ_nat_output1) and [Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts](#fig-cm_econ_nat_output2)):
@@ -151,16 +154,17 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - **Chart 2**: Break down of the total investment required for the selected scenario compared against the baseline ([**Figure 20**](#figure20)).
     - **Chart 3**: Comparison of levelized cost of cooling on useful energy demand of the two scenarios ([**Figure 20**](#figure20)). In this example, it is evident that the passive measures are more appealing, and hence, it could be argued to orient the policy framework toward promoting its uptake. 
 
+*Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators*
 
 <a name="fig-cm_econ_nat_output1"></a>
 ![CM4_4](https://github.com/user-attachments/assets/eb28801a-6ac7-48aa-b145-3191629470bc)
 
-*Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators*
+*Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts*
+
 
 <a name="fig-cm_econ_nat_output2"></a>
 ![CM4_5](https://github.com/user-attachments/assets/7cc3bd2c-c43a-4701-85b3-55f485c44474)
 
-*Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts*
 
 **[Go To Top](#top)**
 
@@ -182,15 +186,18 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - Define the **discount rate**. For this example, we assume 5%.
     - **Lifetime of the technology and measures** can be adjusted, based on literature and average value define this as 10 years for this example.
 
+*Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 1*
+
+
 <a name="fig-cm_econ_build_input1"></a>
 ![CM4_B1](https://github.com/user-attachments/assets/7879b03b-3d41-4170-9d50-fa3f97e98e84)
 
-*Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 1*
+*Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 2*
+
 
 <a name="fig-cm_econ_build_input2"></a>
 ![CM4_B2](https://github.com/user-attachments/assets/983fffd6-3bec-4108-9f28-4094390e2af6)
 
-*Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 2*
 
 5. **Run the CM**
 6. **Example Results** (see [Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators](#fig-cm_econ_build_output1) and [Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts](#fig-cm_econ_build_output2)):
@@ -205,15 +212,16 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - **Chart 2**: Break down of the total investment required for the selected scenario compared against the baseline.
     - **Chart 3**: Comparison of levelized cost of cooling on useful energy demand of the two scenarios.
 
+*Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators*
+
+
 <a name="fig-cm_econ_build_output1"></a>
 ![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
 
-*Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators*
+*Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts*
 
 <a name="fig-cm_econ_build_output2"></a>
 ![CM4_B5](https://github.com/user-attachments/assets/9401a4c6-1218-4cf0-9933-b8b6b4b62e60)
-
-*Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts*
 
 
 **[Go To Top](#top)**
