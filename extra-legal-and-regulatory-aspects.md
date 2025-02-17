@@ -30,7 +30,7 @@ See [Figure: Regulatory Layer - Input](#fig-regulatory-input).
 <a name="fig-regulatory-input"></a>
 ![CM5_1](https://github.com/user-attachments/assets/b513857c-486b-4080-bb98-43fb4edc0d4d)
 
-**Figure: Regulatory Layer - Input** *Extra - regulatory and legal aspects, Input*
+*Figure: Regulatory Layer - Input*
 
 **[Go To Top](#top)**
 
@@ -53,7 +53,7 @@ See [Figure: Regulatory Layer - Input](#fig-regulatory-input).
 <a name="fig-regulatory-output"></a>
 ![CM5_2](https://github.com/user-attachments/assets/7db76045-5130-492d-9891-1a6aae59fffe)
 
-**Figure: Regulatory Layer - Output**: *Extra - regulatory and legal aspects, Results, Indicators*
+*Figure: Regulatory Layer - Output*
 
 
 **[Go To Top](#top)**
