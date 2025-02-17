@@ -139,7 +139,7 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 *Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2*
 
 5. **Run the CM**
-6. **Example Results** (see [**Figure 19**](#figure19) and [**Figure 20**](#figure20)):
+6. **Example Results** (see [Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators](#fig-cm_econ_nat_output1) and [Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts](#fig-cm_econ_nat_output2)):
 
     - **Baseline Seasonal Energy Efficiency Ratio (SEER)**: Based on literature the current SEER value for Czech Republic. Future scenarios are based on this.
     - **Base year Useful energy demand for Base Scenario**: Base Scenario refers to the no-change scenario. This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
@@ -152,15 +152,15 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - **Chart 3**: Comparison of levelized cost of cooling on useful energy demand of the two scenarios ([**Figure 20**](#figure20)). In this example, it is evident that the passive measures are more appealing, and hence, it could be argued to orient the policy framework toward promoting its uptake. 
 
 
-<a name="figure19"></a>
+<a name="fig-cm_econ_nat_output1"></a>
 ![CM4_4](https://github.com/user-attachments/assets/eb28801a-6ac7-48aa-b145-3191629470bc)
 
-**Figure 19:** *CM - Economic feasibility,  National-level assessment, Example Results, Indicators*
+*Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators*
 
-<a name="figure20"></a>
+<a name="fig-cm_econ_nat_output2"></a>
 ![CM4_5](https://github.com/user-attachments/assets/7cc3bd2c-c43a-4701-85b3-55f485c44474)
 
-**Figure 20:** *CM - Economic feasibility,  National-level assessment, Example Results, Charts*
+*Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts*
 
 **[Go To Top](#top)**
 
@@ -170,7 +170,7 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 1. **Area type selection**: Select the NUTS1 on the top right area selection option.
 2. **Region Selection option**: Select the NUTS1 region Czech Republic.
 3. Go to the calculation module tab and select the **CM-Economic Feasibility**.
-4. Now, we provide the **input parameters** to the CM (see [**Figure 21**](#figure21) and [**Figure 22**](#figure22)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
+4. Now, we provide the **input parameters** to the CM (see [Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 1](#fig-cm_econ_build_input1) and [Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 2](#fig-cm_econ_build_input2)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
 
     - Select the **Assessment Type** as Building level as we are performing a building level assessment. 
     - Select the **passive measure efficiency**. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in the Czech Republic. The underlying assumptions and passive measure combination details are in the method section above.
@@ -182,18 +182,18 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - Define the **discount rate**. For this example, we assume 5%.
     - **Lifetime of the technology and measures** can be adjusted, based on literature and average value define this as 10 years for this example.
 
-<a name="figure21"></a>
+<a name="fig-cm_econ_build_input1"></a>
 ![CM4_B1](https://github.com/user-attachments/assets/7879b03b-3d41-4170-9d50-fa3f97e98e84)
 
-**Figure 21:** *CM - Economic feasibility, Building-level Assessment, Input parameters, part 1*
+*Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 1*
 
-<a name="figure22"></a>
+<a name="fig-cm_econ_build_input2"></a>
 ![CM4_B2](https://github.com/user-attachments/assets/983fffd6-3bec-4108-9f28-4094390e2af6)
 
-**Figure 22:** *CM - Economic feasibility, Building-level Assessment, Input parameters, part 2*
+*Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 2*
 
 5. **Run the CM**
-6. **Example Results** (see [**Figure 23**](#figure23) and [**Figure 24**](#figure24)):
+6. **Example Results** (see [Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators](#fig-cm_econ_build_output1) and [Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts](#fig-cm_econ_build_output2)):
 
     - **Baseline Seasonal Energy Efficiency (SEER) Ratio**: The value is based on literature (the current average SEER value for the Czech Republic.) Future scenarios are based on the scaling of these average SEER values.
     - **Useful Energy Demand without interventions**: This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
@@ -205,15 +205,15 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - **Chart 2**: Break down of the total investment required for the selected scenario compared against the baseline.
     - **Chart 3**: Comparison of levelized cost of cooling on useful energy demand of the two scenarios.
 
-<a name="figure23"></a>
+<a name="fig-cm_econ_build_output1"></a>
 ![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
 
-**Figure 23:** *CM - Economic feasibility, Building-level Assessment, Example Results, Indicators*
+*Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators*
 
-<a name="figure24"></a>
+<a name="fig-cm_econ_build_output2"></a>
 ![CM4_B5](https://github.com/user-attachments/assets/9401a4c6-1218-4cf0-9933-b8b6b4b62e60)
 
-**Figure 24:** *CM - Economic feasibility, Building-level Assessment, Example Results, Charts*
+*Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts*
 
 
 **[Go To Top](#top)**
