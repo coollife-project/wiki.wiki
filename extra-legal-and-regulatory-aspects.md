@@ -90,7 +90,7 @@ If the user needs more detailed data or all data at once, the Calculation Module
 
 Note: The data collection process is ongoing, and data on more countries will become available soon (see list of countries available at the beginning of this page).
 
-*Figure Extra - regulatory and legal aspects, Download results*
+***Figure Extra - regulatory and legal aspects, Download results***
 <a name="fig-extra-reg-download-layer"></a>
 ![CM5_3](https://github.com/user-attachments/assets/0fd5f38c-a688-48bf-b578-a299a2f4d21b)
 
