@@ -27,10 +27,10 @@ TBD
 
 See [Figure: Regulatory Layer - Input](#fig-regulatory-input).
 
+***Figure: Regulatory Layer - Input***
 <a name="fig-regulatory-input"></a>
 ![CM5_1](https://github.com/user-attachments/assets/b513857c-486b-4080-bb98-43fb4edc0d4d)
 
-*Figure: Regulatory Layer - Input*
 
 **[Go To Top](#top)**
 
@@ -50,7 +50,7 @@ Running the CM generates a **summary on background and policies** in the selecte
 - Overview of public schemes
 - Overview of private schemes
 
-*Figure: Regulatory Layer - Output*
+***Figure: Regulatory Layer - Output***
 <a name="fig-regulatory-output"></a>
 ![CM5_2](https://github.com/user-attachments/assets/7db76045-5130-492d-9891-1a6aae59fffe)
 
