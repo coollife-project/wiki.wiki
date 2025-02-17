@@ -50,11 +50,9 @@ Running the CM generates a **summary on background and policies** in the selecte
 - Overview of public schemes
 - Overview of private schemes
 
+*Figure: Regulatory Layer - Output*
 <a name="fig-regulatory-output"></a>
 ![CM5_2](https://github.com/user-attachments/assets/7db76045-5130-492d-9891-1a6aae59fffe)
-
-*Figure: Regulatory Layer - Output*
-
 
 **[Go To Top](#top)**
 
