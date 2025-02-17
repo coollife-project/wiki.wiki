@@ -10,6 +10,7 @@ The module summarizes information available in EU legislation, as well as in Mem
 
 By now, information is included for the following EU Member States: Austria, Croatia, France, Germany, Greece, Hungary, Italy and Spain.
 More countries will be added in the coming weeks.
+
 **[Go To Top](#top)**
 
 
@@ -28,7 +29,7 @@ TBD
 
 ## Output
 
-- Running the CM generates a **summary on background and policies** in the selected country, structured **according to "Indicators of Interest"**:
+- Running the CM generates a **summary on background and policies** in the selected country, structured **according to "Indicators of Interest"** (see [**Figure 26**](#figure26) and [**Figure 28**](#figure28)):
     - National background and strategy
     - Governance
     - Links with Adaptation
@@ -42,8 +43,16 @@ TBD
     - Overview of public schemes
     - Overview of private schemes
 
+<a name="figure26"></a>
 ![CM5_1](https://github.com/user-attachments/assets/b513857c-486b-4080-bb98-43fb4edc0d4d)
+
+**Figure 26:** *Extra - regulatory and legal aspects, Indicators*
+
+<a name="figure27"></a>
 ![CM5_2](https://github.com/user-attachments/assets/7db76045-5130-492d-9891-1a6aae59fffe)
+
+**Figure 27:** *Extra - regulatory and legal aspects, Indicators*
+
 
 **[Go To Top](#top)**
 
