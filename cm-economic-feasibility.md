@@ -129,8 +129,7 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - **Lifetime of the technology and measures** can be adjusted, based on literature and average value define this as 10 years for this example.
 
 *Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1*
-
-<a name="fig-cm_econ_nat_input1"></a>
+<a name="fig-cm_econ_nat_input1"></a> 
 ![CM4_1](https://github.com/user-attachments/assets/4c53a18e-8c7a-4400-9909-b1556adc113b)
 
 
