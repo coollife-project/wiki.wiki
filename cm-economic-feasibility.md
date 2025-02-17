@@ -214,9 +214,9 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 
 *Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators*
 
-
 <a name="fig-cm_econ_build_output1"></a>
 ![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
+
 
 *Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts*
 
