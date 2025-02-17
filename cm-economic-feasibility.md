@@ -188,12 +188,10 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 
 *Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 1*
 
-
 <a name="fig-cm_econ_build_input1"></a>
 ![CM4_B1](https://github.com/user-attachments/assets/7879b03b-3d41-4170-9d50-fa3f97e98e84)
 
 *Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 2*
-
 
 <a name="fig-cm_econ_build_input2"></a>
 ![CM4_B2](https://github.com/user-attachments/assets/983fffd6-3bec-4108-9f28-4094390e2af6)
