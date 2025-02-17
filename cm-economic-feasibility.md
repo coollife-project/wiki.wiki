@@ -134,8 +134,6 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 
 
 *Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2*
-
-
 <a name="fig-cm_econ_nat_input2"></a>
 ![CM4_2](https://github.com/user-attachments/assets/53c1996b-4715-4672-a301-c604dc1129cd)
 
@@ -154,13 +152,10 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - **Chart 3**: Comparison of levelized cost of cooling on useful energy demand of the two scenarios ([**Figure 20**](#figure20)). In this example, it is evident that the passive measures are more appealing, and hence, it could be argued to orient the policy framework toward promoting its uptake. 
 
 *Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators*
-
 <a name="fig-cm_econ_nat_output1"></a>
 ![CM4_4](https://github.com/user-attachments/assets/eb28801a-6ac7-48aa-b145-3191629470bc)
 
 *Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts*
-
-
 <a name="fig-cm_econ_nat_output2"></a>
 ![CM4_5](https://github.com/user-attachments/assets/7cc3bd2c-c43a-4701-85b3-55f485c44474)
 
@@ -186,12 +181,10 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - **Lifetime of the technology and measures** can be adjusted, based on literature and average value define this as 10 years for this example.
 
 *Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 1*
-
 <a name="fig-cm_econ_build_input1"></a>
 ![CM4_B1](https://github.com/user-attachments/assets/7879b03b-3d41-4170-9d50-fa3f97e98e84)
 
 *Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 2*
-
 <a name="fig-cm_econ_build_input2"></a>
 ![CM4_B2](https://github.com/user-attachments/assets/983fffd6-3bec-4108-9f28-4094390e2af6)
 
@@ -210,13 +203,11 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - **Chart 3**: Comparison of levelized cost of cooling on useful energy demand of the two scenarios.
 
 *Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators*
-
 <a name="fig-cm_econ_build_output1"></a>
 ![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
 
 
 *Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts*
-
 <a name="fig-cm_econ_build_output2"></a>
 ![CM4_B5](https://github.com/user-attachments/assets/9401a4c6-1218-4cf0-9933-b8b6b4b62e60)
 
@@ -234,7 +225,7 @@ Aadit Malla, in CoolLIFE-Wiki, CM Economic Feasibility
 
 This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
 
-This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
+This page was reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/) and Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
 
 **[Go To Top](#top)**
 
