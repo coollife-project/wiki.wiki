@@ -119,7 +119,7 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 1. **Area type selection**: Select the NUTS1 on the top right area selection option.
 2. **Region Selection option**: Select the NUTS1 region Praha.
 3. Go to the calculation module tab and select the **CM-Economic Feasibility**.
-4. Now, we provide the **input parameters** to the CM (see [**Figure 17**](#figure17) and [**Figure 18**](#figure18)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature. 
+4. Now, we provide the **input parameters** to the CM (see [Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1](#fig-cm_econ_nat_input1) and [Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2](#fig-cm_econ_nat_input2)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature. 
 
     - Select the **Assessment Type** as National as we are performing a National level assessment. The results from the CM could be an input to the National Comprehensive Assessment Report.
     - Select the **passive measure efficiency**. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in Austria up to 2050. The underlying assumptions and passive measure combination details are in the method section above.
@@ -128,15 +128,15 @@ Here, the sample run of the calculation module for Austria is performed on a nat
     - Define the **discount rate**. For this example, we assume 5%.
     - **Lifetime of the technology and measures** can be adjusted, based on literature and average value define this as 10 years for this example.
 
-<a name="figure17"></a>
+<a name="fig-cm_econ_nat_input1"></a>
 ![CM4_1](https://github.com/user-attachments/assets/4c53a18e-8c7a-4400-9909-b1556adc113b)
 
-**Figure 17:** *CM - Economic feasibility, National-level assessment, Input parameters, part 1*
+*Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1*
 
-<a name="figure18"></a>
+<a name="fig-cm_econ_nat_input2"></a>
 ![CM4_2](https://github.com/user-attachments/assets/53c1996b-4715-4672-a301-c604dc1129cd)
 
-**Figure 18:** *CM - Economic feasibility,  National-level assessment, Input parameters, part 2*
+*Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2*
 
 5. **Run the CM**
 6. **Example Results** (see [**Figure 19**](#figure19) and [**Figure 20**](#figure20)):
