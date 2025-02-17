@@ -87,7 +87,7 @@ If the user needs more detailed data or all data at once, the Calculation Module
 
 1. Go to "Layers" in the menu on the bottom left.
 2. Either use the search box and enter "policy", or scroll down the layers until "Calculation Module". You should see the blue-ticked box for the "POLICY-EXCEL-TABLE".
-3. Click on the cloud icon to download the file. You can see "Download CM result" when passing your mouse over the cloud icon. See [**Figure 28**].(#figure28).
+3. Click on the cloud icon to download the file. You can see "Download CM result" when passing your mouse over the cloud icon. See [**Figure 28**](#figure28).
 4. When unzipping the file on your disk, you will obtain a series of 5 files. The country file is the first file (Excel format, with ".xlsx" extension). The structure of the country files is described below.
 
 Note: The data collection process is ongoing, and data on more countries will become available soon (see list of countries available at the beginning of this page).
@@ -96,12 +96,6 @@ Note: The data collection process is ongoing, and data on more countries will be
 ![CM5_3](https://github.com/user-attachments/assets/0fd5f38c-a688-48bf-b578-a299a2f4d21b)
 
 **Figure 28:** *Extra - regulatory and legal aspects, Download results*
-
-
-
-
-
-
 
 
 **[Go To Top](#top)**
