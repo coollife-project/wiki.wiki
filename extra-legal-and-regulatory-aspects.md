@@ -25,12 +25,12 @@ TBD
 
 TBD
 
-See [**Figure 26**](#figure26).
+See [Figure: Regulatory Aspects](#fig-regulatory-aspects).
 
-<a name="figure26"></a>
+<a name="fig-regulatory-aspects"></a>
 ![CM5_1](https://github.com/user-attachments/assets/b513857c-486b-4080-bb98-43fb4edc0d4d)
 
-**Figure 26:** *Extra - regulatory and legal aspects, Input*
+**Figure: Regulatory Aspects** *Extra - regulatory and legal aspects, Input*
 
 **[Go To Top](#top)**
 
