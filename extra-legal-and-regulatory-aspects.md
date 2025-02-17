@@ -25,18 +25,18 @@ TBD
 
 TBD
 
-See [Figure: Regulatory Aspects](#fig-regulatory-aspects).
+See [Figure: Regulatory Layer - Input](#fig-regulatory-input).
 
-<a name="fig-regulatory-aspects"></a>
+<a name="fig-regulatory-input"></a>
 ![CM5_1](https://github.com/user-attachments/assets/b513857c-486b-4080-bb98-43fb4edc0d4d)
 
-**Figure: Regulatory Aspects** *Extra - regulatory and legal aspects, Input*
+**Figure: Regulatory Layer - Input** *Extra - regulatory and legal aspects, Input*
 
 **[Go To Top](#top)**
 
 ## Output
 
-- Running the CM generates a **summary on background and policies** in the selected country, structured **according to "Indicators of Interest"** (see [**Figure 27**](#figure27)):
+- Running the CM generates a **summary on background and policies** in the selected country, structured **according to "Indicators of Interest"** (see [Figure: Regulatory Layer - Output](#fig-regulatory-output)):
     - National background and strategy
     - Governance
     - Links with Adaptation
@@ -50,10 +50,10 @@ See [Figure: Regulatory Aspects](#fig-regulatory-aspects).
     - Overview of public schemes
     - Overview of private schemes
 
-<a name="figure27"></a>
+<a name="fig-regulatory-output"></a>
 ![CM5_2](https://github.com/user-attachments/assets/7db76045-5130-492d-9891-1a6aae59fffe)
 
-**Figure 27:** *Extra - regulatory and legal aspects, Results, Indicators*
+**Figure: Regulatory Layer - Output**: *Extra - regulatory and legal aspects, Results, Indicators*
 
 
 **[Go To Top](#top)**
