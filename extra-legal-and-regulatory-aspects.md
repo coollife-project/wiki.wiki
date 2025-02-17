@@ -36,19 +36,19 @@ See [Figure: Regulatory Layer - Input](#fig-regulatory-input).
 
 ## Output
 
-- Running the CM generates a **summary on background and policies** in the selected country, structured **according to "Indicators of Interest"** (see [Figure: Regulatory Layer - Output](#fig-regulatory-output)):
-    - National background and strategy
-    - Governance
-    - Links with Adaptation
-    - EU planning processes
-    - National planning processes
-    - How space cooling is addressed in the building regulations
-    - Main provisions relevant to space cooling needs or summer comfort
-    - Main provisions relevant to the use of space cooling
-    - EU regulations and provisions
-    - National implementation
-    - Overview of public schemes
-    - Overview of private schemes
+Running the CM generates a **summary on background and policies** in the selected country, structured **according to "Indicators of Interest"** (see [Figure: Regulatory Layer - Output](#fig-regulatory-output)):
+- National background and strategy
+- Governance
+- Links with Adaptation
+- EU planning processes
+- National planning processes
+- How space cooling is addressed in the building regulations
+- Main provisions relevant to space cooling needs or summer comfort
+- Main provisions relevant to the use of space cooling
+- EU regulations and provisions
+- National implementation
+- Overview of public schemes
+- Overview of private schemes
 
 <a name="fig-regulatory-output"></a>
 ![CM5_2](https://github.com/user-attachments/assets/7db76045-5130-492d-9891-1a6aae59fffe)
