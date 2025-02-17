@@ -66,32 +66,30 @@ Click on the "Calculation Module" tab. In the list of calculation modules, selec
 
 ### Step 5: Configure and Run the Calculation
 
-In the CM interface, write a session name. Then enter the Multiplication Factor to scale up or down the cooling demand. By default, the scaling factor is set to 1 (no change). Adjust this value as needed, then press "RUN CM". See [**Figure 14**](#figure14).
+In the CM interface, write a session name. Then enter the Multiplication Factor to scale up or down the cooling demand. By default, the scaling factor is set to 1 (no change). Adjust this value as needed, then press "RUN CM". See [Figure CM - Space cooling Demand, Input](#fig-cm-space-cooling-input).
 
-<a name="figure14"></a>
+*Figure CM - Space cooling Demand, Input*
+<a name="fig-cm-space-cooling-input"></a>
 ![cm_space_cooling](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure14_cm_space_cooling_before_run.png)
-
-**Figure 14:** *CM - Space cooling Demand:  Before the Run*
 
 ### Step 6: View and Download Results
 
-Once the calculation is complete, the scaled demand density map will be displayed on the map. The newly calculated demand values will be available in the Results section (See [**Figure 15**](#figure15)). To download the generated layer:
+Once the calculation is complete, the scaled demand density map will be displayed on the map. The newly calculated demand values will be available in the Results section (See [Figure CM - Space cooling demand, Results](#fig-cm-space-cooling-demand-results)). To download the generated layer:
 
 - Open the "Layers" tab.
 - Scroll down to the "Calculation Module" section.
-- Locate the generated layer under "Layers of Cold_density" and download it (See [**Figure 16**](#figure16)).
+- Locate the generated layer under "Layers of Cold_density" and download it (See [Figure CM - Space cooling Demand, Download Layer](#fig-cm-space-cooling-demand-download-layer)).
 
 Once you are in the CM, select the value by the amount you want to scale up or down in the Multiplication Factor input. By default, the scaling factor is 1. Press "RUN CM". Once the calculation is completed, the scaled-up demand density map will be visible on the map, and the newly calculated demand will be available in the result section. If you want to download this layer, go to the "Layers" tab, scroll to the bottom under the "Calculation module" section, and you will find the layer generated from the CM run as "Layers of Cold_density".
 
-<a name="figure15"></a>
+*Figure CM - Space cooling demand, Results*
+<a name="fig-cm-space-cooling-demand-results"></a>
 ![cm_space_cooling](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure15_cm_space_cooling_after_run_results.png)
 
-**Figure 15:** *CM - Space cooling Demand:  After the Run - Results*
-
-<a name="figure16"></a>
+*Figure CM - Space cooling Demand, Download Layer*
+<a name="fig-cm-space-cooling-demand-download-layer"></a>
 ![cm_space_cooling](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure16_cm_space_cooling_after_run_download_layer.png)
 
-**Figure 16:** *CM - Space cooling Demand:  After the Run - Download Layer*
 
 **[Go To Top](#top)**
 
@@ -104,7 +102,7 @@ Aadit Malla, Mostafa Fallahnejad, in CoolLIFE-Wiki, CM Space Cooling Demand
 ## Authors And Reviewers
 This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
 
-This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
+This page was reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/) Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
 
 **[Go To Top](#top)**
 
