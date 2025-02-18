@@ -5,7 +5,7 @@ title: "General Workflow"
 
 ## Introduction
 
-This section provides a general workflow to guide users through the essential steps of using the tool, from selecting regions and enabling data layers to running calculations and viewing results. Whether you're conducting regional energy planning, performing cost-benefit analyses, or exploring cooling demand patterns, this workflow will help streamline your process.
+This section provides a general workflow to guide users through the essential steps of using the tool, from selecting regions and enabling data layers to running calculations and viewing results. Whether you're conducting regional energy planning, performing cost-benefit analyses, or exploring cooling demand patterns, this workflow will help streamline your process. 
 
 **[Go To Top](#top)**
 
@@ -36,12 +36,12 @@ The first two options will select working area that corresponds to administrativ
 
 In general, you should insert the 'Session name', define the input parameters (i.e. INPUTS) and input layers, and 'RUN CM'. 
 
-View Results on the map interface and in the Results pane on the right. The results consist of two parts: Indicators and Charts (See [**Figure 13**](#figure13)). You can further analyze, export, or share the results as needed.
+View Results on the map interface and in the Results pane on the right. The results consist of two parts: Indicators and Charts (See [Figure Results - Indicators and Charts](#fig-workflow-results-indicators-charts)). You can further analyze, export, or share the results as needed. 
 
-<a name="figure13"></a>
+***Figure Results - Indicators and Charts***
+<a name="fig-workflow-results-indicators-charts"></a>
 ![cm_cooling_demand](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure13_results_indicators_charts.png)
 
-**Figure 13:** *Results - Indicators and Charts*
 
 **[Go To Top](#top)**
 
