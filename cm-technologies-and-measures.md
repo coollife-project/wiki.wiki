@@ -56,7 +56,7 @@ In the non-residential sector, similar differences can be observed. The Mediterr
 
 The average SEER of SC technologies stock is estimated around 4.7 in the residential sector and around 4.4 in the service sectord ([Dittmann et al., 2017](https://heatroadmap.eu/wp-content/uploads/2018/11/HRE4_D3.2.pdf)). Nevertheless, this efficiency is expected to increase in the coming years as shown in ([Figure CM - Technologies and Measures, Average performance of the space cooling technologies stock](#fig-cm-tech-seer)). 
 
-*Figure CM - Technologies and Measures, Average performance of the space cooling technologies stock*
+***Figure CM - Technologies and Measures, Average performance of the space cooling technologies stock***
 <a name="fig-cm-tech-seer"></a>
 ![Stock EEU 28 SEER ](https://github.com/user-attachments/assets/e81dbe7f-ae48-434f-a8bd-66dd336e21dd)
 
@@ -66,7 +66,6 @@ The average SEER of SC technologies stock is estimated around 4.7 in the residen
 - *No measure*: the buildings' occupants take no action to reduce the cooling needs
 - *Low adoption*: the buildings' occupants moderatly use a mix of measures to reduce the cooling needs. 40% of occupants use systematically windows opening strategies for reducing cooling needs, and 20% among them also use both fans and shading.
 - *High adoption*: the buildings' occupants widely use a mix of measures to reduce the cooling needs. 80% of occupants use systematically windows opening strategies for reducing cooling needs, and 40% among them also use both fans and shading.
-
 
 **[Go To Top](#top)**
 
