@@ -17,17 +17,17 @@ You can choose the territorial scale that you want to analyze (NUTS regions or h
 - Create a custom polygon region
 - Upload a GeoJSON object to use a custom area selection (Hectare only)
 
-[**Figure 8**](#figure8) shows the example of selecting a region by hectare using a square selection tool. After selecting a working area, the information about it is demonstrated on a sidebar at the left of your screen. 
+[Figure Selection tool](#fig-selection-tool) shows the example of selecting a region by hectare using a square selection tool. After selecting a working area, the information about it is demonstrated on a sidebar at the left of your screen. 
 
 Two further functions are available on the ledt sidebar after selecting the working area:
 
 - **Load Results**: shows further information on a sidebar to the right of your screen. 
 - **Clear Zone**: deselects the previously selected regions.
 
-<a name="figure8"></a>
+<a name="fig-selection-tool"></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
 
-**Figure 8:** *Selection tool (example of using square selection tool by hectare)*
+***Figure Selection tool - example of using square selection tool by hectare***
 
 **[Go To Top](#top)**
 
