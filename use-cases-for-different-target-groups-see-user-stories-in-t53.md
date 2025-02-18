@@ -1,8 +1,10 @@
 ---
-title: "Use Cases For Different Target Groups (see User Stories In T5.3)"
+title: "Use Cases For Different Target Groups"
 ---
 
 ## Introduction
+
+(see User Stories In T5.3)
 
 **[Go To Top](#top)**
 
