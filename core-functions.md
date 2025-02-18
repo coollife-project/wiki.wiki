@@ -90,7 +90,7 @@ The following data layers related to Buildings are available in the CoolLIFE Too
 
 The following data layers related to RES Potential are available in the CoolLIFE Tool:
 
-    - Geothermal potential Heat Conductivity
+- Geothermal potential Heat Conductivity
 
 
 ### Climate
