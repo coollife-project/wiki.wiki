@@ -24,10 +24,10 @@ Two further functions are available on the ledt sidebar after selecting the work
 - **Load Results**: shows further information on a sidebar to the right of your screen. 
 - **Clear Zone**: deselects the previously selected regions.
 
+***Figure Selection tool - example of using square selection tool by hectare***
 <a name="fig-selection-tool"></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
 
-***Figure Selection tool - example of using square selection tool by hectare***
 
 **[Go To Top](#top)**
 
@@ -38,35 +38,33 @@ By pressing the Layers button, a sidebar appears on the left side of the screen,
 
 There are two main categories of layers:
 
-1. **Raster Layers**: Represent continuous data across a grid, including the data about:
+1. **Raster Layers** ([Figure Raster layer](#fig-raster-layers)) represent continuous data across a grid, including the data about:
 
     - Buildings
     - Renewable Energy Systems (RES) potential
     - Climate 
 
-2.  **Calculation Module Layers**: Appear after running a calculation (in the Calclucation Module) and contain continuous data.
+2.  **Calculation Module Layers** [Figure Calculation layer](#fig-calc-tools)) appear after running a calculation (in the Calclucation Module) and contain continuous data.
 
-<a name="figure9"></a>
+***Figure Raster layers***
+<a name="fig-raster-layers"></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure9b_layers.png)
 
-**Figure 9:** *Raster layers*
-
-<a name="figure10"></a>
+***Figure Calculation layers***
+<a name="fig-calc-tools"></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure10_calculation_layer.png)
 
-**Figure 10:** *Calculation layers*
-
-Each layer comes with the following features:
+Each layer comes with the following features ([Figure Layer features](#fig-layer-features)):
 
 - **Layer legend**: Displays the legend of the layer.
 - **Information**: Provides a link to the GitLab repository with more detailed information about the data.
 - **Download Dataset**: Allows downloading the default dataset for the layer.
 - **Download Layer**: Enables downloading the specific data of the selected layer.
 
-<a name="figure11"></a>
+***Figure Layer features***
+<a name="fig-layer-features"></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure11a_layer_features.png)
 
-**Figure 11:** *Layer features*
 
 ### Buildings
 
@@ -117,7 +115,7 @@ One of the core functions of this Tool is to calculate and visualize different i
 3. Policy
 4. Finance
 
-The CMs that are currently available for use are listed below (See [**Figure 12**](#figure12)). Their detailed descriptions are provided in the respective sections that can be accessed by clicking on the CM names.
+The CMs that are currently available for use are listed below (See [Figure Calculation Modules](#fig-calc-modules)). Their detailed descriptions are provided in the respective sections that can be accessed by clicking on the CM names.
 
 1. District Heating/Cooling
 
@@ -139,10 +137,10 @@ The CMs that are currently available for use are listed below (See [**Figure 12*
 
     - [Mapping of the financial instruments](extra-financial-instruments.md)
 
-<a name="figure12"></a>
+***Figure Calculation Modules***
+<a name="fig-calc-modules></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure12_calculation_modules.png)
 
-**Figure 12:** *Calculation Modules*
 
 
 **[Go To Top](#top)**
