@@ -93,7 +93,7 @@ Projections indicate that rising temperatures, changing building designs, and in
 
 ## Overview of potential impact of different measures
 
-A comprehensive impact assessment was conducted to evaluate the environmental, economic, and social effects of space cooling (SC) measures in the EU-27. The study explored the potential benefits of combining passive measures and improvements in active cooling technologies, using different scenarios to estimate energy savings, greenhouse gas (GHG) emissions reduction, and socio-economic benefits up to 2050. Detailed results and scenario analyses are available in Deliverable D2.3 “Impact Assessment” [Malla et al, 2024](https://coollife.revolve.media/wp-content/uploads/2024/10/Deliverable-2.3-Impact-assessment.pdf).
+A comprehensive impact assessment was conducted to evaluate the environmental, economic, and social effects of space cooling (SC) measures in the EU-27. The study explored the potential benefits of combining passive measures and improvements in active cooling technologies, using different scenarios to estimate energy savings, greenhouse gas (GHG) emissions reduction, and socio-economic benefits up to 2050. Detailed results and scenario analyses are available in Deliverable D2.3 “Impact Assessment” [(Malla et al, 2024)](https://coollife.revolve.media/wp-content/uploads/2024/10/Deliverable-2.3-Impact-assessment.pdf).
 
 **Key Findings**:
 
@@ -112,7 +112,7 @@ A comprehensive impact assessment was conducted to evaluate the environmental, e
 
 ## Analysis of space cooling related comfort requirements
 
-This analysis examined the concept of thermal comfort and the preferred indoor temperatures of residential building occupants, considering both standardised criteria and sociocultural influences. Using a literature review and a survey conducted in Hungary, the study explored preferences, behavioural patterns, and factors affecting thermal comfort. For detailed data, refer to Deliverable D3.1 “Knowledgebase for Occupant-Centric Space Cooling” [Hurtado-Verazaín et al, 2023](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf).
+This analysis examined the concept of thermal comfort and the preferred indoor temperatures of residential building occupants, considering both standardised criteria and sociocultural influences. Using a literature review and a survey conducted in Hungary, the study explored preferences, behavioural patterns, and factors affecting thermal comfort. For detailed data, refer to Deliverable D3.1 “Knowledgebase for Occupant-Centric Space Cooling” [(Hurtado-Verazaín et al, 2023)](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf).
 
 **Key Findings**:
 
@@ -127,7 +127,7 @@ The findings highlight that comfort preferences are individual and context-depen
 
 ## Overview of user behaviour interventions
 
-Compilation of behavioural and lifestyle interventions adopted by building occupants to reduce SC needs and adapt to thermal discomfort was created within this project. The analysis distinguishes between **bottom-up behaviours**, driven by occupants’ actions, and **top-down interventions**, initiated through policies, financial incentives, and social influences. The study covers residential, office, and educational buildings, where behavioural changes have the highest potential to reduce SC demand. For detailed examples and case studies, refer to Deliverable D3.2 “Analysis of Behavioural Interventions Across Europe”  [Gelesz et al, 2024](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf)
+Compilation of behavioural and lifestyle interventions adopted by building occupants to reduce SC needs and adapt to thermal discomfort was created within this project. The analysis distinguishes between **bottom-up behaviours**, driven by occupants’ actions, and **top-down interventions**, initiated through policies, financial incentives, and social influences. The study covers residential, office, and educational buildings, where behavioural changes have the highest potential to reduce SC demand. For detailed examples and case studies, refer to Deliverable D3.2 “Analysis of Behavioural Interventions Across Europe”  [(Gelesz et al, 2024)](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf)
 
 **Key Findings**:
 
@@ -154,7 +154,7 @@ Compilation of behavioural and lifestyle interventions adopted by building occup
 
 ## Quantification of occupant behaviour effect on space cooling demand
 
-Quantification of how occupant behaviour influences space cooling (SC) energy consumption in both residential and non-residential buildings was delivered by the project. Detailed data and simulation methodologies are available in Deliverable D3.3 “Multiple Socioeconomic Impacts of Sustainable Space Cooling” [Caballero et al, 2024](https://coollife.revolve.media/wp-content/uploads/2024/10/D3.3_Multiple-socioeconomic-impacts-of-sustainable-space-cooling.pdf). Using building energy simulations, the study assessed the impact of occupant presence, window use, shading, cooling setpoints, and internal heat loads on SC demand. Three behavioural profiles were analysed: 
+Quantification of how occupant behaviour influences space cooling (SC) energy consumption in both residential and non-residential buildings was delivered by the project. Detailed data and simulation methodologies are available in Deliverable D3.3 “Multiple Socioeconomic Impacts of Sustainable Space Cooling” [(Caballero et al, 2024)](https://coollife.revolve.media/wp-content/uploads/2024/10/D3.3_Multiple-socioeconomic-impacts-of-sustainable-space-cooling.pdf). Using building energy simulations, the study assessed the impact of occupant presence, window use, shading, cooling setpoints, and internal heat loads on SC demand. Three behavioural profiles were analysed: 
 
 - Unconscious (relying on mechanical cooling)
 - Mitigative (using passive and adaptive measures in response to discomfort)
@@ -183,7 +183,7 @@ Quantification of how occupant behaviour influences space cooling (SC) energy co
 
 ## Summary of current EU-level legislation and Member States' policies relevant to sustainable space cooling
 
-A summary of key European Union (EU) regulations and national policies related to sustainable space cooling (SC) was done within the project. The review covers EU directives, adaptation strategies, and national building regulations, highlighting both advancements and gaps in promoting energy-efficient cooling solutions. Detailed information and country-specific regulations are available in Deliverable D4.1 “Review and Mapping of Legislations and Regulations on Sustainable Space Cooling at EU and National Levels” [Broc et al, 2024]( https://coollife.revolve.media/resources/).
+A summary of key European Union (EU) regulations and national policies related to sustainable space cooling (SC) was done within the project. The review covers EU directives, adaptation strategies, and national building regulations, highlighting both advancements and gaps in promoting energy-efficient cooling solutions. Detailed information and country-specific regulations are available in Deliverable D4.1 “Review and Mapping of Legislations and Regulations on Sustainable Space Cooling at EU and National Levels” [(Broc et al, 2024)]( https://coollife.revolve.media/resources/).
 
 **Key Findings**:
 
