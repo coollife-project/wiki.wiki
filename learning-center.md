@@ -1,5 +1,5 @@
 ---
-title: "Learning Materials"
+title: "Learning Materials - CoolLIFE Tool and Knowledge Hub"
 ---
 
 ## Introduction
