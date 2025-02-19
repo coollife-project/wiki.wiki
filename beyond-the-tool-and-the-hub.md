@@ -8,7 +8,7 @@ Throughout the project, valuable knowledge has been generated beyond the develop
 
 - [Current and emerging space cooling (SC) technologies](#overview-of-cooling-technologies)
 - [Active and passive measures for reducing ambient temperatures](#overview-of-cooling-measures)
-- Current and projected cooling demand across European sectors and subsectors
+- [Current and projected cooling demand across European sectors and subsectors](#Summary-of-current-and-projected-cooling-demand)
 - Potential environmental, economic, and social impact of different measures
 - Space cooling-related comfort requirements – Concepts of thermal comfort and preferred indoor temperatures in residential buildings
 - Behavioural and lifestyle interventions that reduce SC needs (top-down interventions, monetary incentives, information provision, feedback, and nudges)
@@ -56,24 +56,29 @@ The **key findings** with regards to SC technologies are as follows.
 
 A comprehensive review of existing measures to reduce space cooling (SC) demand was conducted, with detailed results available in the deliverable  D2.1 “Taxonomy of space cooling technologies and measures” [(Duplessis et al, 2023)](https://coollife.revolve.media/wp-content/uploads/2024/10/D2.1-Taxonomy-of-space-cooling-technologies-and-measures.pdf). Identified measures were classified into three main categories: 
 
-- passive measures, which do not require energy input (e.g., shading devices, ventilative cooling, and nature-based solutions); 
-- active measures, which use energy to control indoor environments (e.g., smart glazing systems, adaptive facades, and ceiling fans); 
-- and comfort lifestyle and user behaviour measures, which include occupant actions and adaptive behaviours to maintain thermal comfort. 
+- **Passive measures**: do not require energy input (e.g., shading devices, ventilative cooling, and nature-based solutions).
+- **Active measures**: use energy to control indoor environments (e.g., smart glazing systems, adaptive facades, and ceiling fans).
+- **Comfort lifestyle and user behaviour measures**: include occupant actions and adaptive behaviours to maintain thermal comfort. 
 
 Active and passive measures were further categorized based on their effects, such as reducing heat gains, enhancing personal comfort, removing sensible heat, and controlling indoor humidity. In total, 56 measures were classified: 28 passive, 13 active, and 15 lifestyle and behavioural measures.
 
 **Key Findings**:
 
-- Passive measures, such as shading devices, ventilative cooling, and thermal energy storage systems, are energy-efficient and applicable at both building and neighbourhood scales. Their effectiveness depends on building design, orientation, and climate conditions.
-- Active measures, including ceiling fans, smart glazing systems, and adaptive facades, effectively reduce cooling demand but require energy input, with efficiency varying based on technology type and application scale.
-- Behavioural adaptations involve personal and environmental adjustments, while physiological and psychological adaptations enable individuals to maintain comfort without mechanical cooling, often reducing energy demand without direct costs.
-- The effectiveness of behavioural measures is influenced by building design, occupant habits, and contextual factors, with interventions like information provision, feedback, and monetary incentives encouraging energy-saving actions.
-- The classification of measures into passive, active, and behavioural categories provides a foundation for selecting cost-effective and sustainable solutions tailored to different building types, climates, and user needs, supporting both short- and long-term cooling demand reduction.
+- **Passive measures**, such as shading devices, ventilative cooling, and thermal energy storage systems, are energy-efficient and applicable at both building and neighbourhood scales. Their effectiveness depends on building design, orientation, and climate conditions.
+- **Active measures**, including ceiling fans, smart glazing systems, and adaptive facades, effectively reduce cooling demand but require energy input, with efficiency varying based on technology type and application scale.
+- Behavioural **adaptations** involve personal and environmental adjustments, while physiological and psychological adaptations enable individuals to maintain comfort without mechanical cooling, often reducing energy demand without direct costs.
+- The **effectiveness of behavioural measures** is influenced by building design, occupant habits, and contextual factors, with interventions like information provision, feedback, and monetary incentives encouraging energy-saving actions.
+- The **classification** of measures into passive, active, and behavioural categories provides a foundation for selecting cost-effective and sustainable solutions tailored to different building types, climates, and user needs, supporting both short- and long-term cooling demand reduction.
 
-### Summary of current and prjected cooling deamand
+**[Go To Top](#top)**
+
+### Summary of current and projected cooling deamand
+
 Cooling demand per technology in various sectors and subsectors of Europe, country-by-country
 
 Task 2.4 Energy demand quantification
+
+
 
 ### Overview of potential impact of different measures
 Environmental, economic and social impact assessment of SC technologies and measures currently deployed as well as draw respective future scenarios.
