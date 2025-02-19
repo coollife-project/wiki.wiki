@@ -7,28 +7,28 @@ Other knowledge was created during the project
 
 **[Go To Top](#top)**
 
-## Knowledge beyond the Tool and the Hub
 
-### Overview of available cooling technologies
+## Overview of available cooling technologies
 
-The deliverable D2.1 “Taxonomy of space cooling technologies and measures” [(Duplessis et al, 2023)](https://coollife.revolve.media/wp-content/uploads/2024/10/D2.1-Taxonomy-of-space-cooling-technologies-and-measures.pdf) identifies and evaluates current and future space cooling technologies to address Europe’s growing cooling needs. 
+An overview of current and future space cooling (SC) technologies to address Europe’s growing cooling needs was conducted. As a result, the taxonomy of SC technologies was created and can be viewed in [Figure Taxonomy of Space Cooling Technologies](#fig-taxonomy-sc-tech)) below. The detailed overview can be accessed in the deliverable D2.1 “Taxonomy of space cooling technologies and measures” [(Duplessis et al, 2023)](https://coollife.revolve.media/wp-content/uploads/2024/10/D2.1-Taxonomy-of-space-cooling-technologies-and-measures.pdf). This report identifies and evaluates current and future space cooling technologies to address Europe’s growing cooling needs. 
 
-Taxonomy of space  cooling technologies is created (See [Figure Taxonomy of Space Cooling Technologies](#fig-taxonomy-sc-tech)
 ***Figure Taxonomy of Space Cooling Technologies***
-
 <a name="fig-taxonomy-sc-tech"></a>
 ![sc_tech](https://github.com/coollife-project/wiki/raw/main/assets/CoolLIFE%20Technologies%20Taxonomy.png)
 
+The key findings with regards to SC technologies are as follows.
 
-Beyond conventional vapour compression systems, 35 alternative technologies were assessed based on criteria such as energy form, refrigerant type, operating principle, and technology readiness level. While many alternatives demonstrate higher energy efficiency, they currently lack the cost-efficiency and scalability of conventional systems. The selection process, considering environmental, economic, technical, regulatory, socio-economic, and health factors, identified four key technologies with sufficient readiness for short- to medium-term adoption: split systems, variable refrigerant flow (VRF) systems, district cooling networks, and portable air conditioning units.
+- Among the assessed technologies, split systems, variable refrigerant flow (VRF) systems, and district cooling networks offer comparable thermal comfort, although their investment costs vary significantly.
+- VRF systems are more suitable for dense urban areas due to reduced noise and heat emissions, despite their higher installation costs.
+- District cooling networks present a long-term, cost-effective solution with minimal externalities, primarily benefiting high-demand areas with dense populations.
+- Portable air conditioning units ranked lowest due to lower energy efficiency and indoor noise disturbances.
+- The cost-effectiveness of cooling technologies is influenced by climate conditions and demand density, with higher capital expenditures becoming more justifiable in hotter climates.
+- The selection process prioritized technologies with high readiness levels, ensuring their feasibility for widespread adoption in the short to medium term.
 
-The cost-benefit analysis revealed that split systems, VRF systems, and district cooling networks offer comparable thermal comfort, though their investment costs differ significantly. VRF systems, despite their higher cost, are more suitable for dense urban areas due to reduced noise and heat emissions. District cooling networks present a long-term solution with limited externalities and cost benefits in high-demand areas, particularly if supported by policies promoting their use. However, their viability is primarily limited to dense urban zones. Portable air conditioning units ranked the lowest due to lower energy efficiency and indoor noise disturbances. Climate and demand density significantly influence the cost-effectiveness of these technologies, with higher capital expenditures becoming more justifiable in hotter climates. These insights guided the selection of technologies for further consideration within the CoolLIFE project and its Webtool.
 
+**[Go To Top](#top)**
 
-
-
-
-### Overview of known cooling measures
+## Overview of known cooling measures
 Active and passive measures for reducing ambient temperature
 
 T2.2 Measures scouting
