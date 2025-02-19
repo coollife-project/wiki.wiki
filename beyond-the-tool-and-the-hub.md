@@ -6,16 +6,16 @@ title: "Other Materials - Beyond the Tool and the Hub"
 
 Throughout the project, valuable knowledge has been generated beyond the development of the tool and hub, offering insights that can be applied for various purposes. This page provides a concise overview of these resources, each referring to relevant deliverables for further details. The topics covered include:
 
-- Overview of available cooling technologies – Taxonomy and assessment of current and emerging space cooling (SC) technologies.
-- Overview of known cooling measures – Active and passive measures for reducing ambient temperatures.
-- Summary of current and projected cooling demand – Cooling demand projections by technology across European sectors and subsectors, analysed country-by-country.
-- Overview of potential impact of different measures – Environmental, economic, and social impact assessment of SC technologies and measures, with future scenario projections.
-- Analysis of space cooling-related comfort requirements – Concepts of thermal comfort and preferred indoor temperatures in residential buildings.
-- Overview of scouted user behaviour interventions – Compilation of behavioural and lifestyle interventions that reduce SC needs, including best practices for top-down interventions such as monetary incentives, information provision, feedback, and nudges.
-- Quantification of the effect of occupant behaviour on space cooling demand – Analysis of how occupant actions influence energy use in residential and non-residential buildings, considering climate change impacts.
-- Summary of current legislation (EU level) and overview of Member States' policies relevant to sustainable space cooling – Key EU legislative frameworks, national policy variations, and key issues, with references to information available in the tool.
-- Overview of current financing schemes for cooling – Mapping of existing schemes, with details accessible via the CM FI, related reports, and datasets.
-- Available geoscientific datasets relevant for investment decision support and strategic planning of 5GDHC – Examples of best practices in policies, regulations, and programmes for sustainable space cooling, with a pool of case studies adaptable to different audiences, including training workshops.
+- Current and emerging space cooling (SC) technologies
+- Active and passive measures for reducing ambient temperatures
+- Current and projected cooling demand across European sectors and subsectors
+- Potential environmental, economic, and social impact of different measures
+- Space cooling-related comfort requirements – Concepts of thermal comfort and preferred indoor temperatures in residential buildings
+- Behavioural and lifestyle interventions that reduce SC needs (top-down interventions, monetary incentives, information provision, feedback, and nudges)
+- Effect of occupant behaviour on space cooling demand
+- Ccurrent legislation (EU level) and overview of Member States' policies relevant to sustainable space cooling
+- Current financing schemes for cooling
+- Available geoscientific datasets relevant for investment decision support and strategic planning of 5GDHC
 
 The following sections present brief overviews of each topic, with links to relevant deliverables for a more comprehensive understanding.
 
