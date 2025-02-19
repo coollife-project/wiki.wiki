@@ -23,9 +23,7 @@ The CM is available on multiple scales. The user can select one or more territor
 
 ### Traditional behavioural patterns and lifestyle choices 
 
-As part of human adaptation to hot temperatures (mainly in regions in a warmer climatic zone), traditional practices
-passed down through generations have been mainly focused on features of the building design that helped people
-to live comfortably in the hot periods of the year. The passive and lifestyle measures for coping with summer weather and high temperatures have been compiled during the CoolLIFE project. The geographical distribution of traditional behavioural practices and passive solutions is incorporated into this module from the literature. Please see [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) section 4.4 in more detail.
+As part of human adaptation to hot temperatures (mainly in regions in a warmer climatic zone), traditional practices passed down through generations have been mainly focused on features of the building design that helped people to live comfortably in the hot periods of the year. The passive and lifestyle measures for coping with summer weather and high temperatures have been compiled during the CoolLIFE project. The geographical distribution of traditional behavioural practices and passive solutions is incorporated into this module from the literature. Please see [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) section 4.4 in more detail.
  
 The user can select whether these should be displayed or not. 
 
@@ -35,7 +33,11 @@ Thermal expectations on the national level were collected and summarized during 
 
 
 ### Behavioural interventions
-Behavioural interventions collected and presented in the [D3.2 deliverable](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) are presented in the indicator list. The user has the possibility to filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select to display all of the interventions. Additionally, the users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest, or they would like to see all case studies  regardless of the geographical context.
+Behavioural interventions collected and presented in the [D3.2 deliverable](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) are presented in the indicator list. 
+
+The users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest, or they would like to see all case studies  regardless of the geographical context.
+
+The user has the possibility to filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select to display all of the interventions.
 
 The *type of behaviour* explains what behaviour was targetted of the intervention. This can be selected from the following list:
 - thermostat setpoints,
