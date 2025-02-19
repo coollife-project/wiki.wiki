@@ -34,7 +34,7 @@ An overview of current and future space cooling (SC) technologies to address Eur
 - fuel type (including renewable energy)
 - Technology Readiness Level (TRL).
 
-The review classified SC technologies into conventional vapour compression (VC) systems, such as split systems, VRF, chillers, and rooftop units, as well as 35 alternative technologies, including magnetocaloric, thermoacoustic, thermoelastic, thermoelectric, desiccant cooling, and membrane heat pumps. Special consideration was given to technologies capable of integration with renewable energy sources, as well as their efficiency (seasonal energy efficiency ratio – SEER), lifecycle costs (CAPEX, OPEX), environmental impacts, and sector-specific applications.
+The review classified SC technologies into conventional vapour compression (VC) systems 35 alternative technologies, including magnetocaloric, thermoacoustic, thermoelastic, thermoelectric, desiccant cooling, and membrane heat pumps. Special consideration was given to technologies capable of integration with renewable energy sources, as well as their efficiency (seasonal energy efficiency ratio – SEER), lifecycle costs (CAPEX, OPEX), environmental impacts, and sector-specific applications.
 
 The detailed overview can be accessed in the deliverable D2.1 “Taxonomy of space cooling technologies and measures” [(Duplessis et al, 2023)](https://coollife.revolve.media/wp-content/uploads/2024/10/D2.1-Taxonomy-of-space-cooling-technologies-and-measures.pdf). The report assesses various space cooling (SC) technologies currently available on the market, as well as emerging technologies with potential future applications. 
 
@@ -44,13 +44,11 @@ The detailed overview can be accessed in the deliverable D2.1 “Taxonomy of spa
 
 The key findings with regards to SC technologies are as follows.
 
-- Among the assessed technologies, split systems, variable refrigerant flow (VRF) systems, and district cooling networks offer comparable thermal comfort, although their investment costs vary significantly.
-- VRF systems are more suitable for dense urban areas due to reduced noise and heat emissions, despite their higher installation costs.
-- District cooling networks present a long-term, cost-effective solution with minimal externalities, primarily benefiting high-demand areas with dense populations.
-- Portable air conditioning units ranked lowest due to lower energy efficiency and indoor noise disturbances.
-- The cost-effectiveness of cooling technologies is influenced by climate conditions and demand density, with higher capital expenditures becoming more justifiable in hotter climates.
-- The selection process prioritized technologies with high readiness levels, ensuring their feasibility for widespread adoption in the short to medium term.
-
+- **Vapour Compression (VC) Systems**, including split systems, VRF systems, rooftop units, and chillers, meet nearly 99% of Europe’s space cooling demand due to their scalability, efficiency, and mature technology (TRL 9).
+- Thirty-five **Alternative technologies**, including thermoelectric, magnetocaloric, and desiccant cooling, offer higher energy efficiency but are limited by cost and scalability. Most are in early development stages (TRL 2-4), except transcritical CO2 cycles and absorption systems (TRL 4-9).
+- **Cost-Benefit and Scalability Considerations**: VRF systems are preferred in dense urban areas due to lower noise and heat emissions, despite higher costs. District cooling networks offer long-term benefits in high-demand areas, while portable air conditioners are least efficient and noisiest.
+- **Environmental and Regulatory Impact**: Climate conditions and regulations promoting low-GWP refrigerants favour advanced technologies like CO2 cycles and magnetocaloric cooling, improving their cost-effectiveness in hotter regions.
+- **Selection for CoolLIFE Project**: Four technologies were selected for further consideration: split systems, VRF systems, district cooling networks, and portable air conditioners. Their high TRL and market readiness make them viable solutions for different building types and climates.
 
 **[Go To Top](#top)**
 
