@@ -235,9 +235,36 @@ This section summarises available financing schemes supporting sustainable space
 
 ## Geoscientific datasets for investment decision support and strategic planning of 5GDHC
 
-Selection of examples of good practices in policies, regulations, programmes, etc. for sustainable space cooling. The idea would have to create a pool of examples, and that the selection of examples could be done according to the audience of the training workshop
+This section provides an overview of geoscientific datasets and mapping tools that support investment decisions and strategic planning for 5th Generation District Heating and Cooling (5GDHC) networks. The focus is on tools that visualise energy consumption, renewable energy availability, and potential thermal energy reuse, helping urban planners, policymakers, and investors design cost-effective and sustainable heating and cooling networks.
 
-Task 4.3 Collection of good practices and assessment of policy
+Types of Tools:
+
+- A total of 16 tools were analysed, including 11 open-source and 5 commercial tools, covering energy consumption, emissions, costs, and district network simulations.
+- Open-source tools such as HotMaps Toolbox, Planheat, Thermos, and Heat Roadmap Europe 4 (HRE4) provide accessible platforms for energy demand assessment and future scenario simulations.
+- Commercial tools like Invert/EE-Lab and SimStadt offer advanced modelling capabilities, integrating real-world urban data for detailed energy scenarios.
+
+Geoscientific Datasets:
+
+- Tools use datasets that include building geometry, energy consumption patterns, climate data, and renewable energy availability (solar, geothermal, and industrial waste heat).
+- For district cooling planning, datasets highlight potential sources of excess heat and cooling, such as lakes, rivers, and industrial processes.
+- Geographic Information Systems (GIS) are integrated into platforms like EMB3Rs and CitySim Pro to visualise spatial energy flows, supporting the optimal placement of 5GDHC networks.
+
+Energy Demand Modelling:
+
+- Tools use both top-down (macro-level trends) and bottom-up (building-level data) approaches to estimate space heating and cooling demand, accounting for building characteristics, occupancy, and climate impacts.
+- City Energy Analyst (CEA) and EnergyPlus simulate energy consumption and CO₂ emissions at the neighbourhood and city scales, while IDA ICE evaluates building performance with dynamic simulations.
+
+Decision Support for 5GDHC:
+
+- Tools like Thermos and Heat Roadmap Europe 4 help identify optimal locations for district cooling networks, considering population density, infrastructure costs, and environmental impact.
+- EMB3Rs assesses the techno-economic feasibility of reusing industrial excess heat and cooling for 5GDHC, improving energy efficiency and reducing CO₂ emissions.
+
+User Feedback and Challenges:
+
+- User feedback highlights the need for improved data accuracy, easier integration of local datasets, and better visualisation of energy scenarios.
+- Limited availability of high-resolution cooling demand data remains a challenge, especially in regions with emerging cooling needs.
+
+These tools and datasets provide essential support for planning 5GDHC networks, helping cities transition to low-carbon heating and cooling systems.
 
 **[Go To Top](#top)**
 
