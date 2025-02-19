@@ -6,7 +6,7 @@ title: "Other Materials - Beyond the Tool and the Hub"
 
 Throughout the project, valuable knowledge has been generated beyond the development of the tool and hub, offering insights that can be applied for various purposes. This page provides a concise overview of these resources, each referring to relevant deliverables for further details. The topics covered include:
 
-- Current and emerging space cooling (SC) technologies
+- [Current and emerging space cooling (SC) technologies](#overview-of-available-cooling-technologies)
 - Active and passive measures for reducing ambient temperatures
 - Current and projected cooling demand across European sectors and subsectors
 - Potential environmental, economic, and social impact of different measures
