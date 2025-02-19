@@ -141,7 +141,7 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 5. **Run the CM**
 6. **Example Results** (see [Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators](#fig-cm_econ_nat_output1) and [Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts](#fig-cm_econ_nat_output2)):
 
-1) **Indicators**:
+1) Indicators:
 
     - *Country name*.
     - *Scenario Description*.
