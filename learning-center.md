@@ -67,9 +67,9 @@ Giulia Conforto, in CoolLIFE-Wiki, Learning Center (October 2024)
 
 ## Authors And Reviewers
 
-This page was written by Giulia Conforto, [e-think energy research](https://e-think.ac.at/).
+This page was written by Giulia Conforto [e-think](https://e-think.ac.at/).
 
-☑ This page was reviewed by ......... [...](...).
+This page was reviewed by Ardak Akhatova [e-think](https://e-think.ac.at/).
 
 **[Go To Top](#top)**
 
