@@ -13,7 +13,7 @@ Throughout the project, valuable knowledge has been generated beyond the develop
 - [Space cooling-related comfort requirements – thermal comfort and preferred indoor temperatures in residential buildings](#Analysis-of-space-cooling-related-comfort-requirements)
 - [Behavioural and lifestyle interventions that reduce SC needs](#Overview-of-user-behaviour-interventions)
 - [Effect of occupant behaviour on space cooling demand](#Quantification-of-occupant-behaviour-effect-on-space-cooling-demand)
-- [Current EU-level legislation and overview of Member States' policies relevant to sustainable space cooling](#Summary-of-current-EU--level-legislation-and-Member-States-policies-relevant-to-sustainable-space-cooling)
+- [Current EU-level legislation and overview of Member States' policies relevant to sustainable space cooling](#Summary-of-current-EU-level-legislation-and-Member-States-policies-relevant-to-sustainable-space-cooling)
 - [Current financing schemes for cooling](#Overview-of-current-financing-schemes-for-cooling)
 - [Available geoscientific datasets relevant for investment decision support and strategic planning of 5GDHC](#Geoscientific-datasets-for-investment-decision-support-and-strategic-planning-of-5GDHC)
 
