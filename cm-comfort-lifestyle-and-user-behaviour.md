@@ -37,7 +37,7 @@ Behavioural interventions collected and presented in the [D3.2 deliverable](http
 
 The users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest, or they would like to see all case studies  regardless of the geographical context.
 
-The user has the possibility to filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select to display all of the interventions.
+Under the 'BASIC INPUTS' section, the user can filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select to display all of the interventions.
 
 The *type of behaviour* explains what behaviour was targetted of the intervention. This can be selected from the following list:
 - thermostat setpoints,
