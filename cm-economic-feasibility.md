@@ -29,6 +29,7 @@ The approach allows the quantification of the effects of passive measures and te
 
 Based on these costs, the calculation module provides the economic indicators for the scenario in terms of the levelized cost of cooling supply and the levelized costs of savings in terms of the useful energy demand. 
 
+This approach not only provides insights into the direct impacts of cooling technologies but also highlights their broader implications for energy efficiency and social well-being within the EU-27 context.
 
 **[Go To Top](#top)**
 
