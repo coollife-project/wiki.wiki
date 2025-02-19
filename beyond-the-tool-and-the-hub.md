@@ -15,7 +15,7 @@ Throughout the project, valuable knowledge has been generated beyond the develop
 - [Effect of occupant behaviour on space cooling demand](#Quantification-of-occupant-behaviour-effect-on-space-cooling-demand)
 - [Current EU-level legislation and overview of Member States' policies relevant to sustainable space cooling](#Summary-of-current-EU-level-legislation-and-Member-States-policies-relevant-to-sustainable-space-cooling)
 - [Current financing schemes for cooling](#Overview-of-current-financing-schemes-for-cooling)
-- [Available geoscientific datasets relevant for investment decision support and strategic planning of 5GDHC](#Geoscientific-datasets-for-investment-decision-support-and-strategic-planning-of-5GDHC)
+- [Geoscientific datasets relevant for investment decision support and strategic planning of 5GDHC](#Geoscientific-datasets-for-investment-decision-support-and-strategic-planning-of-5GDHC)
 
 The following sections present brief overviews of each topic, with links to relevant deliverables for a more comprehensive understanding.
 
