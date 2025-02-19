@@ -23,9 +23,20 @@ The following sections present brief overviews of each topic, with links to rele
 **[Go To Top](#top)**
 
 
-## Overview of available cooling technologies
+## Overview of cooling technologies
 
-An overview of current and future space cooling (SC) technologies to address Europe’s growing cooling needs was conducted. As a result, the taxonomy of SC technologies was created and can be viewed in [Figure Taxonomy of Space Cooling Technologies](#fig-taxonomy-sc-tech)) below. The detailed overview can be accessed in the deliverable D2.1 “Taxonomy of space cooling technologies and measures” [(Duplessis et al, 2023)](https://coollife.revolve.media/wp-content/uploads/2024/10/D2.1-Taxonomy-of-space-cooling-technologies-and-measures.pdf). This report identifies and evaluates current and future space cooling technologies to address Europe’s growing cooling needs. 
+An overview of current and future space cooling (SC) technologies to address Europe’s growing cooling needs was conducted. As a result, the taxonomy of SC technologies was created and can be viewed in [Figure Taxonomy of Space Cooling Technologies](#fig-taxonomy-sc-tech)) below. The technologies were categorized using multiple parameters, including: 
+
+- physical energy form (electrical, mechanical, acoustic, magnetic, chemical, thermal, and natural)
+- operating principle 
+- refrigerant/heat transfer medium, working fluid phase (single-phase, two-phase, or no phase change) 
+- technology type (active, passive, or both)
+- fuel type (including renewable energy)
+- Technology Readiness Level (TRL).
+
+The review classified SC technologies into conventional vapour compression (VC) systems, such as split systems, VRF, chillers, and rooftop units, as well as 35 alternative technologies, including magnetocaloric, thermoacoustic, thermoelastic, thermoelectric, desiccant cooling, and membrane heat pumps. Special consideration was given to technologies capable of integration with renewable energy sources, as well as their efficiency (seasonal energy efficiency ratio – SEER), lifecycle costs (CAPEX, OPEX), environmental impacts, and sector-specific applications.
+
+The detailed overview can be accessed in the deliverable D2.1 “Taxonomy of space cooling technologies and measures” [(Duplessis et al, 2023)](https://coollife.revolve.media/wp-content/uploads/2024/10/D2.1-Taxonomy-of-space-cooling-technologies-and-measures.pdf). The report assesses various space cooling (SC) technologies currently available on the market, as well as emerging technologies with potential future applications. 
 
 ***Figure Taxonomy of Space Cooling Technologies***
 <a name="fig-taxonomy-sc-tech"></a>
@@ -43,10 +54,19 @@ The key findings with regards to SC technologies are as follows.
 
 **[Go To Top](#top)**
 
-## Overview of known cooling measures
-Active and passive measures for reducing ambient temperature
+## Overview of cooling measures
 
-T2.2 Measures scouting
+A comprehensive review of existing measures to reduce space cooling (SC) demand was conducted, with detailed results available in the deliverable D2.1 “Taxonomy of space cooling technologies and measures”. The review process included a scientific literature analysis of journal papers, conference proceedings, and grey literature sources, supplemented by expert interviews with professionals from Eurac Research, Renson, the Building Performance Institute Europe (BPIE), and Armines. The collected data addressed cost components (CAPEX and OPEX), energy savings, and lifespan, which were often unavailable or limited in existing literature.
+
+Identified measures were classified into three main categories: passive measures, which do not require energy input (e.g., shading devices, ventilative cooling, and nature-based solutions); active measures, which use energy to control indoor environments (e.g., smart glazing systems, adaptive facades, and ceiling fans); and comfort lifestyle and user behaviour measures, which include occupant actions and adaptive behaviours to maintain thermal comfort. Active and passive measures were further categorized based on their effects, such as reducing heat gains, enhancing personal comfort, removing sensible heat, and controlling indoor humidity. In total, 56 measures were classified: 28 passive, 13 active, and 15 lifestyle and behavioural measures.
+
+Key Findings:
+
+Passive measures like shading devices and thermal energy storage systems are energy-efficient and suitable for both building- and neighbourhood-scale applications.
+Active measures such as ceiling fans and adaptive facades can effectively reduce cooling demand but require energy input.
+Behavioural adaptations include personal and environmental adjustments, while physiological and psychological adaptations help individuals maintain comfort without mechanical cooling.
+The availability and effectiveness of behavioural measures depend on contextual building factors, with adaptations often reducing energy demand without direct costs.
+The classification of measures provides a foundation for selecting cost-effective and sustainable solutions for different building types and climates, supporting both short- and long-term SC demand reduction.
 
 ### Summary of current and prjected cooling deamand
 Cooling demand per technology in various sectors and subsectors of Europe, country-by-country
