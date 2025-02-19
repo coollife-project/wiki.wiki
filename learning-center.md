@@ -3,7 +3,7 @@ title: "Learning Materials - CoolLIFE Tool and Knowledge Hub"
 ---
 
 ## Introduction
-This page provides an overview of the training materials and events designed to support the capacity-building objectives of the CoolLIFE project. It offers a structured approach for learning how to use the CoolLIFE Knowledge Hub and Tool, along with the Calculation Modules (CMs), and guidelines to assist users in applying them to manage sustainable space cooling. 
+This page provides an overview of the training materials and events designed to support the capacity-building objectives of the CoolLIFE project. It offers a structured approach for learning how to use the CoolLIFE Knowledge Hub and Tool, including the Calculation Modules (CMs), and guidelines to assist users in applying them to manage sustainable space cooling. 
 
 
 ## Training Material
