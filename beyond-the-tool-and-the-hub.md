@@ -1,30 +1,33 @@
 ---
-title: "Open Data Repository"
+title: "Other Materials - Beyond the Tool and the Hub"
 ---
 
 ## Introduction
+Other knowledge was created during the project 
 
 **[Go To Top](#top)**
 
-Open data repositories allow researchers, academics, students, and technical professionals to acquire and share open data. This not only improves the trust and transparency of datasets created via research projects or for academic papers, but also enriches the research community by allowing participants to validate their results or conduct new analyses.
 
 ## How To Cite
 
 **[Go To Top](#top)**
 
-Eric Wilczynski, in CoolLIFE-Wiki, Open Data Repository
+Ardak Akhatova, in CoolLIFE-Wiki, Other Materials - Beyond the Tool and the Hub.
 
 ## Authors And Reviewers
 
 **[Go To Top](#top)**
 
-This page was written by Eric Wilczynski [EURAC Research](https://www.eurac.edu/en)
+This page was written by Ardak Akhatova [e-think](https://www.e-think.ac.at).
+
+This page was reviewed by Giulia Conforto [e-think](https://www.e-think.ac.at).
+
 
 ## License
 
 **[Go To Top](#top)**
 
-Copyright © 2024-2025: Eric Wilczynski
+Copyright © 2024-2025: Addak Akhatova
 
 Creative Commons Attribution 4.0 International License
 
