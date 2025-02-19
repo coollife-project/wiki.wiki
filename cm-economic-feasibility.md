@@ -190,14 +190,19 @@ Here, the sample run of the calculation module for Austria is performed on a nat
 
 
 5. **Run the CM**
-6. **Example Results** (see [Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators](#fig-cm_econ_build_output1) and [Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts](#fig-cm_econ_build_output2)):
+6. **Example Results** (see [Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators](#fig-cm_econ_build_output1) and [Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts](#fig-cm_econ_build_output2)) include:
 
+1) Indicators: 
+    - **Country name**
+    - **Scenario Description**
     - **Baseline Seasonal Energy Efficiency (SEER) Ratio**: The value is based on literature (the current average SEER value for the Czech Republic.) Future scenarios are based on the scaling of these average SEER values.
     - **Useful Energy Demand without interventions**: This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
     - **Useful energy demand with selected active and passive measure**: This is the calculated demand if there is the uptake of defined passive measure and technology improvement. 
     - **Useful Energy Demand Savings compared to Baseline**: Percentage useful energy savings from the intervention of the measures. 
     - **Final Energy Demand Savings Compared to Baseline**: Percentage of final energy savings from the intervention of the measures. 
-    - **Scenario Description**: Definition of the defined scenario.
+
+2) Charts:
+
     - **Chart 1**: Comparison of Baseline and selected scenario.
     - **Chart 2**: Break down of the total investment required for the selected scenario compared against the baseline.
     - **Chart 3**: Comparison of levelized cost of cooling on useful energy demand of the two scenarios.
