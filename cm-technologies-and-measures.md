@@ -25,7 +25,7 @@ The user can also obtain an **evaluation of the cooling capacity (kW/m²)** need
 
 The calculation module also offers the possibility to observe the impacts of measures uptake to mitigate the cooling needs in both sectors. Based on the findings of the deliverable 2.1 ([Duplessis et al., 2023](https://coollife.revolve.media/wp-content/uploads/2024/10/D2.1-Taxonomy-of-space-cooling-technologies-and-measures.pdf)), the following mitigation measures have been considered : 
 
-- the window opening, allowing natural free cooling durint the night, the evening and the early morning,
+- the window opening, allowing natural free cooling during the night, the evening and the early morning,
 - the solar shading, reducing solar direct radiations during the day,
 - the use of fans use, especially ceiling fans, which increase the air circulation in rooms and then the summer comfort.
 
