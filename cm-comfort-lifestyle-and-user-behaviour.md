@@ -14,8 +14,14 @@ The calculation module provides the following types of information:
 - summer thermal comfort expectations reported in empirical studies, 
 - successful intervention strategies that have proven to lead to increased acceptance of the thermal environment, or reduction of space cooling demand. 
 
+As part of human adaptation to hot temperatures (mainly in regions in a warmer climatic zone), traditional practices passed down through generations have been mainly focused on features of the building design that helped people to live comfortably in the hot periods of the year. The passive and lifestyle measures for coping with summer weather and high temperatures have been compiled during the CoolLIFE project. The geographical distribution of traditional behavioural practices and passive solutions is incorporated into this module from the literature. Please see [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) section 4.4 in more detail.
+
+Behavioural interventions collected and presented in the [D3.2 deliverable](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) can be displayed, filetered and presented in the results field as indicators. 
 
 The CM is available on multiple scales. The user can select one or more territorial areas from the map using the selection tool. The calculation module is available on the NUTS0 - NUTS3, LAU and Hectare levels. The result provided correspond to the country level. 
+
+When selecting multiple countries, the tool will display results for all of these. The user can compare different country specific lifestyle and user behaviour approaches towards the provision of comfortable thermal environment in summer, which helps policy makers in finding appropriate strategies. 
+
 
 **[Go To Top](#top)**
 
@@ -23,19 +29,16 @@ The CM is available on multiple scales. The user can select one or more territor
 
 ### Traditional behavioural patterns and lifestyle choices 
 
-As part of human adaptation to hot temperatures (mainly in regions in a warmer climatic zone), traditional practices passed down through generations have been mainly focused on features of the building design that helped people to live comfortably in the hot periods of the year. The passive and lifestyle measures for coping with summer weather and high temperatures have been compiled during the CoolLIFE project. The geographical distribution of traditional behavioural practices and passive solutions is incorporated into this module from the literature. Please see [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) section 4.4 in more detail.
- 
 The user can select whether these should be displayed or not. 
 
 ### Thermal expectations
 
-Thermal expectations on the national level were collected and summarized during the CoolLIFE project, published in deliverables [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) and [D3.2](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) and [D4.1](https://coollife.revolve.media/resources/).
-
+The user can select whether these should be displayed or not. 
 
 ### Behavioural interventions
-Behavioural interventions collected and presented in the [D3.2 deliverable](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) are presented in the indicator list. 
 
-The users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest, or they would like to see all case studies  regardless of the geographical context.
+The user can select whether these should be displayed or not. 
+The users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest, or they would like to see all case studies regardless of the geographical context.
 
 Under the 'BASIC INPUTS' section, the user can filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select to display all of the interventions.
 
@@ -70,12 +73,11 @@ Based on the selected combination, information regarding the successful interven
 
 Outputs are provided in the Results tab, as indicators and charts. 
 
-Information for legislative and standard values are displayed as indicators. Custom indicators are displayed for each country, aligned with the country specific legislative environment, for example, legislative setpoints values for areas with space cooling, or overheating limits for specific building types. Indicator values are stored and retrieved from the database on NUTS0 level.
+Information for thermal expectations represented by legislative and standard values are displayed as indicators. Custom indicators are displayed for each country, aligned with the country specific legislative environment, for example, legislative setpoints values for areas with space cooling, or overheating limits for specific building types. Indicator values are stored and retrieved from the database on NUTS0 level. The data used for thermal expectations on the national level was collected and summarized during the CoolLIFE project, published in deliverables [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) and [D3.2](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) and [D4.1](https://coollife.revolve.media/resources/).
 
 Additionally, preferred indoor temperatures in summer for residential buildings, where available, are displayed in the Charts tab. The current version of the tool includes these values for Germany, France, Spain and Hungary, aligned with the availability of results from representative surveys.
 
-For the interventions, 
-The displayed data contains a more detailed description of the intervention, details on the results of the behavioural change, the geographical context of the case studies and a link to the scientific publication of the case study results.
+For the interventions, the displayed data contains a more detailed description of the intervention, details on the results of the behavioural change, the geographical context of the case studies and a link to the scientific publication of the case study results.
 
 ## Sample Run
 A sample run for a region in Germany has been made. 
