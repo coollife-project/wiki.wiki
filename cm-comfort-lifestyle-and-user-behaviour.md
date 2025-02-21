@@ -4,24 +4,36 @@ title: "CM: Comfort, Lifestyle, And User Behaviour"
 
 ## Introduction
 
-This calculation module provides information for the user on typical summer thermal comfort requirements and expectations, typical lifestyle and user behavioural patterns that influence space cooling (SC) demand within the buildings through the different member states of the EU27 area. 
-Additionally, active behavioural SC interventions and adaptive routine practices that have proven to be successful in reducing SC demand in Europe and globally are displayed. 
+This calculation module provides information for the user on typical **summer thermal comfort requirements and expectations**, **typical lifestyle and user behavioural patterns that influence space cooling (SC) demand** within buildings through the member states of the EU27 area. 
+Additionally, **active behavioural SC interventions and adaptive routine practices** that have proven to be **successful in reducing SC demand** in Europe and globally are displayed. 
 
-The calculation module provides the following types of information:
+As part of human adaptation to hot temperatures (mainly in regions in a warmer climatic zone), traditional practices passed down through generations have been mainly focused on features of the building design that helped people to live comfortably in the hot periods of the year. In the context of climate change, learning from other countries that have already adapted successful strategies can help face the new challenges in sustainable space cooling.
+
+The information displayed in the calculation module supports sustainable space cooling strategies through the following:
+- **raise awareness** on the passive and occupant behavioural measures which are applied successfully in a particular location,
+- **provide examples** of successful behavioural interventions that can be implemented on a wider scale,
+- **provide comparison** of thermal comfort expectations in different regions.
+
+By learning from the CM results, policymakers can make more informed decisions when setting up new strategies and programs. 
+
+## Method
+After selecting a location, the tool filters and displays the following types of information:
 
 - traditional behavioural patterns and lifestyle choices that are adopted in the country specific climatic context, confirmed by empirical studies, 
 - summer thermal comfort expectations of the building occupants, demonstrated through legislative and standard based setpoints or overheating limits, 
 - summer thermal comfort expectations reported in empirical studies, 
 - successful intervention strategies that have proven to lead to increased acceptance of the thermal environment, or reduction of space cooling demand. 
 
-As part of human adaptation to hot temperatures (mainly in regions in a warmer climatic zone), traditional practices passed down through generations have been mainly focused on features of the building design that helped people to live comfortably in the hot periods of the year. The passive and lifestyle measures for coping with summer weather and high temperatures have been compiled during the CoolLIFE project. The geographical distribution of traditional behavioural practices and passive solutions is incorporated into this module from the literature. Please see [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) section 4.4 in more detail.
+The CM is available on multiple scales. The user can select one or more territorial areas from the map using the selection tool. The calculation module is available on the NUTS1 - NUTS3, LAU and Hectare levels. The result provided correspond to the country level. 
 
-Behavioural interventions collected and presented in the [D3.2 deliverable](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) can be displayed, filetered and presented in the results field as indicators. 
+When selecting locations in multiple countries, the tool will display results for all of these. The user can compare different country specific lifestyle and user behaviour approaches towards the provision of comfortable thermal environment in summer, which helps policy makers in finding appropriate strategies. 
 
-The CM is available on multiple scales. The user can select one or more territorial areas from the map using the selection tool. The calculation module is available on the NUTS0 - NUTS3, LAU and Hectare levels. The result provided correspond to the country level. 
+The passive and lifestyle measures for coping with summer weather and high temperatures have been compiled during the CoolLIFE project. The geographical distribution of traditional behavioural practices and passive solutions is incorporated into this module from the literature. Please see [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) section 4.4 in more detail.
 
-When selecting multiple countries, the tool will display results for all of these. The user can compare different country specific lifestyle and user behaviour approaches towards the provision of comfortable thermal environment in summer, which helps policy makers in finding appropriate strategies. 
+The data used for thermal expectations on the national level was collected and summarized during the CoolLIFE project, published in deliverables [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) and [D3.2](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) and [D4.1](https://coollife.revolve.media/resources/).
+Where relevant, EN standard values are diplayed in lack of country specific data. 
 
+Behavioural interventions collected and presented in the [D3.2 deliverable](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) can be displayed, filtered and presented in the results field as indicators. 
 
 **[Go To Top](#top)**
 
@@ -37,25 +49,32 @@ The user can select whether these should be displayed or not.
 
 ### Behavioural interventions
 
-The user can select whether these should be displayed or not. 
-The users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest, or they would like to see all case studies regardless of the geographical context.
+The user can select whether these should be displayed or not. If yes is selected, further inputs are needed under the '**BASIC INPUTS**' section
 
-Under the 'BASIC INPUTS' section, the user can filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select to display all of the interventions.
+_**Figure CM - Comfort lifestyle and user behaviour, Inputs**_
 
-The *type of behaviour* explains what behaviour was targetted of the intervention. This can be selected from the following list:
+![Inputs](https://github.com/user-attachments/assets/232a1c21-531b-496e-a50e-f9192a643ad8)
+
+
+
+Under the 'BASIC INPUTS' section, first, the users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest, or they would like to see all case studies regardless of the geographical context.
+
+Then, the user can filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select to display all of the interventions.
+
+The *type of behaviour* explains what behaviour was the subject of the intervention. This can be selected from the following list:
 - thermostat setpoints,
 - shading and lighting,
 - adaptation,
 - electricity-powered space cooling appliances,
-- electricity use
+- electricity use,
 - space use.  
 
 The *building type* categories have been aligned with the available case studies, and can be selected from:
-- residential
-- office
-- public
-- educational
-- unspecified non-residential
+- residential,
+- office,
+- public,
+- educational,
+- unspecified non-residential,
 - unspecified.
 
 The *intervention type* categories have been aligned with the literature review done within the project, and can be selected from:
@@ -66,40 +85,86 @@ The *intervention type* categories have been aligned with the literature review 
 
 Based on the selected combination, information regarding the successful interventions will be displayed on the indicator tab. 
 
+_**Figure CM - Comfort lifestyle and user behaviour, Basic inputs - First part**_
+
+![Basic_inputs](https://github.com/user-attachments/assets/d9966aef-63aa-4d44-bfc1-7a9804705121)
+
+_**Figure CM - Comfort lifestyle and user behaviour, Basic inputs - Second part**_
+
+![Basic_inputs2](https://github.com/user-attachments/assets/1fada50a-d4e5-4291-b15f-5c5024ece0e0)
+
+Finally, the layer used for the relating the NUTS ID of a particular location to the database is displayed.
+
+_**Figure CM - Comfort lifestyle and user behaviour, Layer inputs**_
+
+![layer_inputs](https://github.com/user-attachments/assets/e80d2b90-07f8-419c-82dc-716e2fb250cb)
 
 **[Go To Top](#top)**
 
 ## Output
 
-Outputs are provided in the Results tab, as indicators and charts. 
+Outputs are provided in the Results tab, as _Indicators_ and _Charts_. _Layer_ results are not provided.
 
-Information for thermal expectations represented by legislative and standard values are displayed as indicators. Custom indicators are displayed for each country, aligned with the country specific legislative environment, for example, legislative setpoints values for areas with space cooling, or overheating limits for specific building types. Indicator values are stored and retrieved from the database on NUTS0 level. The data used for thermal expectations on the national level was collected and summarized during the CoolLIFE project, published in deliverables [D3.1](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.1_Knowledgebase-of-occupant-centric-space-cooling.pdf) and [D3.2](https://coollife.revolve.media/wp-content/uploads/2023/07/D3.2_Analysis-of-Behavioral-Interventions-Across-Europe.pdf) and [D4.1](https://coollife.revolve.media/resources/).
+Information for thermal expectations represented by legislative and standard values are displayed as indicators. Custom indicators are displayed for each country, aligned with the country specific legislative environment, for example, legislative setpoints values for areas with space cooling, or overheating limits for specific building types. Indicator values are stored and retrieved from the database on NUTS0 level. 
 
 Additionally, preferred indoor temperatures in summer for residential buildings, where available, are displayed in the Charts tab. The current version of the tool includes these values for Germany, France, Spain and Hungary, aligned with the availability of results from representative surveys.
 
-For the interventions, the displayed data contains a more detailed description of the intervention, details on the results of the behavioural change, the geographical context of the case studies and a link to the scientific publication of the case study results.
+For the interventions, the displayed data contains a more detailed description of the intervention, diplayed as four rows in the indicator tab: 
+- more detailed desciption of the successful intervention strategy,
+- details on the results of the behavioural change, 
+- the geographical context of the case studies, 
+- and a link to the scientific publication of the case study results.
 
 ## Sample Run
 A sample run for a region in Germany has been made. 
 The inputs are set to show all types of outputs available:
 
-![image](https://github.com/user-attachments/assets/216506e7-a9ef-4f74-8750-4680e5e84df5)
+- _Would you like to see how the traditional lifestyles help reduce space cooling demand?_ **Yes**
+- _Would you like to see country specific summer thermal comfort requirements and expectations?_ **Yes**
+- _Would you like to see interventions that have proven to reduce space cooling demand or improve thermal comfort? If yes, please select the types of interventions within the Basic Inputs?_ **Yes**
 
-Indicators are shown in the Indicators tab for the traditional practices and the country specific thermal expectations. 
+Since the intervention that have proven to reduce space cooling demand or improve thermal comfort within Germany have also been selected, the BASIC INPUTS menu needs to be opened to add the specific search requirements. The user in this case wants to display intervention case studies in Germany, where monetary incentives were provided in order to reduce electricity use in the residential building sector. 
 
-![image](https://github.com/user-attachments/assets/df6cdcd9-aacb-474b-8eb3-88b687e01d99)
+In the _BASIC INPUTS_ the following inputs are selected:
 
-Since the intervention that have proven to reduce space cooling demand or improve thermal comfort within Germany have also been selected, the BASIC INPUTS menu needs to be opened to add the specific search requirements. Intervention examples specifically from Germany are selected, concerning the electricity use in the residential sector. 
+- _Would you like to see the interventions where case studies were found specifically in the selected NUTS0 area only?_: **Country specific only**
+- _Please select a type of behaviour_: **Electricity use**
+- _Please select a type of building for which interventions should be displayed_: **Residential**
+- _Please select the type of behavioural intervention_: **Monetary incentives**
 
-![image](https://github.com/user-attachments/assets/d48ac1e8-3873-44c4-b1b9-e0048ea39e21)
+CM is run with these inputs. 
 
-Two interventions are displayed:
- 
-![image](https://github.com/user-attachments/assets/e504af29-a893-4db4-9aed-4eac60dd4825)
+Indicators are shown in the Indicators tab.
 
-In the Charts tab the thermal expectations are displayed as the percentage of households within the residential sector who prefer a certain indoor temperature wihtin their home.
+For the traditional practices two types of practices were found. 
 
-![image](https://github.com/user-attachments/assets/c0898659-ce0f-4179-8f3b-a7700296b5dd)
+_**Figure CM - Comfort lifestyle and user behaviour, Outputs - Traditional practices**_
+![outputs1](https://github.com/user-attachments/assets/aa16a021-38de-442b-a984-aac18f3b8d0a)
+
+For the country specific thermal expectations the user can see, that in new residential buildings, no space cooling is considered as a baseline. The recommended indoor temperatures are between 25 °C-27 °C.
+
+_**Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Thermal expectations - legislative**_
+![outputs2](https://github.com/user-attachments/assets/229c2209-a104-4116-b385-67e23b2d7300)
+
+The preferred temperatures within the dwellings are provided in the Charts tab. The pie chart shows the percentage of households within the residential sector of the selected country, who prefer a certain indoor temperature within their home.
+
+_**Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Thermal expectations - empirical**_
+![outputs3](https://github.com/user-attachments/assets/b1f1ad17-2982-494e-ba3e-87f4ef21b4fb)
+
+_**Figure CM - Comfort lifestyle and user behaviour, Outputs: Charts - Thermal expectations - empirical**_
+![outputs6](https://github.com/user-attachments/assets/8fbf3add-6cf3-4182-bb34-9ebd0beadd8d)
+
+Two behavioural interventions are displayed within the Indicators tab for the given inputs, each with four rows. 
+
+_**Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Interventions**_
+![outputs4](https://github.com/user-attachments/assets/ededfb17-322d-493a-98b1-79345baae11a)
+
+### Multiple countries
+
+When multiple countries are selected, the results are displayed in a consecutive way:
+
+_**Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Multiple countries*_
+![outputs5](https://github.com/user-attachments/assets/14b7abfc-5f9d-442e-9cf2-3fb88abd9f6b)
 
 ## How To Cite
 Adrienn Gelesz, in CoolLIFE-Wiki, CM Comfort lifestyle and user behaviour
