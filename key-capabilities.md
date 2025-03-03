@@ -21,6 +21,7 @@ Analyze SC demand at multiple spatial levels, from 100 × 100 m grids to NUTS0 (
 **a) Utilizing Local Renewable Energy Sources (RES)**
     - Assess the feasibility of meeting SC demand with local RES.
     - Apply innovative, integrated solutions and best available technologies.
+
 **b) The Role of Comfort, Lifestyle, and User Behavior**
 
 The tool considers regional variations in SC demand by analyzing:
