@@ -288,7 +288,7 @@ This page was reviewed by Giulia Conforto [e-think](https://www.e-think.ac.at).
 
 **[Go To Top](#top)**
 
-Copyright © 2024-2025: Addak Akhatova
+Copyright © 2024-2025: Ardak Akhatova
 
 Creative Commons Attribution 4.0 International License
 
