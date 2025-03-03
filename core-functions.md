@@ -158,16 +158,16 @@ Aadit Malla and Ardak Akhatova in CoolLIFE-Wiki, Core Functions.
 
 ## Authors And Reviewers
 
-This page was written by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
+This page was written by  Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/) and Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 
-This page was reviewed by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/).
+This page was reviewed by Giulia Conforto [e-think](https://www.e-think.ac.at/).
 
 **[Go To Top](#top)**
 
 
 ## License
 
-Copyright © 2024-2025: Ardak Akhatova
+Copyright © 2024-2025: Aadit Malla and Ardak Akhatova
 
 Creative Commons Attribution 4.0 International License
 
