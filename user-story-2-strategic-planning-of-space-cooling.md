@@ -1,5 +1,5 @@
 ---
-title: "Integration of Space Cooling in the Energy Efficiency Sector"
+title: "Strategic Planning of Space Cooling"
 ---
 
 ## Introduction
