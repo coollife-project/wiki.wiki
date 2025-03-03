@@ -117,17 +117,17 @@ One of the core functions of this Tool is to calculate and visualize different i
 
 The CMs that are currently available for use are listed below (See [Figure Calculation Modules](#fig-calc-modules)). Their detailed descriptions are provided in the respective sections that can be accessed by clicking on the CM names.
 
-1. District Heating/Cooling
-
-    - District Cooling
-
-2. Demand
+1. Cooling
 
     - [Space Cooling Demand](cm-space-cooling-demand.md)
     - [Economic Feasibility](cm-technologies-and-measures/.md)
     - [Comfort Lifestyle and User Behaviour](cm-comfort-lifestyle-and-user-behaviour.md)
     - [Technologies and Measures](cm-technologies-and-measures.md)
     - [Demand-side management/demand-response](cm-demand-side-management-demand-response.md)
+
+2. District Cooling
+
+    - [District Cooling](cm-district-cooling.md)
 
 3. Policy
 
