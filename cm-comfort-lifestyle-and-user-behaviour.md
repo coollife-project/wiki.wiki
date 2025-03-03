@@ -182,6 +182,7 @@ _**Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Multi
 ![outputs5](https://github.com/user-attachments/assets/14b7abfc-5f9d-442e-9cf2-3fb88abd9f6b)
 
 ## How To Cite
+
 Adrienn Gelesz, in CoolLIFE-Wiki, CM Comfort lifestyle and user behaviour
 
 **[Go To Top](#top)**
@@ -190,7 +191,7 @@ Adrienn Gelesz, in CoolLIFE-Wiki, CM Comfort lifestyle and user behaviour
 
 This page was written by Adrienn Gelesz [ABUD](https://abud.hu/).
 
-This page was reviewed by Ardak Akhatova[e-think](http://www.e-think.ac.at).
+This page was reviewed by Ardak Akhatova [e-think](http://www.e-think.ac.at).
 
 **[Go To Top](#top)**
 
