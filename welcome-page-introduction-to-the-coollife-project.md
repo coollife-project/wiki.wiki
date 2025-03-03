@@ -57,7 +57,7 @@ These sections are accessible in all Wiki pages in the sidebar.
 
 [Calculation Modules of the CoolLIFE Tool](cm-space-cooling-demand.md) offer an in-depth explanation of the concepts and methodologies behind the calculation processes. Alongside methodological explanations, examples and test runs for each module help users understand the input parameters and interpret the output results.
 
-[How to Apply the CoolLIFE Tool](use-cases-for-different-target-groups-see-user-stories-in-t53.md) showcases use cases for different target groups and serves as a guideline for performing cooling analyses and planning, including Comprehensive Assessments, NECPs, and local strategies.
+[How to Apply the CoolLIFE Tool](user-story-1-sc-integration-in-the-energy-efficiency-sector.md) showcases use cases for different target groups and serves as a guideline for performing cooling analyses and planning, including Comprehensive Assessments, NECPs, and local strategies.
 
 [Learning Centre](learning-center.md) introduces the user the full training material of the project.
 
@@ -94,6 +94,6 @@ License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 
 ## Acknowledgement
 
-We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://www.hotmaps-project.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
+We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://coollife.revolve.media/) (Grant Agreement number 101075405), which co-funded the present investigation.
 
 **[Go To Top](#top)**
