@@ -1,5 +1,5 @@
 ---
-title: "Space Cooling Integration in Energy Communities"
+title: "User Story 6: Space Cooling Integration in Energy Communities"
 ---
 
 ## Introduction
