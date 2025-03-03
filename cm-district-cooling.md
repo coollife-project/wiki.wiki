@@ -4,66 +4,54 @@ title: "CM: District Cooling"
 
 ## Introduction
 
-This calculation module helps assess the potential for developing district cooling (DC) networks in a selected area. It evaluates the cooling needs and the distribution of building space to determine where a DC grid could be more cost-effective than conventional cooling methods. The module conducts a techno-economic comparison of connecting a 100 x 100 m raster cell to a DC grid versus using conventional cooling. Cells that are more economically viable for DC are identified and grouped to form a specific DC region within the city.
+This calculation module assesses the feasibility of district cooling (DC) networks by identifying areas where DC implementation is economically viable. Designed as a planning tool, the module helps policymakers and energy planners determine where DC could be a cost-effective alternative to conventional cooling methods.
 
-This calculation module is designed to provide local energy planners with a preliminary assessment and overview of the district cooling (DC) potential in their region, including cost estimates. The module takes advantage of the economies of scale offered by DC networks over individual cooling systems, making it particularly beneficial for areas with high cooling demands.
+By integrating techno-economic analysis with spatial planning, the module provides insights into potential DC zones, supporting preliminary design and investment decisions. It considers economic factors, cooling demand distribution, and infrastructure requirements while maintaining a simplified approach that does not delve into detailed engineering design.
 
-DC networks typically center around high-demand zones, such as hospitals, office buildings, and grocery stores. Considering this, the module identifies specific locations within a city (LAU2 region) where such high-demand sites coincide. These points, referred to as "anchor points," are potential centers for DC networks. Areas around these anchor points, possibly high residential zones, could benefit from lower cooling costs due to the economies of scale achieved by connecting to a DC network, even when including the costs of grid construction.
+This module is particularly valuable for high-demand zones—such as hospitals, office buildings, and grocery stores—where DC networks can leverage economies of scale. By comparing levelized cooling costs between DC grids and individual cooling systems, the module identifies areas where DC can offer financial and operational advantages.
 
-The feasibility of district cooling in these areas is assessed using the levelized cost of district cooling, which incorporates grid costs, pumping costs, and the costs of the cooling source. The calculation takes into account the total demand for cooling, the potential coverage of the DC network, and the costs associated with construction and operation. Comparing the levelized costs of district cooling against the levelized cost of cooling from the individual supply, the calculation module identifies feasible areas for district cooling. Additionally, it evaluates the average pipe diameters per cell and the total network length per identified region. This could also aid as a vital tool for planning the system.
-
-This module thus identifies clusters of cells where district cooling is feasible and outlines the economic and practical benefits of establishing a DC network in those areas.
-
-
-**[Go To Top](#top)**
-
-## Inputs And Outputs
-
-### Inputs
-- Average Electricity Price: This refers to the typical retail electricity prices, which are essential for estimating the operational costs of individual cooling systems. For district cooling (DC), these prices are adjusted downward to reflect the more favorable rates often available to larger-scale, industrial operations.
-
-- Estimated Cooling Days in a year: Enter the average number of days in your region that require cooling. Based on this, the model calculates the peak load from the annual total space cooling demand. 
-
-- COP District Cooling Supply Technology: The average coefficient of performance of large-scale district cooling supply units. The default value is based on literature that represents the average values of such large systems
-
-- Network Delta T: The difference in the supply and return temperatures of the district cooling grid
-- COP Individual Cooling Supply Technology: The average coefficient of performance of individual/conventional space cooling units like air-conditioners. 
-- Discount Rate: Based on present market values
-- Lifetime-District Cooling: Total average lifetime of the overall district cooling system.
-- Lifetime-Individual Supply Technology: Total average lifetime of the individual supply system.
-- Select the cold demand density layer: Select default layers or external layers if available.
-- Select the gross floor area density layer: Select default layers or external layers if available.
-- Select the gross floor area density layer non-residential: Select default layers or external layers if available.
-
-### Output
-#### Indicators
-- Total theoretical cooling demand in TWh within the selected zone: Total demand in the region under evaluation.
-- Estimated actual cooling demand in TWh within the selected zone: Considering the diffusion of space cooling technologies, the total demand that is actually ready to be connected to the district cooling network. 
-- DC cooling potential in TWh within the selected zone: Based on the model results, the locations that are techno-economically feasible for further assessment of district cooling under pre-defined assumptions. 
-- Potential share of district cooling from total actual demand in the selected zone: Percentage of the total demand in the region that has potential of DC supply. 
-
-#### Layers
-- District Cooling Areas- Raster: Identified areas in terms of demand covered in MWh.
-- Levelized Cost of Grid in DC Areas -Raster: Identified areas in terms of levelized cost of grid in EUR/MWh.
-- Network Length in DC Areas - Raster: Identified areas in terms of network length per cell in m.
-- Investment costs in DC Areas - Raster: Identified areas in terms of total investment in DC per cell in EUR.
-- Average Pipe Diameter in DC Areas - Raster: Identified areas in terms of in terms of average pipe diameter in m.
-- District Cooling areas and their Potential -Shapefile: Identified areas with all aggregated above parameters per DC area. 
+Additionally, the module incorporates pipe sizing estimates, network cost assessments, and feasibility evaluations, offering a comprehensive yet streamlined approach to DC planning. The tool is open-source and accessible via GitHub, encouraging transparency and community involvement in cooling infrastructure development.
 
 **[Go To Top](#top)**
 
 ## Method
+### Overview
 
+The module operates at a 100 × 100 meter resolution, allowing for a detailed spatial analysis of DC feasibility across a selected region. The analysis focuses on economic viability while avoiding in-depth design specifics, ensuring it remains a practical tool for early-stage planning and policy guidance.
 
-This calculation module operating at a 100x100 meter resolution, evaluates areas where implementing district cooling is economically viable without delving into detailed design specifics. The calculation module is aimed to serve as a planning tool that identifies where district cooling could be applied effectively, guiding preliminary design and investment decisions. Providing a framework that balances technical calculations with economic considerations helps policymakers and planners optimize their strategies for cooling infrastructure development.
+### Key Features
 
+- Techno-economic Feasibility: Identifies potential DC zones based on cost-effectiveness.
+- Pipe Sizing: Estimates necessary pipe diameters using simplified physical calculations adapted to specific cell layouts.
+- Open Source: Available on GitHub to promote transparency and community collaboration.
+
+### Module Assumptions
+
+The analysis is based on several simplifying assumptions to maintain computational efficiency:
+
+- Cooling Supply Options: The module considers a limited selection of cooling sources for DC supply.
+- Infrastructure Exclusion: Existing infrastructure is not factored in to simplify cost estimates.
+- DC Connection Rate: Assumed to be equal to the cooling technology diffusion rate in the region.
+- Standardized Economic Assumptions: DC is treated as a single technology, with uniform cost assumptions for different network components.
+
+### Granularity and Technical Details
+
+- Fine Spatial Resolution: The module evaluates feasibility at a high geographic granularity to enhance planning accuracy.
+- Annual Peak Demand Consideration: The module only considers annual peak cooling demand, simplifying the overall energy demand profile.
+
+### Cost and Network Design Considerations
+
+- Pipe Diameter Estimation: Uses a combination of empirical data and theoretical calculations to determine appropriate pipe sizes.
+- Network Costing: Estimates costs based on average pipe diameter and total projected network length within each cell.
+- Feasibility Assessment: Uses the levelized cost of cooling (LCOC) to determine economically viable areas for DC implementation.
+
+Further methodological details will be published in an upcoming peer-reviewed journal paper.
 
 Key Features:
 
 - Techno-economic Feasibility: Identifies potential zones for district cooling based on cost-effectiveness.
 - Pipe Sizing: Estimates necessary pipe sizes using simplified physical calculations adapted to specific cell layouts.
 - Open Source: Accessible on GitHub for transparency and community involvement.
-
 
 Module Assumptions:
 
@@ -83,12 +71,40 @@ Cost and Network Design:
 - Network Costing: Estimates costs based on the average pipe diameter and projected network length within each cell.
 - Feasibility Assessments: Utilizes the levelized cost of cooling to identify economically viable areas for DC implementation.
 
-Specific details on the methodology will soon be made available in a peer-reviewed journal paper.
+Specific details on the methodology will soon be made available in a peer-reviewed journal paper. GitHub repository of this calculation module is provided [here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/district_cooling).
 
 **[Go To Top](#top)**
 
-## GitHub Repository Of This Calculation Module
-[TULEAP District Cooling](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/district_cooling)
+## Input
+
+- **Average Electricity Price**: This refers to the typical retail electricity prices, which are essential for estimating the operational costs of individual cooling systems. For district cooling (DC), these prices are adjusted downward to reflect the more favorable rates often available to larger-scale, industrial operations.
+- **Estimated Cooling Days in a year**: Enter the average number of days in your region that require cooling. Based on this, the model calculates the peak load from the annual total space cooling demand. 
+- **COP District Cooling Supply Technology**: The average coefficient of performance of large-scale district cooling supply units. The default value is based on literature that represents the average values of such large systems. 
+- **Network Delta T**: The difference in the supply and return temperatures of the district cooling grid
+- COP Individual Cooling Supply Technology: The average coefficient of performance of individual/conventional space cooling units like air-conditioners. 
+- **Discount Rate**: Based on present market values
+- **Lifetime-District Cooling**: Total average lifetime of the overall district cooling system.
+- **Lifetime-Individual Supply Technology**: Total average lifetime of the individual supply system.
+- **Select the cold demand density layer**: Select default layers or external layers if available.
+- **Select the gross floor area density layer**: Select default layers or external layers if available.
+- **Select the gross floor area density layer non-residential**: Select default layers or external layers if available.
+
+## Output
+### Indicators
+
+- Total theoretical cooling demand in TWh within the selected zone: Total demand in the region under evaluation.
+- Estimated actual cooling demand in TWh within the selected zone: Considering the diffusion of space cooling technologies, the total demand that is actually ready to be connected to the district cooling network. 
+- DC cooling potential in TWh within the selected zone: Based on the model results, the locations that are techno-economically feasible for further assessment of district cooling under pre-defined assumptions. 
+- Potential share of district cooling from total actual demand in the selected zone: Percentage of the total demand in the region that has potential of DC supply. 
+
+### Layers
+
+- District Cooling Areas- Raster: Identified areas in terms of demand covered in MWh.
+- Levelized Cost of Grid in DC Areas -Raster: Identified areas in terms of levelized cost of grid in EUR/MWh.
+- Network Length in DC Areas - Raster: Identified areas in terms of network length per cell in m.
+- Investment costs in DC Areas - Raster: Identified areas in terms of total investment in DC per cell in EUR.
+- Average Pipe Diameter in DC Areas - Raster: Identified areas in terms of in terms of average pipe diameter in m.
+- District Cooling areas and their Potential -Shapefile: Identified areas with all aggregated above parameters per DC area. 
 
 **[Go To Top](#top)**
 
