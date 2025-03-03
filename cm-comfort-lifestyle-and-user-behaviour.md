@@ -187,9 +187,10 @@ Adrienn Gelesz, in CoolLIFE-Wiki, CM Comfort lifestyle and user behaviour
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
-This page was written by Adrienn Gelesz ABUD
 
-This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
+This page was written by Adrienn Gelesz [ABUD](https://abud.hu/).
+
+This page was reviewed by Ardak Akhatova[e-think](http://www.e-think.ac.at).
 
 **[Go To Top](#top)**
 
