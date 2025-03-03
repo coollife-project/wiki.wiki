@@ -1,5 +1,5 @@
 ---
-title: "Strategic Planning of Space Cooling"
+title: "User Story 2: Strategic Planning of Space Cooling"
 ---
 
 ## Introduction
