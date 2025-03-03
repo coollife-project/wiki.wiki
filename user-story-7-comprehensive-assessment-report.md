@@ -1,5 +1,5 @@
 ---
-title: "User Story 7: Comprehensive Assessment Report
+title: "User Story 7: Comprehensive Assessment Report"
 ---
 
 ## Introduction
