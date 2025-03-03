@@ -80,6 +80,21 @@ Upon selecting a respective icon on the Left Toolbar, a side panel appears on th
 
 ***Figure Left side panel***
 
+Under "Tools", two additional functions are available:
+
+- Load Results
+- Remove Selection
+
+Under Layer tab, the user can select the indicator of interest. 
+
+Under each Calculation Module, The user can access the relevant Wiki-page (see [Figure Left side panel](#fig-left-panel)).
+
+<a name="fig-left-panel"></a>
+![left_panel](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure3_left_side_pane.png)
+
+***Figure Left side panel***
+
+
 
 ### Top Toolbar
 
