@@ -48,9 +48,9 @@ Giulia Conforto, in CoolLIFE-Wiki, Financial Instruments Layer (October 2024)
 
 ## Authors And Reviewers
 
-This page was written by Giulia Conforto, [e-think energy research](https://e-think.ac.at/).
+This page was written by Giulia Conforto, [e-think](https://e-think.ac.at/).
 
-This page was reviewed by Ardak Akhatova, [e-think energy research](https://e-think.ac.at/).
+This page was reviewed by Ardak Akhatova, [e-think](https://e-think.ac.at/).
 
 **[Go To Top](#top)**
 
@@ -68,6 +68,6 @@ SPDX-License-Identifier: [CC-BY-4.0](https://spdx.org/licenses/CC-BY-4.0.html)
 
 ## Acknowledgement
 
-We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://www.hotmaps-project.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
+We would like to convey our deepest appreciation to the LIFE Programme [CoolLIFE Project](https://knowledgehub.coollifeproject.eu/) (Grant Agreement number 101075405), which co-funded the present investigation.
 
 **[Go To Top](#top)**
