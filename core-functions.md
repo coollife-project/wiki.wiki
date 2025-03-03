@@ -19,7 +19,7 @@ You can choose the territorial scale that you want to analyze (NUTS regions or h
 
 [Figure Selection tool](#fig-selection-tool) shows the example of selecting a region by hectare using a square selection tool. After selecting a working area, the information about it is demonstrated on a sidebar at the left of your screen. 
 
-Two further functions are available on the ledt sidebar after selecting the working area:
+Two further functions are available on the left sidebar after selecting the working area:
 
 - **Load Results**: shows further information on a sidebar to the right of your screen. 
 - **Clear Zone**: deselects the previously selected regions.
@@ -44,7 +44,7 @@ There are two main categories of layers:
     - Renewable Energy Systems (RES) potential
     - Climate 
 
-2.  **Calculation Module Layers** [Figure Calculation layer](#fig-calc-tools)) appear after running a calculation (in the Calclucation Module) and contain continuous data.
+2.  **Calculation Module Layers** ([Figure Calculation layer](#fig-calc-tools)) appear after running a calculation (in the Calclucation Module) and contain continuous data.
 
 ***Figure Raster layers***
 
