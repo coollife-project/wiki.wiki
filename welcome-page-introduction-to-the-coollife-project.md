@@ -26,7 +26,7 @@ Click [here](https://tool.coollifeproject.eu/map) and start assessing the space 
 
 ***Figure The CoolLIFE Tool***
 <a name="fig-coollife-tool"></a>
-![CoolLIFE CoolLIFE Tool](hhttps://github.com/coollife-project/wiki/raw/main/assets/fig-welcome-page-coollife-tool.png)
+![CoolLIFE CoolLIFE Tool](https://github.com/coollife-project/wiki/raw/main/assets/fig-welcome-page-coollife-tool.png)
 
 **[Go To Top](#top)**
 
