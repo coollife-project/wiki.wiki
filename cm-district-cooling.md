@@ -21,57 +21,31 @@ The module operates at a 100 × 100 meter resolution, allowing for a detailed sp
 
 ### Key Features
 
-- Techno-economic Feasibility: Identifies potential DC zones based on cost-effectiveness.
-- Pipe Sizing: Estimates necessary pipe diameters using simplified physical calculations adapted to specific cell layouts.
-- Open Source: Available on GitHub to promote transparency and community collaboration.
+- **Techno-economic Feasibility**: Identifies potential DC zones based on cost-effectiveness.
+- **Pipe Sizing**: Estimates necessary pipe diameters using simplified physical calculations adapted to specific cell layouts.
+- **Open Source**: Available on [GitHub ](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/district_cooling) to promote transparency and community collaboration.
 
 ### Module Assumptions
 
 The analysis is based on several simplifying assumptions to maintain computational efficiency:
 
-- Cooling Supply Options: The module considers a limited selection of cooling sources for DC supply.
-- Infrastructure Exclusion: Existing infrastructure is not factored in to simplify cost estimates.
-- DC Connection Rate: Assumed to be equal to the cooling technology diffusion rate in the region.
-- Standardized Economic Assumptions: DC is treated as a single technology, with uniform cost assumptions for different network components.
+- **Cooling Supply Options**: The module considers a limited selection of cooling sources for DC supply.
+- **Infrastructure Exclusion**: Existing infrastructure is not factored in to simplify cost estimates.
+- **DC Connection Rate**: Assumed to be equal to the cooling technology diffusion rate in the region.
+- **Standardized Economic Assumptions**: DC is treated as a single technology, with uniform cost assumptions for different network components.
 
 ### Granularity and Technical Details
 
-- Fine Spatial Resolution: The module evaluates feasibility at a high geographic granularity to enhance planning accuracy.
-- Annual Peak Demand Consideration: The module only considers annual peak cooling demand, simplifying the overall energy demand profile.
+- **Fine Spatial Resolution**: The module evaluates feasibility at a high geographic granularity to enhance planning accuracy.
+- **Annual Peak Demand Consideration**: The module only considers annual peak cooling demand, simplifying the overall energy demand profile.
 
 ### Cost and Network Design Considerations
 
-- Pipe Diameter Estimation: Uses a combination of empirical data and theoretical calculations to determine appropriate pipe sizes.
-- Network Costing: Estimates costs based on average pipe diameter and total projected network length within each cell.
-- Feasibility Assessment: Uses the levelized cost of cooling (LCOC) to determine economically viable areas for DC implementation.
+- **Pipe Diameter Estimation**: Uses a combination of empirical data and theoretical calculations to determine appropriate pipe sizes.
+- **Network Costing**: Estimates costs based on average pipe diameter and total projected network length within each cell.
+- **Feasibility Assessment**: Uses the levelized cost of cooling (LCOC) to determine economically viable areas for DC implementation.
 
 Further methodological details will be published in an upcoming peer-reviewed journal paper.
-
-Key Features:
-
-- Techno-economic Feasibility: Identifies potential zones for district cooling based on cost-effectiveness.
-- Pipe Sizing: Estimates necessary pipe sizes using simplified physical calculations adapted to specific cell layouts.
-- Open Source: Accessible on GitHub for transparency and community involvement.
-
-Module Assumptions:
-
-- Considers a limited selection of cooling supply sources for the potential supply of district cooling.
-- Excludes existing infrastructure to simplify cost calculations.
-- The connection rate of DC is taken to be the same as the cooling technology diffusion rate in a region. 
-- Assumes a DC as a single technology and the economic assumptions taken for different components of the grid are the same.
-
-Granularity and Technical Details:
-
-- Operates with a fine spatial resolution to improve planning accuracy.
-- Considers only annual peak demand, simplifying the energy demand profile.
-
-Cost and Network Design:
-
-- Pipe Diameter Estimation: Combines empirical data with theoretical calculations to determine suitable pipe sizes.
-- Network Costing: Estimates costs based on the average pipe diameter and projected network length within each cell.
-- Feasibility Assessments: Utilizes the levelized cost of cooling to identify economically viable areas for DC implementation.
-
-Specific details on the methodology will soon be made available in a peer-reviewed journal paper. GitHub repository of this calculation module is provided [here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/district_cooling).
 
 **[Go To Top](#top)**
 
