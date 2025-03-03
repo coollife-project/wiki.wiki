@@ -1,5 +1,5 @@
 ---
-title: "Guideline To Perform Cooling Analyses And Planning (Comprehensive Assessments, NECPs, Local Strategies)"
+title: "User Story 7: Comprehensive Assessment Report
 ---
 
 ## Introduction
