@@ -142,10 +142,8 @@ The CMs that are currently available for use are listed below (See [Figure Calcu
 
 ***Figure Calculation Modules***
 
-<a name="fig-calc-modules></a>
+<a name="fig-calc-modules"></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure12_calculation_modules.png)
-
-
 
 **[Go To Top](#top)**
 
