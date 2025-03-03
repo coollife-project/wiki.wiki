@@ -101,13 +101,18 @@ Specific details on the methodology will soon be made available in a peer-review
 **[Go To Top](#top)**
 
 ## How To Cite
-Aadit Malla, in CITIWATTS-Wiki, CM District Cooling
+
+Aadit Malla, in CoolLIFE-Wiki, CM District Cooling
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 
-This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
+This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/).
+
+This page was reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
+
+
 
 **[Go To Top](#top)**
 
