@@ -95,19 +95,23 @@ The following **User Account Functionalities** are available in the Tool:
 - **Sign In**: After registering and activating your account you should be able to sign in with your email and password (see [**Figure Sign in page**](#fig-sign-in-page) below).
 - **Recover**: If you ever forget your password you can recover it, as illustrated in [**Figure Reset password**](#fig-reset-password). You will receive an email like in  [**Figure Reset password email**](#fig-reset-password-email). Please be aware of setting a new password afterward. 
 
-**Figure Registration form*
+***Figure Registration form***
+
 <a name="fig-registration-form"></a>
 ![register](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure4_register.png) 
 
 ***Figure Sign in page***
+
 <a name="fig-sign-in-page"></a>
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure5_login.png" alt="login" width="70%">
 
 ***Figure Reset password***
+
 <a name="fig-reset-password"></a>
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure6_reset_password.png" alt="reset_password" width="70%">
 
 ***Figure Reset password email***
+
 <a name="fig-reset-password-email"></a>
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure7_reset_password_email.png" alt="reset_password_email" width="70%">
 
