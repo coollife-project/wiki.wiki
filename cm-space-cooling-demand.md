@@ -109,7 +109,7 @@ This page was reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 
 ## License
 
-Copyright © 2024-2025: Aadit Malla 
+Copyright © 2024-2025: Aadit Malla and Mostafa Fallahnejad
 
 Creative Commons Attribution 4.0 International License
 
