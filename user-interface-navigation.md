@@ -124,7 +124,7 @@ Ardak Akhatova, in CoolLIFE-Wiki, User Interface & Navigation
 
 This page was written by Ardak Akhatova [e-think](https://e-think.ac.at/).
 
-This page was reviewed by Giulia Conforto [e-think](https://e-think.ac.at/).
+This page was reviewed by Aadit Malla [TU-EEG](https://eeg.tuwien.ac.at/).
 
 **[Go To Top](#top)**
 
