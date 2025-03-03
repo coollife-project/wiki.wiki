@@ -19,16 +19,17 @@ Analyze SC demand at multiple spatial levels, from 100 × 100 m grids to NUTS0 (
 ### 2. Gain Insights on:
 
 **a) Utilizing Local Renewable Energy Sources (RES)**
-    - Assess the feasibility of meeting SC demand with local RES.
-    - Apply innovative, integrated solutions and best available technologies.
+
+- Assess the feasibility of meeting SC demand with local RES.
+- Apply innovative, integrated solutions and best available technologies.
 
 **b) The Role of Comfort, Lifestyle, and User Behavior**
 
 The tool considers regional variations in SC demand by analyzing:
 
-    - Energy needs and air-conditioning patterns.
-    - Culturally influenced comfort expectations.
-    - Regional differences in work schedules and adaptive routines.
+- Energy needs and air-conditioning patterns.
+- Culturally influenced comfort expectations.
+- Regional differences in work schedules and adaptive routines.
 
 **c) Economic Feasibility Through Cost-Benefit Analysis (CBA)**
 
@@ -48,15 +49,14 @@ Understand relevant legal frameworks for implementing SC interventions.
 
 ## How To Cite
 
-Aadit Malla and Ardak Akhatova, in CoolLIFE-Wiki, Key Capabilities
+Aadit Malla, in CoolLIFE-Wiki, Key Capabilities
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 
-This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/) and Ardak Akhatova [e-think](https://e-think.ac.at/).
-
-This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en).
+This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/).
+This page was reviewed by Ardak Akhatova [e-think](https://e-think.ac.at/).
 
 **[Go To Top](#top)**
 
