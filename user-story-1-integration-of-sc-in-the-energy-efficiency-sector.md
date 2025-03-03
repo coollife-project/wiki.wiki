@@ -1,5 +1,5 @@
 ---
-title: "Use Cases For Different Target Groups"
+title: "Integration of Space Cooling in the Energy Efficiency Sector"
 ---
 
 ## Introduction
