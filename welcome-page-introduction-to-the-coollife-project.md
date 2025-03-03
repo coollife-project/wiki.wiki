@@ -65,7 +65,7 @@ These sections are accessible in all Wiki pages in the sidebar.
 
 ## How To Cite
 
-Aadit Malla and Ardak Akhatova, in CoolLIFE Wiki, Welcome to CoolLIFE!
+Ardak Akhatova, in CoolLIFE Wiki, Welcome to CoolLIFE!
 
 
 **[Go To Top](#top)**
@@ -80,7 +80,7 @@ This page was reviewed by Giulia Conforto [e-think](https://e-think.ac.at/).
 
 ## License
 
-Copyright © 2024-2025: Aadit Malla and Ardak Akhatova
+Copyright © 2024-2025: Ardak Akhatova
 
 Creative Commons Attribution 4.0 International License
 
