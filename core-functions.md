@@ -47,10 +47,12 @@ There are two main categories of layers:
 2.  **Calculation Module Layers** [Figure Calculation layer](#fig-calc-tools)) appear after running a calculation (in the Calclucation Module) and contain continuous data.
 
 ***Figure Raster layers***
+
 <a name="fig-raster-layers"></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure9b_layers.png)
 
 ***Figure Calculation layers***
+
 <a name="fig-calc-tools"></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure10_calculation_layer.png)
 
@@ -62,6 +64,7 @@ Each layer comes with the following features ([Figure Layer features](#fig-layer
 - **Download Layer**: Enables downloading the specific data of the selected layer.
 
 ***Figure Layer features***
+
 <a name="fig-layer-features"></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure11a_layer_features.png)
 
@@ -117,7 +120,7 @@ One of the core functions of this Tool is to calculate and visualize different i
 
 The CMs that are currently available for use are listed below (See [Figure Calculation Modules](#fig-calc-modules)). Their detailed descriptions are provided in the respective sections that can be accessed by clicking on the CM names.
 
-1. Cooling
+1. **Cooling**
 
     - [Space Cooling Demand](cm-space-cooling-demand.md)
     - [Economic Feasibility](cm-technologies-and-measures/.md)
@@ -125,19 +128,20 @@ The CMs that are currently available for use are listed below (See [Figure Calcu
     - [Technologies and Measures](cm-technologies-and-measures.md)
     - [Demand-side management/demand-response](cm-demand-side-management-demand-response.md)
 
-2. District Cooling
+2. **District Cooling**
 
     - [District Cooling](cm-district-cooling.md)
 
-3. Policy
+3. **Policy**
 
     - [Legal and regulatory layers](extra-legal-and-regulatory-aspects.md)
 
-4. Finance
+4. **Finance**
 
     - [Mapping of the financial instruments](extra-financial-instruments.md)
 
 ***Figure Calculation Modules***
+
 <a name="fig-calc-modules></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure12_calculation_modules.png)
 
