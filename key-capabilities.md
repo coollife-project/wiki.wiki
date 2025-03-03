@@ -18,10 +18,10 @@ Analyze SC demand at multiple spatial levels, from 100 × 100 m grids to NUTS0 (
 
 ### 2. Gain Insights on:
 
-a) Utilizing Local Renewable Energy Sources (RES)
+**a) Utilizing Local Renewable Energy Sources (RES)**
     - Assess the feasibility of meeting SC demand with local RES.
     - Apply innovative, integrated solutions and best available technologies.
-b) The Role of Comfort, Lifestyle, and User Behavior
+**b) The Role of Comfort, Lifestyle, and User Behavior**
 
 The tool considers regional variations in SC demand by analyzing:
 
@@ -29,11 +29,11 @@ The tool considers regional variations in SC demand by analyzing:
     - Culturally influenced comfort expectations.
     - Regional differences in work schedules and adaptive routines.
 
-c) Economic Feasibility Through Cost-Benefit Analysis (CBA)
+**c) Economic Feasibility Through Cost-Benefit Analysis (CBA)**
 
 Evaluate the financial viability of selected technologies and interventions.
 
-d) Regulatory and Legal Considerations
+**d) Regulatory and Legal Considerations**
 
 Understand relevant legal frameworks for implementing SC interventions.
 
