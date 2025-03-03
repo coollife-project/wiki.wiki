@@ -87,12 +87,12 @@ Under "Tools", two additional functions are available:
 
 Under Layer tab, the user can select the indicator of interest. 
 
-Under each Calculation Module, The user can access the relevant Wiki-page (see [Figure Left side panel](#fig-left-panel)).
+Under each Calculation Module, The user can access the relevant Wiki-page (see [Figure Wiki-link](#fig-wiki-link)).
 
-<a name="fig-left-panel"></a>
-![left_panel](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure3_left_side_pane.png)
+<a name="fig-wiki-link"></a>
+![left_panel](https://github.com/coollife-project/wiki/raw/main/assets/fig_user_navigation_wiki_link_under_cms.png)
 
-***Figure Left side panel***
+***Figure Wiki-link within Calculation Modules (CMs) ***
 
 
 
