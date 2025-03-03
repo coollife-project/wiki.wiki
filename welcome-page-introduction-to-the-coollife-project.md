@@ -22,6 +22,12 @@ To learn more about the tool, jump to [this section](key-capabilities.md).
 
 Click [here](https://tool.coollifeproject.eu/map) and start assessing the space cooling demand of your municipality!
 
+[**Figure The CoolLIFE Tool**](#fig-coolife-tool) 
+
+***Figure The CoolLIFE Tool***
+<a name="fig-coollife-tool"></a>
+![CoolLIFE CoolLIFE Tool](hhttps://github.com/coollife-project/wiki/raw/main/assets/fig-welcome-page-coollife-tool.png)
+
 **[Go To Top](#top)**
 
 
@@ -38,6 +44,13 @@ The Hub contains:
 Data and information sources made available on the CoolLIFE Knowledge Hub can be easily identifiable by a simple keyword search. Each resource page displays the most pertinent metadata. Finally, when available, data can be downloaded directly from the Knowledge Hub in widely used and reusable formats, such as Excel and CSV for datasets or PDF for reports.
  
 Go on the [project website](https://coollife.revolve.media/) or click directly [here](https://knowledgehub.coollifeproject.eu/) to access the online repository. 
+
+[**Figure The Knowledge Hub**](#fig-knowledge-hub) 
+
+***Figure The Knowledge Hub***
+<a name="fig-knowledge-hub"></a>
+![CoolLIFE Knowledge Hub](https://github.com/coollife-project/wiki/raw/main/assets/fig-welcome-page-knowledge-hub.png)
+
 
 **[Go To Top](#top)**
 
