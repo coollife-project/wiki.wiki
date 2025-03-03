@@ -1,5 +1,5 @@
 ---
-title: "Space Cooling Integration in the Energy Efficiency Sector"
+title: "User Story 1: Space Cooling Integration in the Energy Efficiency Sector"
 ---
 
 ## Introduction
