@@ -4,11 +4,11 @@ title: "CM: District Cooling"
 
 ## Introduction
 
-This calculation module assesses the feasibility of district cooling (DC) networks by identifying areas where DC implementation is economically viable. Designed as a planning tool, the module helps policymakers and energy planners determine where DC could be a cost-effective alternative to conventional cooling methods.
+This calculation module assesses the feasibility of **district cooling (DC) networks** by identifying areas where DC implementation is economically viable. Designed as a **planning tool**, the module helps policymakers and energy planners determine where DC could be a cost-effective alternative to conventional cooling methods.
 
-By integrating techno-economic analysis with spatial planning, the module provides insights into potential DC zones, supporting preliminary design and investment decisions. It considers economic factors, cooling demand distribution, and infrastructure requirements while maintaining a simplified approach that does not delve into detailed engineering design.
+By integrating techno-economic analysis with spatial planning, the module provides insights into potential DC zones, supporting preliminary design and investment decisions. It considers **economic factors, cooling demand distribution**, and **infrastructure requirements** while maintaining a simplified approach that does not delve into detailed engineering design.
 
-This module is particularly valuable for high-demand zones—such as hospitals, office buildings, and grocery stores—where DC networks can leverage economies of scale. By comparing levelized cooling costs between DC grids and individual cooling systems, the module identifies areas where DC can offer financial and operational advantages.
+This module is particularly valuable for high-demand zones—such as hospitals, office buildings, and grocery stores—where DC networks can leverage economies of scale. By comparing levelized cooling costs between DC grids and individual cooling systems, the module **identifies areas where DC can offer financial and operational advantages**.
 
 Additionally, the module incorporates pipe sizing estimates, network cost assessments, and feasibility evaluations, offering a comprehensive yet streamlined approach to DC planning. The tool is open-source and accessible via GitHub, encouraging transparency and community involvement in cooling infrastructure development.
 
