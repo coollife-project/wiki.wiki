@@ -87,9 +87,6 @@ For specific details on running the calculation module check [CM: Economic Feasi
 
 The results for each run of the calculation module can be analyzed by the user, making it possible to compare different scenarios.
 
-## Local Strategies
-The methodology is under development.
-
 **[Go To Top](#top)**
 
 ## How To Cite
