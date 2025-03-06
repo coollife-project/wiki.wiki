@@ -66,6 +66,7 @@ Pre-defined scenario assumptions theoretical cooling requirement with region-spe
 |                                                        | Category Rest         | Baseline | Baseline + 2                        | Baseline + 4                                 |
 
 The pre-defined assumption for practical and useful energy demand and need:
+
 | Scenario Dimension | Name | Range of Scenario Design |
 |--------------------|------|---------------------------|
 | Market Penetration of Active Cooling | High-Moderate-Low | High Market Penetration: +10% by 2050 compared to "moderate"<br>Moderate Market Penetration: 2% increase by 2050<br>Low Market Penetration: No increase in market penetration compared to the base year |
