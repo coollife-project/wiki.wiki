@@ -6,8 +6,6 @@ title: "User Story 1: Strategic Planning for Energy Efficiency and Renewable Ene
 Civil society, energy cooperatives, technicians, planners, and policymakers. 
 
 
-Write your content here
-
 ## User Story Description
 With the aim to intervene towards higher energy efficiency of residential buildings and a wider integration of RES plants, the story should address the integration of space cooling (SC) in the wider energy efficiency sector. This means increasing the knowledge of technicians and making strategic decisions in the SC sector at a regional scale. 
 
