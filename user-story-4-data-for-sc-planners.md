@@ -1,28 +1,33 @@
 ---
-title: "User Story 4: Data for SC Planners"
+title: "User Story 4: Supporting Data-Driven Space Cooling Interventions for Technicians "
 ---
 
-## Introduction
+## Target Users 
 
-(see User Stories In T5.3)
+Renewable energy communities, engineers, energy consultants. 
 
-**[Go To Top](#top)**
 
-Write your content here
+## User Story Description 
 
-## Sections
+More and more technicians need data to measure buildings’ energy consumption and cooling needs to design effective interventions. The consortium should decide if the CoolLIFE tool will be able to provide this kind of data and therefore target the designers of interventions. 
 
-**[Go To Top](#top)**
+## Research Question 
+How can space cooling data be utilized to support engineers and energy consultants in designing effective cooling interventions based on building energy consumption and demand patterns?
 
-Write your content here
+## Calculation Module Use and Order 
+ - Technology and Measures: The first step in designing effective cooling interventions is quantifying the energy consumption associated with different cooling technologies. The Technology and Measures Calculation Module allows users to estimate electricity consumption for space cooling by considering cooling degree days and system efficiency. This module provides a scenario-based assessment of cooling demand under different technology adoption and efficiency improvement scenarios, helping engineers and energy consultants determine optimal cooling strategies for various building types. 
 
-## References
+ - District Cooling: For certain buildings or areas with high cooling demand density, centralized district cooling may offer a more efficient solution than decentralized cooling units. The District Cooling Calculation Module enables users to assess the feasibility of district cooling grids by spatially identifying regions where district cooling networks could be implemented. This module supports engineers in evaluating whether district cooling is a viable option for specific locations, helping them design interventions that maximize system efficiency and minimize energy costs. 
 
-**[Go To Top](#top)**
+ - Economic Feasibility: To ensure that proposed cooling interventions are financially viable, the Economic Feasibility Calculation Module allows users to compare different passive cooling measures and active cooling technology development scenarios. By analyzing the costs of various cooling solutions at the national and building archetype levels, engineers and energy consultants can identify the most cost-effective measures. This module supports decision-making by providing a financial comparison of different energy efficiency improvements, ensuring that interventions are both technically and economically feasible. 
+
+ - Demand-Side Management: Integrating renewable energy sources into space cooling solutions requires understanding how cooling demand can be optimized through demand-side flexibility. The Demand-Side Management Calculation Module evaluates demand response potential and PV self-consumption for cooling. By shifting cooling demand to better align with renewable energy generation, this module helps engineers develop strategies that reduce reliance on grid electricity while improving energy efficiency. This is particularly valuable for designing interventions that incorporate on-site renewable energy sources. 
+
+By systematically applying these calculation modules, engineers, energy consultants, and renewable energy communities can access the necessary data to design effective cooling interventions. This structured approach enables them to assess technology impacts, evaluate district cooling feasibility, ensure financial viability, and integrate demand-side flexibility into cooling strategies. The result is a data-driven methodology for optimizing space cooling solutions, improving energy efficiency, and supporting the transition to sustainable cooling technologies. 
 
 ## How To Cite
 
-Aadit Malla, in CoolLIFE-Wiki, CM District Cooling
+Aadit Malla, in CoolLIFE-Wiki, User Story 4: Supporting Data-Driven Space Cooling Interventions for Technicians
 
 **[Go To Top](#top)**
 
