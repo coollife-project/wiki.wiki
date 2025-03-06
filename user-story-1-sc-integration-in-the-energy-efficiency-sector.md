@@ -5,14 +5,12 @@ title: "User Story 1: Strategic Planning for Energy Efficiency and Renewable Ene
 ## Target Users
 Civil society, energy cooperatives, technicians, planners, and policymakers. 
 
-**[Go To Top](#top)**
 
 Write your content here
 
 ## User Story Description
 With the aim to intervene towards higher energy efficiency of residential buildings and a wider integration of RES plants, the story should address the integration of space cooling (SC) in the wider energy efficiency sector. This means increasing the knowledge of technicians and making strategic decisions in the SC sector at a regional scale. 
 
-**[Go To Top](#top)**
 
 ## Research Question
 How can space cooling be integrated into the broader energy efficiency sector to improve strategic decision-making at a regional scale, ensuring higher energy efficiency in residential buildings and better integration of renewable energy sources? 
@@ -37,10 +35,7 @@ How can space cooling be integrated into the broader energy efficiency sector to
 
  - Financial Instruments: The final step in supporting the integration of space cooling into energy efficiency planning is identifying financial support for implementation. The Financial Instruments Calculation Module allows users to explore and filter funding mechanisms by country and type (public, private, or EU-level). This module helps policymakers and planners secure the necessary financial resources for deploying energy-efficient cooling solutions. 
 
-
 This structured use of calculation modules enables regional planners and policymakers to make informed decisions regarding the integration of space cooling into the energy efficiency sector. By sequentially assessing cooling demand, technology adoption, economic feasibility, demand management potential, behavioral factors, regulatory conditions, and financing opportunities, this approach ensures that cooling interventions are aligned with strategic energy efficiency and renewable energy goals. 
-
-## References
 
 **[Go To Top](#top)**
 
