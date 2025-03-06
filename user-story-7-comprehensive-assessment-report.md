@@ -96,7 +96,9 @@ Aadit Malla, in CoolLIFE-Wiki, User Story 7: Provide inputs to the development o
 
 ## Authors And Reviewers
 This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
+
 This page was reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/)
+
 This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
 
 **[Go To Top](#top)**
