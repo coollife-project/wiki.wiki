@@ -1,16 +1,21 @@
 ---
-title: "User Story 7: Comprehensive Assessment Report"
+title: "User Story 7: Provide inputs to the development of the National Comprehensive Assessment Report"
 ---
 
-## Introduction
+## Target Users
+National Energy Agency, policy makers, national regulatory bodies, and consultants supporting policy implementation.
 
-The CoolLIFE tool enables users to conduct comprehensive cooling analyses and plan cooling strategies across three distinct levels. The following sections outline how these analyses can be effectively carried out by integrating the capabilities of the CoolLIFE toolbox with the resources available in the KnowledgeHub. This combined approach provides users with the tools and insights needed for effective and informed cooling planning, ensuring that each level of analysis is supported by relevant data and expert guidance.
+## User Story Description 
+The revised Energy Efficiency Directive (EED) emphasizes the need for national-level assessments to identify and promote cost-effective energy efficiency measures, including space cooling. Member States are required to conduct comprehensive assessments of energy efficiency potentials, integrating cooling demand and supply into long-term energy planning. The directive mandates that space cooling be assessed alongside heating and district energy systems, ensuring alignment with decarbonization targets, energy security, and affordability considerations. This analysis supports the development of national energy efficiency action plans and strategic frameworks, ensuring compliance with EU climate goals. 
 
-## NECP
-The methodology is under development.
+## Research Question 
+How can national-level assessments of space cooling, as required by the Energy Efficiency Directive (EED), support the identification of cost-effective efficiency measures, promote the integration of district cooling, and align with long-term decarbonization and energy security targets? 
+
 
 ## Comprehensive Assessment
-The Energy Efficiency Directive (EED) mandates that EU Member States conduct a Comprehensive Assessment to identify the most resource- and cost-efficient solutions for meeting heating and cooling demands. This assessment is crucial for promoting energy efficiency and integrating high-efficiency cogeneration and efficient district heating and cooling systems. Focusing on the cooling sector, the Comprehensive Assessment requires the following aspects to be covered:
+The following sections outline how the capabilities of the CoolLIFE tool, combined with the resources available in the KnowledgeHub, can support member states in conducting comprehensive cooling analyses and developing strategic cooling plans. These efforts directly contribute to the preparation of national comprehensive assessment reports.
+
+The Energy Efficiency Directive (EED) mandates that EU Member States conduct a Comprehensive Assessment to identify the most resource- and cost-efficient solutions for meeting heating and cooling demands. This assessment is crucial for promoting energy efficiency and integrating high-efficiency cogeneration and efficient district heating and cooling systems. The following sections outline how the capabilities of the CoolLIFE tool, combined with the resources available in the KnowledgeHub, can support member states in conducting comprehensive cooling analyses and developing strategic cooling plans. These efforts directly contribute to the preparation of national comprehensive assessment reports. Focusing on the cooling sector, the Comprehensive Assessment requires the following aspects to be covered:
 
 - Data Collection: Map cooling demand and define system boundaries to accurately capture needs.
 - Technical Potential: Assess the potential for efficient cooling, including district cooling and renewable sources.
@@ -88,13 +93,13 @@ The methodology is under development.
 **[Go To Top](#top)**
 
 ## How To Cite
-Aadit Malla, in CoolLIFE-Wiki, Guideline to perform cooling analyses and planning
+Aadit Malla, in CoolLIFE-Wiki, User Story 7: Provide inputs to the development of the National Comprehensive Assessment Report
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
-
+This page was reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/)
 This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
 
 **[Go To Top](#top)**
