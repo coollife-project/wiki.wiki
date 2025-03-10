@@ -59,15 +59,11 @@ On the Right Toolbar, choose NUTS2 (Vienna as a province) or NUTS3 (Vienna as a 
 
 Use the "Go To Place" search bar to locate Vienna and select the city.
 
-### Step 3: Choose the layer of interest
-
-Click on the "Layers" button to open the "Layers" window. 
-
-### Step 4: Access the Calculation Module
+### Step 3: Access the Calculation Module
 
 Click on the "Calculation Module" tab. In the list of calculation modules, select "CM - Space Cooling Demand".
 
-### Step 5: Configure and Run the Calculation
+### Step 4: Configure and Run the Calculation
 
 In the CM interface, write a session name. Then enter the Multiplication Factor to scale up or down the cooling demand. By default, the scaling factor is set to 1 (no change). Adjust this value as needed. Select the Layer input, e.g. Cooling density total. Then press "RUN CM". See [Figure CM - Space cooling Demand, Input](#fig-cm-space-cooling-input). 
 
@@ -75,7 +71,7 @@ In the CM interface, write a session name. Then enter the Multiplication Factor 
 <a name="fig-cm-space-cooling-input"></a>
 ![cm_space_cooling](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure14_cm_space_cooling_before_run.png)
 
-### Step 6: View and Download Results
+### Step 5: View and Download Results
 
 Once the calculation is complete, the scaled demand density map will be displayed on the map. The newly calculated demand values will be available in the Results section (See [Figure CM - Space cooling demand, Results](#fig-cm-space-cooling-demand-results)). To download the generated layer:
 
