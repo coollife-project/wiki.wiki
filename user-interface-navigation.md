@@ -20,6 +20,7 @@ The CoolLIFE GUI features a GIS-based interface designed for intuitive interacti
 - Information on supported browsers
 - An overview of the CoolLIFE project objectives
 - Links to the CoolLIFE project website and relevant data repositories
+- Links to CoolLIFE [Participation Survey](https://ec.europa.eu/eusurvey/runner/CoolLIFEToolbox).
 
 To proceed, simply press 'GO TO APP' icon.
 
