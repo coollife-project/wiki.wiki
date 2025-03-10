@@ -135,11 +135,11 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 
 ***Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1***
 <a name="fig-cm_econ_nat_input1"></a> 
-<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_input1.png" width="600">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_input1.png">
 
 ***Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2***
 <a name="fig-cm_econ_nat_input2"></a>
-<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_input2.png" width="600">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_input2.png">
 
 
 5. **Run the CM**
