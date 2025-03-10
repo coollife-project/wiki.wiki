@@ -49,7 +49,7 @@ There are two main categories of layers:
 ***Figure Raster layers***
 
 <a name="fig-raster-layers"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure9b_layers.png)
+![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/Figure_core_funtions_layers_legend.png)
 
 
 ***Figure Calculation layers***
