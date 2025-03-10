@@ -185,15 +185,16 @@ The preferred temperatures within the dwellings are provided in the Charts tab. 
 <a name="fig-cm_comfort_output_thermal_expect_empirical"></a>
 <img src="https://github.com/user-attachments/assets/b1f1ad17-2982-494e-ba3e-87f4ef21b4fb">
 
-***Figure CM - Comfort lifestyle and user behaviour, Outputs: Charts - Thermal expectations - empirical***
+***Figure CM - Comfort lifestyle and user behaviour, Outputs: Charts - Thermal expectations - empirical, pie chart***
 
-<a name="fig-cm_comfort_output_thermal_expect_legislative"></a>
+<a name="fig-cm_comfort_output_thermal_expect_empirical_pie_chart"></a>
 <img src="https://github.com/user-attachments/assets/8fbf3add-6cf3-4182-bb34-9ebd0beadd8d">
 
 Two behavioural interventions are displayed within the Indicators tab for the given inputs, each with four rows. 
 
 ***Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Interventions***
 
+<a name="fig-cm_comfort_output_interventions"></a>
 <img src="https://github.com/user-attachments/assets/ededfb17-322d-493a-98b1-79345baae11a">
 
 ### Multiple countries
