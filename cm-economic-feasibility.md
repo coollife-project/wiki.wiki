@@ -220,12 +220,12 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 
 ***Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators***
 <a name="fig-cm_econ_build_output1"></a>
-<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_building_results_indicators.png">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_building_results_indicators.png" width="400">
 
 
 ***Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts***
 <a name="fig-cm_econ_build_output2"></a>
-<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_building_results_charts.png">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_building_results_charts.png" width="400">
 
 
 **[Go To Top](#top)**
