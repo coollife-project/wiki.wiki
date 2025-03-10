@@ -135,12 +135,11 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 
 ***Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1***
 <a name="fig-cm_econ_nat_input1"></a> 
-![CM4_1](https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_input1.png)
-
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_input1.png" width="600">
 
 ***Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2***
 <a name="fig-cm_econ_nat_input2"></a>
-![CM4_2](https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_input2.png)
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_input2.png" width="600">
 
 
 5. **Run the CM**
@@ -164,12 +163,11 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 
 ***Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators***
 <a name="fig-cm_econ_nat_output1"></a>
-![CM4_4](https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_results_indicators.png)
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_results_indicators.png" width="600")
 
 ***Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts***
 <a name="fig-cm_econ_nat_output2"></a>
-![CM4_5](https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_results_charts.png)
-
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_results_charts.png" width="600") 
 
 **[Go To Top](#top)**
 
