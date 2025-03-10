@@ -14,7 +14,7 @@ This page provides instructions on how to access the CoolLIFE Tool and introduce
 
 You can access the CoolLIFE Tool via the following link: 👉 [https://tool.coollifeproject.eu](https://tool.coollifeproject.eu)
 
-The CoolLIFE GUI features a GIS-based interface designed for intuitive interaction. Upon opening the toolbox, you’ll first encounter the disclaimer page (see [Figure Initial page of the CoolLIFE Tool](#fig-initial-page)), which provides:
+The CoolLIFE GUI features a GIS-based interface designed for intuitive interaction. Upon opening the toolbox, you’ll first encounter the disclaimer page (see [Figure Initial page](#fig-initial-page)), which provides:
 
 - A disclaimer message
 - Information on supported browsers
@@ -47,11 +47,11 @@ The user interface is immediately divided into three distinct sections:
     - **Map Viewer** a GIS-based interface for visualizing spatial data, overlaying data layers, and performing interactive analyses. 
     - [**Right Toolbar**](#Right-Toolbar) provides tools for selecting spatial areas, switching basemap styles, and controlling zoom levels for interactive map navigation.
 
-2. [**LeftToolbar**](#Left-Toolbar): contains the main operations of the tool, including layer selection, retrieving indicators, and running calculations.
+2. [**Left Toolbar**](#Left-Toolbar): contains the main operations of the tool, including layer selection, retrieving indicators, and running calculations.
 
 3. [**Top Toolbar**](#Top-Toolbar): features tools for searching locations, recentering the map, accessing relevant resources, and managing user profiles with login options.
 
-[Figure User interface and layout of the toolbars](#fig-interface-layout) below shows the user interface and the toolbars of the CoolLIFE Tool.
+[Figure User interface](#fig-interface-layout) below shows the user interface and the toolbars of the CoolLIFE Tool.
 
 ***Figure User interface and layout of the toolbars***
 
@@ -76,26 +76,24 @@ The following features are included here:
 
 Upon selecting a respective icon on the Left Toolbar, a side panel appears on the left side, enabling users to adjust parameters or interact with tool-specific features (see [Figure Left side panel](#fig-left-panel)).
 
+***Figure Left side panel***
+
 <a name="fig-left-panel"></a>
 ![left_panel](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure3_left_side_pane.png)
 
-***Figure Left side panel***
-
 Under "Tools", two additional functions are available:
 
-- Load Results
-- Remove Selection
+- ***Load Results***: Shows the Results from the selected Layers and CMs run. 
+- ***Remove Selection***: clears the selection of the region.
 
 Under Layer tab, the user can select the indicator of interest. 
 
-Under each Calculation Module, The user can access the relevant Wiki-page (see [Figure Wiki-link](#fig-wiki-link)).
+Under each Calculation Module, the user can access the relevant Wiki-page (see [Figure Wiki-link](#fig-wiki-link)).
+
+***Figure Wiki-link within Calculation Modules (CMs)***
 
 <a name="fig-wiki-link"></a>
 ![left_panel](https://github.com/coollife-project/wiki/raw/main/assets/fig_user_navigation_wiki_link_under_cms.png)
-
-***Figure Wiki-link within Calculation Modules (CMs) ***
-
-
 
 ### Top Toolbar
 
