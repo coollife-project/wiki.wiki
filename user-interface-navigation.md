@@ -51,9 +51,10 @@ The user interface is immediately divided into three distinct sections:
 
 3. [**Top Toolbar**](#Top-Toolbar): features tools for searching locations, recentering the map, accessing relevant resources, and managing user profiles with login options.
 
-[**Figure User interface and layout of the toolbars**](#fig-interface-layout) below shows the user interface and the toolbars of the CoolLIFE Tool.
+[***Figure User interface and layout of the toolbars***](#fig-interface-layout) below shows the user interface and the toolbars of the CoolLIFE Tool.
 
 ***Figure User interface and layout of the toolbars***
+
 <a name="fig-interface-layout"></a>
 ![CoolLIFE Tool Layout](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure2a_coolife_tool_layout.png)
 
