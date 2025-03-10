@@ -12,6 +12,9 @@ This module is particularly valuable for high-demand zones—such as hospitals, 
 
 Additionally, the module incorporates pipe sizing estimates, network cost assessments, and feasibility evaluations, offering a comprehensive yet streamlined approach to DC planning. The tool is open-source and accessible via GitHub, encouraging transparency and community involvement in cooling infrastructure development.
 
+The module operates at **Hectare level**.
+
+
 **[Go To Top](#top)**
 
 ## Method
