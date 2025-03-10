@@ -191,11 +191,11 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 
 ***Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 1***
 <a name="fig-cm_econ_build_input1"></a>
-![CM4_B1](https://github.com/user-attachments/assets/7879b03b-3d41-4170-9d50-fa3f97e98e84)
+<img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_econ_feasibility_building_input1.png">
 
 ***Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 2***
 <a name="fig-cm_econ_build_input2"></a>
-![CM4_B2](https://github.com/user-attachments/assets/983fffd6-3bec-4108-9f28-4094390e2af6)
+<img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_econ_feasibility_building_input2.png">
 
 
 5. **Run the CM**
@@ -218,12 +218,12 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 
 ***Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators***
 <a name="fig-cm_econ_build_output1"></a>
-![CM4_B3](https://github.com/user-attachments/assets/6731b3f2-e501-473a-96f6-eb1ce391c3f7)
+<img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_econ_feasibility_building_results_indicators.png">
 
 
 ***Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts***
 <a name="fig-cm_econ_build_output2"></a>
-![CM4_B5](https://github.com/user-attachments/assets/9401a4c6-1218-4cf0-9933-b8b6b4b62e60)
+<img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_econ_feasibility_building_results_charts.png">
 
 
 **[Go To Top](#top)**
