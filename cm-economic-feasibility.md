@@ -135,12 +135,12 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 
 ***Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1***
 <a name="fig-cm_econ_nat_input1"></a> 
-![CM4_1](https://github.com/user-attachments/assets/4c53a18e-8c7a-4400-9909-b1556adc113b)
+![CM4_1](https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_input1.png)
 
 
 ***Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2***
 <a name="fig-cm_econ_nat_input2"></a>
-![CM4_2](https://github.com/user-attachments/assets/53c1996b-4715-4672-a301-c604dc1129cd)
+![CM4_2](https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_input2.png)
 
 
 5. **Run the CM**
@@ -148,8 +148,8 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 
 1) Indicators:
 
-    - *Country name*.
-    - *Scenario Description*.
+    - *Country name*
+    - *Scenario Description*
     - *Baseline Seasonal Energy Efficiency Ratio (SEER)*: Based on literature the current SEER value for Czech Republic. Future scenarios are based on this.
     - *Base year Useful energy demand for Base Scenario*: Base Scenario refers to the no-change scenario. This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
     - *2050 Useful energy demand for Base Scenario*: This is the projected 2050 demand for the base scenario.
@@ -164,11 +164,11 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 
 ***Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators***
 <a name="fig-cm_econ_nat_output1"></a>
-![CM4_4](https://github.com/user-attachments/assets/eb28801a-6ac7-48aa-b145-3191629470bc)
+![CM4_4](https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_results_indicators.png)
 
 ***Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts***
 <a name="fig-cm_econ_nat_output2"></a>
-![CM4_5](https://github.com/user-attachments/assets/7cc3bd2c-c43a-4701-85b3-55f485c44474)
+![CM4_5](https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_results_charts.png)
 
 
 **[Go To Top](#top)**
