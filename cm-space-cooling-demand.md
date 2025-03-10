@@ -10,6 +10,9 @@ The module allows users to adjust cooling demand estimates by applying a scaling
 
 This functionality supports urban planners, policymakers, and researchers in developing localized cooling strategies, optimizing energy planning, and ensuring efficient resource allocation for future cooling infrastructure.
 
+The module operates at **NUTS1, NUTS2, NUTS3, LAU2** and **Hectare levels**.
+
+
 **[Go To Top](#top)**
 
 
