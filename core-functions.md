@@ -68,7 +68,7 @@ Each layer comes with the following features ([Figure Layer features](#fig-layer
 ***Figure Layer features***
 
 <a name="fig-layer-features"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure11a_layer_features.png)
+![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/Figure_core_funtions_layers_cm_labelled.png)
 
 
 ### Buildings
