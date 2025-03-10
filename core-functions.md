@@ -120,7 +120,7 @@ One of the core functions of this Tool is to calculate and visualize different i
 3. Policy
 4. Finance
 
-The CMs that are currently available for use are listed below (See [Figure Calculation Modules](#fig-calc-modules)). Each module is available at certain "Selectable area" (i.e. administrative boundary level). For example,  
+The CMs that are currently available for use are listed below (See [Figure Calculation Modules](#fig-calc-modules)). Each module is available at certain "Selectable area" (i.e. administrative boundary level). For example, CM Demand management work only at NUTS1 level, thus, it is not selectable (in red) when NUTS2 level is active. The level at which each CM operates is indicated in the "Introduction" section of each CM description.  
 
 The detailed CM descriptions are provided in the respective sections that can be accessed by clicking on the CM names.
 
