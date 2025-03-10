@@ -14,7 +14,7 @@ This page provides instructions on how to access the CoolLIFE Tool and introduce
 
 You can access the CoolLIFE Tool via the following link: 👉 [https://tool.coollifeproject.eu](https://tool.coollifeproject.eu)
 
-The CoolLIFE GUI features a GIS-based interface designed for intuitive interaction. Upon opening the toolbox, you’ll first encounter the disclaimer page (see [***Figure Initial page of the CoolLIFE Tool***](#fig-initial-page)), which provides:
+The CoolLIFE GUI features a GIS-based interface designed for intuitive interaction. Upon opening the toolbox, you’ll first encounter the disclaimer page (see [Figure Initial page of the CoolLIFE Tool](#fig-initial-page)), which provides:
 
 - A disclaimer message
 - Information on supported browsers
@@ -51,7 +51,7 @@ The user interface is immediately divided into three distinct sections:
 
 3. [**Top Toolbar**](#Top-Toolbar): features tools for searching locations, recentering the map, accessing relevant resources, and managing user profiles with login options.
 
-[***Figure User interface and layout of the toolbars***](#fig-interface-layout) below shows the user interface and the toolbars of the CoolLIFE Tool.
+[Figure User interface and layout of the toolbars](#fig-interface-layout) below shows the user interface and the toolbars of the CoolLIFE Tool.
 
 ***Figure User interface and layout of the toolbars***
 
