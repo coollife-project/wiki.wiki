@@ -11,6 +11,9 @@ The module summarizes information available in EU legislation, as well as in Mem
 By now, information is included for the following EU Member States: Austria, Croatia, France, Germany, Greece, Hungary, Italy and Spain.
 More countries will be added in the coming weeks.
 
+The module operates at **NUTS1 level**.
+
+
 **[Go To Top](#top)**
 
 
