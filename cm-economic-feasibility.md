@@ -124,6 +124,7 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 3. Go to the calculation module tab and select the **CM  Economic Feasibility**.
 4. Now, we provide the **input parameters** to the CM (see [Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1](#fig-cm_econ_nat_input1) and [Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2](#fig-cm_econ_nat_input2)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature. 
 
+    - Enter the **Session name**, e.g. "Czechia national analysis".
     - Select the **Assessment Type** as National as we are performing a National level assessment. The results from the CM could be an input to the National Comprehensive Assessment Report.
     - Select the **passive measure efficiency**. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in Austria up to 2050. The underlying assumptions and passive measure combination details are in the method section above.
     - Select **Diffusion Rates of Active Measures**. Choose 'Moderate Diffusion'. This means we are assessing a scenario where there is a moderate increase in the diffusion of technology until 2050. The underlying assumptions and rates of active measure uptakes are available in the method section above.
@@ -179,23 +180,24 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 3. Go to the calculation module tab and select the **CM-Economic Feasibility**.
 4. Now, we provide the **input parameters** to the CM (see [Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 1](#fig-cm_econ_build_input1) and [Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 2](#fig-cm_econ_build_input2)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
 
+    - Enter the **Session name**, e.g. "Czechia building analysis".
     - Select the **Assessment Type** as Building level as we are performing a building level assessment. 
     - Select the **passive measure efficiency**. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in the Czech Republic. The underlying assumptions and passive measure combination details are in the method section above.
 
     - Select **Diffusion Rates of Active Measures**: Here, for building level assessment, we just select "Yes- the presence of active cooling measure," indicating that the building under consideration has the existence of a cooling supply technology.
-    - Select **Efficiency of Active Measure**: Here, you need to select the type of active measure, which is defined by the efficiency of the technology. A high level of efficiency indicates higher upfront investment but lower operation costs. 
-    - Select the **building type**: Here, you can choose the type of building based on which the space cooling demand for the building is calculated. Multiple residential and non-residential options of building archetypes can be selected.
-    - Enter the **gross floor area of the building**: Here, you need to enter the total gross floor area of your building. 
+    - Select **Efficiency of Active Measure**: Here, you need to select the type of active measure, which is defined by the efficiency of the technology. A high level of efficiency indicates higher upfront investment but lower operation costs. Choose "Moderate Efficiency" for this sample run.
+    - Select the **building type**: Here, you can choose the type of building based on which the space cooling demand for the building is calculated. Multiple residential and non-residential options of building archetypes can be selected. Choose "Multi Family Household".
+    - Enter the **gross floor area of the building**: Here, you need to enter the total gross floor area of your building. Enter 600 rquare meters here. 
     - Define the **discount rate**. For this example, we assume 5%.
     - **Lifetime of the technology and measures** can be adjusted, based on literature and average value define this as 10 years for this example.
 
 ***Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 1***
 <a name="fig-cm_econ_build_input1"></a>
-<img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_econ_feasibility_building_input1.png">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_building_input1.png">
 
 ***Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 2***
 <a name="fig-cm_econ_build_input2"></a>
-<img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_econ_feasibility_building_input2.png">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_building_input2.png">
 
 
 5. **Run the CM**
@@ -218,12 +220,12 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 
 ***Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators***
 <a name="fig-cm_econ_build_output1"></a>
-<img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_econ_feasibility_building_results_indicators.png">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_building_results_indicators.png">
 
 
 ***Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts***
 <a name="fig-cm_econ_build_output2"></a>
-<img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_econ_feasibility_building_results_charts.png">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_building_results_charts.png">
 
 
 **[Go To Top](#top)**
