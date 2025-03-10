@@ -117,17 +117,19 @@ The following outputs will be obtained from this analysis.
 
 ### National Level
 
-Here, the sample run of the calculation module for Austria is performed on a national level. 
+Here, the sample run of the calculation module for Czech Republic (Czechia) is performed on a national level. 
 
-1. **Area type selection**: Select the NUTS0 on the top right area selection option.
-2. **Region Selection option**: Select the NUTS0 region Austria.
-3. Go to the calculation module tab and select the **CM-Economic Feasibility**.
+1. **Area type selection**: Select the NUTS1 on the top right area selection option.
+2. **Region Selection option**: Select the NUTS1 region Czechia.
+3. Go to the calculation module tab and select the **CM  Economic Feasibility**.
 4. Now, we provide the **input parameters** to the CM (see [Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1](#fig-cm_econ_nat_input1) and [Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2](#fig-cm_econ_nat_input2)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature. 
 
     - Select the **Assessment Type** as National as we are performing a National level assessment. The results from the CM could be an input to the National Comprehensive Assessment Report.
     - Select the **passive measure efficiency**. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in Austria up to 2050. The underlying assumptions and passive measure combination details are in the method section above.
     - Select **Diffusion Rates of Active Measures**. Choose 'Moderate Diffusion'. This means we are assessing a scenario where there is a moderate increase in the diffusion of technology until 2050. The underlying assumptions and rates of active measure uptakes are available in the method section above.
     - Select **Active Measure Efficiency**. Choose 'High Efficiency'. This means we are assessing a scenario where there is considerable improvement in the efficiency of the active cooling technology. The underlying assumptions and rates of active measure efficiency improvements are available in the method section above.
+    - Select the **Building type** in [m^2]. Choose 'Single-family household'. 
+    - Enter the **Building Floor Area**, let's say 500 m^2.
     - Define the **discount rate**. For this example, we assume 5%.
     - **Lifetime of the technology and measures** can be adjusted, based on literature and average value define this as 10 years for this example.
 
