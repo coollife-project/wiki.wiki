@@ -46,7 +46,7 @@ There are two main categories of layers:
 
 2.  **Calculation Module Layers** ([Figure Calculation layer](#fig-calc-tools)) appear after running a calculation (in the Calclucation Module) and contain continuous data.
 
-More information about each Layer type can be accessed via [Figure Layers information](#fig-layers-info)
+More information about each Layer type can be accessed via [Figure Layers information](#fig-layers-info).
 
 ***Figure Raster layers***
 
@@ -59,18 +59,18 @@ More information about each Layer type can be accessed via [Figure Layers inform
 <a name="fig-calc-tools"></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/Figure_core_funtions_layers_results.png)
 
-Each layer comes with the following features ([Figure Layer features](#fig-layer-features)):
+***Figure Layer features***
+
+<a name="fig-layers-info"></a>
+![core-functions-layers-info](https://github.com/coollife-project/wiki/raw/main/assets/Figure_core_funtions_layers_info_labelled.png)
+
+Each layer comes with the following features ([Figure Layers information](#fig-layers-info)):
 
 - **Layer legend**: Displays the legend of the layer.
 - **Information**: Provides a link to the GitLab repository with more detailed information about the data.
 - **Download Dataset**: Allows downloading the default dataset for the layer.
 - **Download Layer**: Enables downloading the specific data of the selected layer.
 
-
-***Figure Layer features***
-
-<a name="fig-layer-features"></a>
-![core-functions-layers-features](https://github.com/coollife-project/wiki/raw/main/assets/Figure_core_funtions_layers_cm_labelled.png)
 
 
 ### Buildings
