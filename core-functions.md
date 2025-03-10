@@ -26,7 +26,7 @@ Two further functions are available on the left sidebar after selecting the work
 
 ***Figure Selection tool - example of using square selection tool by hectare***
 <a name="fig-selection-tool"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
+![core-functions-selection-tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure8_selection_tool.png)
 
 
 **[Go To Top](#top)**
@@ -49,7 +49,7 @@ There are two main categories of layers:
 ***Figure Raster layers***
 
 <a name="fig-raster-layers"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/Figure_core_funtions_layers_legend.png)
+![core-functions-layers](https://github.com/coollife-project/wiki/raw/main/assets/Figure_core_funtions_layers_legend.png)
 
 
 ***Figure Calculation layers***
@@ -68,7 +68,7 @@ Each layer comes with the following features ([Figure Layer features](#fig-layer
 ***Figure Layer features***
 
 <a name="fig-layer-features"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/Figure_core_funtions_layers_cm_labelled.png)
+![core-functions-layers-features](https://github.com/coollife-project/wiki/raw/main/assets/Figure_core_funtions_layers_cm_labelled.png)
 
 
 ### Buildings
@@ -145,7 +145,7 @@ The CMs that are currently available for use are listed below (See [Figure Calcu
 ***Figure Calculation Modules***
 
 <a name="fig-calc-modules"></a>
-![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure12_calculation_modules.png)
+![core-functions-cms](https://github.com/coollife-project/wiki/raw/main/assets/Figure_core_funtions_calculation_modules.png)
 
 **[Go To Top](#top)**
 
