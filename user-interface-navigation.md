@@ -88,7 +88,7 @@ Under **Tools**, two additional functions are available:
 
 Under **Layers** tab, the user can select the indicator of interest. The results for the selected area will be visuaized on the map and the legend is available under each Layer. The numerical values are also available under Load Results (Tools tab).  
 
-Under each **Calculation Module** [CMs](#cm-space-cooling-demand.md), the user can access the relevant Wiki-page to learn about how to use the CM (see [Figure Wiki-link](#fig-wiki-link)).
+Under each **Calculation Module**, the user can access the relevant Wiki-page to learn about how to use the CM (see [Figure Wiki-link](#fig-wiki-link)).
 
 ***Figure Wiki-link within Calculation Modules (CMs)***
 
