@@ -51,6 +51,7 @@ There are two main categories of layers:
 <a name="fig-raster-layers"></a>
 ![selection_tool](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure9b_layers.png)
 
+
 ***Figure Calculation layers***
 
 <a name="fig-calc-tools"></a>
@@ -62,6 +63,7 @@ Each layer comes with the following features ([Figure Layer features](#fig-layer
 - **Information**: Provides a link to the GitLab repository with more detailed information about the data.
 - **Download Dataset**: Allows downloading the default dataset for the layer.
 - **Download Layer**: Enables downloading the specific data of the selected layer.
+
 
 ***Figure Layer features***
 
