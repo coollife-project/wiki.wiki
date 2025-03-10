@@ -56,10 +56,10 @@ The user can select whether these should be displayed or not.
 
 The user can select whether these should be displayed or not. If yes is selected, further inputs are needed under the '**BASIC INPUTS**' section
 
-_**Figure CM - Comfort lifestyle and user behaviour, Inputs**_
+**Figure CM - Comfort lifestyle and user behaviour, Inputs**
 
-![Inputs](https://github.com/user-attachments/assets/232a1c21-531b-496e-a50e-f9192a643ad8)
-
+<a name="fig-cm_comfort_input"></a>
+<img src="https://github.com/user-attachments/assets/232a1c21-531b-496e-a50e-f9192a643ad8">
 
 
 Under the 'BASIC INPUTS' section, first, the users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest, or they would like to see all case studies regardless of the geographical context.
@@ -67,6 +67,7 @@ Under the 'BASIC INPUTS' section, first, the users can determine whether they wo
 Then, the user can filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select to display all of the interventions.
 
 The *type of behaviour* explains what behaviour was the subject of the intervention. This can be selected from the following list:
+
 - thermostat setpoints,
 - shading and lighting,
 - adaptation,
@@ -75,6 +76,7 @@ The *type of behaviour* explains what behaviour was the subject of the intervent
 - space use.  
 
 The *building type* categories have been aligned with the available case studies, and can be selected from:
+
 - residential,
 - office,
 - public,
@@ -83,6 +85,7 @@ The *building type* categories have been aligned with the available case studies
 - unspecified.
 
 The *intervention type* categories have been aligned with the literature review done within the project, and can be selected from:
+
 - feedback and information,
 - monetary incentives,
 - nudges,
@@ -90,19 +93,22 @@ The *intervention type* categories have been aligned with the literature review 
 
 Based on the selected combination, information regarding the successful interventions will be displayed on the indicator tab. 
 
-_**Figure CM - Comfort lifestyle and user behaviour, Basic inputs - First part**_
+**Figure CM - Comfort lifestyle and user behaviour, Basic inputs - First part**
 
-![Basic_inputs](https://github.com/user-attachments/assets/d9966aef-63aa-4d44-bfc1-7a9804705121)
+<a name="fig-cm_comfort_basic_input1"></a>
+<img src="https://github.com/user-attachments/assets/d9966aef-63aa-4d44-bfc1-7a9804705121">
 
-_**Figure CM - Comfort lifestyle and user behaviour, Basic inputs - Second part**_
+**Figure CM - Comfort lifestyle and user behaviour, Basic inputs - Second part**
 
-![Basic_inputs2](https://github.com/user-attachments/assets/1fada50a-d4e5-4291-b15f-5c5024ece0e0)
+<a name="fig-cm_comfort_basic_input2"></a>
+<img src="https://github.com/user-attachments/assets/1fada50a-d4e5-4291-b15f-5c5024ece0e0">
 
 Finally, the layer used for the relating the NUTS ID of a particular location to the database is displayed.
 
-_**Figure CM - Comfort lifestyle and user behaviour, Layer inputs**_
+**Figure CM - Comfort lifestyle and user behaviour, Layer inputs**
 
-![layer_inputs](https://github.com/user-attachments/assets/e80d2b90-07f8-419c-82dc-716e2fb250cb)
+<a name="fig-cm_comfort_layer_input"></a>
+<img src="https://github.com/user-attachments/assets/e80d2b90-07f8-419c-82dc-716e2fb250cb">
 
 **[Go To Top](#top)**
 
