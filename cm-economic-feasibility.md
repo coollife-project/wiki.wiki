@@ -12,6 +12,7 @@ This module offers two types of assessments:
 - **Building-level assessment**: for property owners to evaluate cooling demand reductions and associated costs at an individual building scale.
 
 The module works at **NUTS1** and **Building levels**. 
+
 **[Go To Top](#top)**
 
 
