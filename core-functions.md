@@ -117,8 +117,8 @@ The following climate data layers are available in the CoolLIFE Tool:
 
 One of the core functions of this Tool is to calculate and visualize different indicators important for cooling planning. The calculation modules are structured into four main thematic categories:
 
-1. District Heating/Cooling 
-2. Demand
+1. Cooling
+2. District Heating and Cooling 
 3. Policy
 4. Finance
 
