@@ -165,26 +165,26 @@ Indicators are shown in the Indicators tab.
 For the traditional practices two types of practices were found. 
 
 **Figure CM - Comfort lifestyle and user behaviour, Outputs - Traditional practices**
-<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_results_charts.png" width="400">
-https://github.com/user-attachments/assets/aa16a021-38de-442b-a984-aac18f3b8d0a)
+<img src="https://github.com/user-attachments/assets/aa16a021-38de-442b-a984-aac18f3b8d0a">
+
 
 For the country specific thermal expectations the user can see, that in new residential buildings, no space cooling is considered as a baseline. The recommended indoor temperatures are between 25 °C-27 °C.
 
 **Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Thermal expectations - legislative**
-<img src="https://github.com/user-attachments/assets/229c2209-a104-4116-b385-67e23b2d7300" width="400">
+<img src="https://github.com/user-attachments/assets/229c2209-a104-4116-b385-67e23b2d7300">
 
 The preferred temperatures within the dwellings are provided in the Charts tab. The pie chart shows the percentage of households within the residential sector of the selected country, who prefer a certain indoor temperature within their home.
 
 **Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Thermal expectations - empirical**
-<img src="https://github.com/user-attachments/assets/b1f1ad17-2982-494e-ba3e-87f4ef21b4fb" width="400">
+<img src="https://github.com/user-attachments/assets/b1f1ad17-2982-494e-ba3e-87f4ef21b4fb">
 
 **Figure CM - Comfort lifestyle and user behaviour, Outputs: Charts - Thermal expectations - empirical**
-<img src="https://github.com/user-attachments/assets/8fbf3add-6cf3-4182-bb34-9ebd0beadd8d" width="400">
+<img src="https://github.com/user-attachments/assets/8fbf3add-6cf3-4182-bb34-9ebd0beadd8d">
 
 Two behavioural interventions are displayed within the Indicators tab for the given inputs, each with four rows. 
 
 **Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Interventions**
-<img src="https://github.com/user-attachments/assets/ededfb17-322d-493a-98b1-79345baae11a" width="400">
+<img src="https://github.com/user-attachments/assets/ededfb17-322d-493a-98b1-79345baae11a">
 
 ### Multiple countries
 
