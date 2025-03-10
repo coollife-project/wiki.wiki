@@ -120,7 +120,9 @@ One of the core functions of this Tool is to calculate and visualize different i
 3. Policy
 4. Finance
 
-The CMs that are currently available for use are listed below (See [Figure Calculation Modules](#fig-calc-modules)). Their detailed descriptions are provided in the respective sections that can be accessed by clicking on the CM names.
+The CMs that are currently available for use are listed below (See [Figure Calculation Modules](#fig-calc-modules)). Each module is available at certain "Selectable area" (i.e. administrative boundary level). For example,  
+
+The detailed CM descriptions are provided in the respective sections that can be accessed by clicking on the CM names.
 
 1. **Cooling**
 
