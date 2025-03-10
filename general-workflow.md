@@ -33,6 +33,9 @@ The first two options will select working area that corresponds to administrativ
     - [Comfort Lifestyle and User Behaviour](cm-comfort-lifestyle-and-user-behaviour.md)
     - [Technologies and Measures](cm-technologies-and-measures.md)
     - [Demand-side management/demand-response](cm-demand-side-management-demand-response.md)
+    - [District Cooling](cm-district-cooling.md)
+    - [Policy](extra-legal-and-regulatory-aspects.md)
+    - [Finance](extra-financial-instruments.md)
 
 In general, you should insert the 'Session name', define the input parameters (i.e. INPUTS) and input layers, and 'RUN CM'. 
 
