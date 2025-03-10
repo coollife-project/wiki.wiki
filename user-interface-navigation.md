@@ -81,14 +81,14 @@ Upon selecting a respective icon on the Left Toolbar, a side panel appears on th
 <a name="fig-left-panel"></a>
 ![left_panel](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure3_left_side_pane.png)
 
-Under "Tools", two additional functions are available:
+Under **Tools**, two additional functions are available:
 
 - ***Load Results***: Shows the Results from the selected Layers and CMs run. 
 - ***Remove Selection***: clears the selection of the region.
 
-Under Layer tab, the user can select the indicator of interest. 
+Under **Layers** tab, the user can select the indicator of interest. The results for the selected area will be visuaized on the map and the legend is available under each Layer. The numerical values are also available under Load Results (Tools tab).  
 
-Under each Calculation Module, the user can access the relevant Wiki-page (see [Figure Wiki-link](#fig-wiki-link)).
+Under each **Calculation Module** [CMs](#cm-space-cooling-demand.md), the user can access the relevant Wiki-page to learn about how to use the CM (see [Figure Wiki-link](#fig-wiki-link)).
 
 ***Figure Wiki-link within Calculation Modules (CMs)***
 
