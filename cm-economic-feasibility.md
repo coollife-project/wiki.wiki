@@ -11,7 +11,7 @@ This module offers two types of assessments:
 - **National-level assessment**: for policymakers and energy planners to analyze policy scenarios and investment strategies, focusing on the evolution of cooling demand and associated costs.
 - **Building-level assessment**: for property owners to evaluate cooling demand reductions and associated costs at an individual building scale.
 
-The module works at **NUTS1** and **Building levels**. 
+The module works at **NUTS1**,**NUTS2**,**NUTS3** and **LAU2**. However it is to be noted that irrespective of the geographical selection, results are presented as national level average. The analysis can be done either to acquire **National level' aggregated results or on **Building levels** for specific building types. 
 
 **[Go To Top](#top)**
 
