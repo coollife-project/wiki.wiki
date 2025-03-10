@@ -16,6 +16,11 @@ The information displayed in the calculation module supports sustainable space c
 
 By learning from the CM results, policymakers can make more informed decisions when setting up new strategies and programs. 
 
+The module works at **NUTS1 level**. 
+
+**[Go To Top](#top)**
+
+
 ## Method
 After selecting a location, the tool filters and displays the following types of information:
 
