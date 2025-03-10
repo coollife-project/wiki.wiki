@@ -10,6 +10,8 @@ Each scheme is classified and provided with details per country, level (European
 
 For private schemes, if a suitable instrument is not currently available, it is interesting to note that anyway the credit and investment institutes listed in the mapping are engaged in green finance and could offer other options or be open to bilateral negotiations.
 
+The module operates at **NUTS1 level**.
+
 **[Go To Top](#top)**
 
 ## Method 
