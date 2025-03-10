@@ -7,6 +7,8 @@ This page provides an overview of the methodology, inputs, and outputs of the Sp
 
 The calculation is based on Cooling Degree Days (CDD) and predefined SC demand relationships, enabling users to explore different diffusion rates, technology efficiencies, and mitigation strategies. The module also supports scenario-based assessments, helping policymakers, planners, and researchers understand the effects of cooling adoption and efficiency improvements on overall energy demand.
 
+The module works at **NUTS1 level**.
+
 **[Go To Top](#top)**
 
 
