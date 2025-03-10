@@ -93,19 +93,19 @@ The *intervention type* categories have been aligned with the literature review 
 
 Based on the selected combination, information regarding the successful interventions will be displayed on the indicator tab. 
 
-**Figure CM - Comfort lifestyle and user behaviour, Basic inputs - First part**
+***Figure CM - Comfort lifestyle and user behaviour, Basic inputs - First part***
 
 <a name="fig-cm_comfort_basic_input1"></a>
 <img src="https://github.com/user-attachments/assets/d9966aef-63aa-4d44-bfc1-7a9804705121">
 
-**Figure CM - Comfort lifestyle and user behaviour, Basic inputs - Second part**
+***Figure CM - Comfort lifestyle and user behaviour, Basic inputs - Second part***
 
 <a name="fig-cm_comfort_basic_input2"></a>
 <img src="https://github.com/user-attachments/assets/1fada50a-d4e5-4291-b15f-5c5024ece0e0">
 
 Finally, the layer used for the relating the NUTS ID of a particular location to the database is displayed.
 
-**Figure CM - Comfort lifestyle and user behaviour, Layer inputs**
+***Figure CM - Comfort lifestyle and user behaviour, Layer inputs***
 
 <a name="fig-cm_comfort_layer_input"></a>
 <img src="https://github.com/user-attachments/assets/e80d2b90-07f8-419c-82dc-716e2fb250cb">
@@ -121,6 +121,7 @@ Information for thermal expectations represented by legislative and standard val
 Additionally, preferred indoor temperatures in summer for residential buildings, where available, are displayed in the Charts tab. The current version of the tool includes these values for Germany, France, Spain and Hungary, aligned with the availability of results from representative surveys.
 
 For the interventions, the displayed data contains a more detailed description of the intervention, diplayed as four rows in the indicator tab: 
+
 - more detailed desciption of the successful intervention strategy,
 - details on the results of the behavioural change, 
 - the geographical context of the case studies, 
@@ -164,33 +165,43 @@ Indicators are shown in the Indicators tab.
 
 For the traditional practices two types of practices were found. 
 
-**Figure CM - Comfort lifestyle and user behaviour, Outputs - Traditional practices**
+***Figure CM - Comfort lifestyle and user behaviour, Outputs - Traditional practices***
+
+<a name="fig-cm_comfort_output_traditional_practices"></a>
 <img src="https://github.com/user-attachments/assets/aa16a021-38de-442b-a984-aac18f3b8d0a">
 
 
 For the country specific thermal expectations the user can see, that in new residential buildings, no space cooling is considered as a baseline. The recommended indoor temperatures are between 25 °C-27 °C.
 
-**Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Thermal expectations - legislative**
+***Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Thermal expectations - legislative***
+
+<a name="fig-cm_comfort_output_thermal_expect_legislative"></a>
 <img src="https://github.com/user-attachments/assets/229c2209-a104-4116-b385-67e23b2d7300">
 
 The preferred temperatures within the dwellings are provided in the Charts tab. The pie chart shows the percentage of households within the residential sector of the selected country, who prefer a certain indoor temperature within their home.
 
-**Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Thermal expectations - empirical**
+***Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Thermal expectations - empirical***
+
+<a name="fig-cm_comfort_output_thermal_expect_empirical"></a>
 <img src="https://github.com/user-attachments/assets/b1f1ad17-2982-494e-ba3e-87f4ef21b4fb">
 
-**Figure CM - Comfort lifestyle and user behaviour, Outputs: Charts - Thermal expectations - empirical**
+***Figure CM - Comfort lifestyle and user behaviour, Outputs: Charts - Thermal expectations - empirical***
+
+<a name="fig-cm_comfort_output_thermal_expect_legislative"></a>
 <img src="https://github.com/user-attachments/assets/8fbf3add-6cf3-4182-bb34-9ebd0beadd8d">
 
 Two behavioural interventions are displayed within the Indicators tab for the given inputs, each with four rows. 
 
-**Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Interventions**
+***Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Interventions***
+
 <img src="https://github.com/user-attachments/assets/ededfb17-322d-493a-98b1-79345baae11a">
 
 ### Multiple countries
 
 When multiple countries are selected, the results are displayed in a consecutive way:
 
-**Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Multiple countries*
+***Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Multiple countries***
+
 <img src="https://github.com/user-attachments/assets/14b7abfc-5f9d-442e-9cf2-3fb88abd9f6b">
 
 ## How To Cite
