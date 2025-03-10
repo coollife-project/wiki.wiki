@@ -59,9 +59,9 @@ On the Right Toolbar, choose NUTS2 (Vienna as a province) or NUTS3 (Vienna as a 
 
 Use the "Go To Place" search bar to locate Vienna and select the city.
 
-### Step 3: Choose a layer of interest
+### Step 3: Choose the layer of interest
 
-Click on the "Layers" button to open the "Layers" window.
+Click on the "Layers" button to open the "Layers" window. 
 
 ### Step 4: Access the Calculation Module
 
@@ -69,7 +69,7 @@ Click on the "Calculation Module" tab. In the list of calculation modules, selec
 
 ### Step 5: Configure and Run the Calculation
 
-In the CM interface, write a session name. Then enter the Multiplication Factor to scale up or down the cooling demand. By default, the scaling factor is set to 1 (no change). Adjust this value as needed, then press "RUN CM". See [Figure CM - Space cooling Demand, Input](#fig-cm-space-cooling-input).
+In the CM interface, write a session name. Then enter the Multiplication Factor to scale up or down the cooling demand. By default, the scaling factor is set to 1 (no change). Adjust this value as needed. Select the Layer input, e.g. Cooling density total. Then press "RUN CM". See [Figure CM - Space cooling Demand, Input](#fig-cm-space-cooling-input). 
 
 ***Figure CM - Space cooling Demand, Input***
 <a name="fig-cm-space-cooling-input"></a>
