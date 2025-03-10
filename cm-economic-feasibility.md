@@ -187,9 +187,12 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
     - Select **Diffusion Rates of Active Measures**: Here, for building level assessment, we just select "Yes- the presence of active cooling measure," indicating that the building under consideration has the existence of a cooling supply technology.
     - Select **Efficiency of Active Measure**: Here, you need to select the type of active measure, which is defined by the efficiency of the technology. A high level of efficiency indicates higher upfront investment but lower operation costs. Choose "Moderate Efficiency" for this sample run.
     - Select the **building type**: Here, you can choose the type of building based on which the space cooling demand for the building is calculated. Multiple residential and non-residential options of building archetypes can be selected. Choose "Multi Family Household".
-    - Enter the **gross floor area of the building**: Here, you need to enter the total gross floor area of your building. Enter 600 rquare meters here. 
+
+    - Enter the **gross floor area of the building**: Here, you need to enter the total gross floor area of your building. Enter 600 square meters here. 
     - Define the **discount rate**. For this example, we assume 5%.
     - **Lifetime of the technology and measures** can be adjusted, based on literature and average value define this as 10 years for this example.
+
+Note: If in case you encounter an error in the Building level run of the CM, this is because the building stock data for this building type is missing in the database. This will updated when improved data is acquired. For now, we suggest using other similar building types to obtain tentative results. 
 
 ***Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 1***
 <a name="fig-cm_econ_build_input1"></a>
