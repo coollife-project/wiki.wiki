@@ -114,10 +114,11 @@ The following outputs will be obtained from this analysis.
 ## Sample Run
 
 ### National Level
+
 Here, the sample run of the calculation module for Austria is performed on a national level. 
 
-1. **Area type selection**: Select the NUTS1 on the top right area selection option.
-2. **Region Selection option**: Select the NUTS1 region Praha.
+1. **Area type selection**: Select the NUTS0 on the top right area selection option.
+2. **Region Selection option**: Select the NUTS0 region Austria.
 3. Go to the calculation module tab and select the **CM-Economic Feasibility**.
 4. Now, we provide the **input parameters** to the CM (see [Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1](#fig-cm_econ_nat_input1) and [Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2](#fig-cm_econ_nat_input2)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature. 
 
