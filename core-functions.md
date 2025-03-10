@@ -46,6 +46,8 @@ There are two main categories of layers:
 
 2.  **Calculation Module Layers** ([Figure Calculation layer](#fig-calc-tools)) appear after running a calculation (in the Calclucation Module) and contain continuous data.
 
+More information about each Layer type can be accessed via [Figure Layers information](#fig-layers-info)
+
 ***Figure Raster layers***
 
 <a name="fig-raster-layers"></a>
