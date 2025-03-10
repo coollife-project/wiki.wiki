@@ -163,11 +163,11 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 
 ***Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators***
 <a name="fig-cm_econ_nat_output1"></a>
-<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_results_indicators.png" width="600">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_results_indicators.png" width="400">
 
 ***Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts***
 <a name="fig-cm_econ_nat_output2"></a>
-<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_results_charts.png" width="600">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_results_charts.png" width="400">
 
 **[Go To Top](#top)**
 
