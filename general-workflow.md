@@ -45,6 +45,7 @@ View Results on the map interface and in the Results pane on the right. The resu
 <a name="fig-workflow-results-indicators-charts"></a>
 ![cm_cooling_demand](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure13_results_indicators_charts.png)
 
+The user should refer to section [How to Apply the CoolLIFE Tool](user-story-1-sc-integration-in-the-energy-efficiency-sector.md) to learn more about the different ways in which this CoolLIFE Tool could be used. 
 
 **[Go To Top](#top)**
 
