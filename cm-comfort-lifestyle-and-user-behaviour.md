@@ -184,14 +184,14 @@ The preferred temperatures within the dwellings are provided in the Charts tab. 
 Two behavioural interventions are displayed within the Indicators tab for the given inputs, each with four rows. 
 
 **Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Interventions**
-<img src="https://github.com/user-attachments/assets/ededfb17-322d-493a-98b1-79345baae11a" width=400">
+<img src="https://github.com/user-attachments/assets/ededfb17-322d-493a-98b1-79345baae11a" width="400">
 
 ### Multiple countries
 
 When multiple countries are selected, the results are displayed in a consecutive way:
 
 **Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Multiple countries*
-<img src="https://github.com/user-attachments/assets/14b7abfc-5f9d-442e-9cf2-3fb88abd9f6b" width="400">
+<img src="https://github.com/user-attachments/assets/14b7abfc-5f9d-442e-9cf2-3fb88abd9f6b">
 
 ## How To Cite
 
