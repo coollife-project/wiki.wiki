@@ -19,7 +19,7 @@ The information displayed in the calculation module supports sustainable space c
 
 By learning from the CM results, policymakers can make more informed decisions when setting up new strategies and programs. 
 
-The module works at **NUTS1 level**. 
+The module can be accessed on multiple scales: **NUTS1 - NUTS3, LAU and Hectare levels**. The user can select one or more territorial areas from the map using the selection tool. Regardless of the selected scale, the information returned corresponds to the Member State level.
 
 **[Go To Top](#top)**
 
@@ -31,8 +31,6 @@ After selecting a location, the tool filters and displays the following types of
 - summer thermal comfort expectations of the building occupants, demonstrated through legislative and standard based setpoints or overheating limits, 
 - summer thermal comfort expectations reported in empirical studies, 
 - successful intervention strategies that have proven to lead to increased acceptance of the thermal environment, or reduction of space cooling demand. 
-
-The CM is available on multiple scales. The user can select one or more territorial areas from the map using the selection tool. The calculation module is available on the NUTS1 - NUTS3, LAU and Hectare levels. The result provided correspond to the country level. 
 
 When selecting locations in multiple countries, the tool will display results for all of these. The user can compare different country specific lifestyle and user behaviour approaches towards the provision of comfortable thermal environment in summer, which helps policy makers in finding appropriate strategies. 
 
