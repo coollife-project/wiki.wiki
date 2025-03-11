@@ -11,9 +11,11 @@ As part of human adaptation to hot temperatures (mainly in regions in a warmer c
 
 The information displayed in the calculation module supports sustainable space cooling strategies through the following:
 
+
 - **raise awareness** on the passive and occupant behavioural measures which are applied successfully in a particular location,
 - **provide examples** of successful behavioural interventions that can be implemented on a wider scale,
 - **provide comparison** of thermal comfort expectations in different regions.
+
 
 By learning from the CM results, policymakers can make more informed decisions when setting up new strategies and programs. 
 
