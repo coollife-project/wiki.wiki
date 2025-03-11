@@ -10,6 +10,7 @@ Additionally, **active behavioural SC interventions and adaptive routine practic
 As part of human adaptation to hot temperatures (mainly in regions in a warmer climatic zone), traditional practices passed down through generations have been mainly focused on features of the building design that helped people to live comfortably in the hot periods of the year. In the context of climate change, learning from other countries that have already adapted successful strategies can help face the new challenges in sustainable space cooling.
 
 The information displayed in the calculation module supports sustainable space cooling strategies through the following:
+
 - **raise awareness** on the passive and occupant behavioural measures which are applied successfully in a particular location,
 - **provide examples** of successful behavioural interventions that can be implemented on a wider scale,
 - **provide comparison** of thermal comfort expectations in different regions.
