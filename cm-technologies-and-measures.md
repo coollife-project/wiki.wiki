@@ -120,7 +120,7 @@ For each sector you want to adress in the study, you must:
 
 * Set the Seasonnal Energy Efficiency Ratio (SEER) of the space cooling technologies stock. By default, the EU-27 average value is taken.
 
-* Set the scenario of active and passive measures uptake by the buildings occupants: no measure, low adoption or high adoption (see "Method" and "Input parameters" sections above. By default, "no measure" scenario is considered.
+* Set the scenario of active and passive measures uptake by the buildings occupants: no measure, low adoption or high adoption (see "Method" and [Input parameters](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#input-parameters) sections above. By default, "no measure" scenario is considered.
 
 _**Step 5: run the CM**_
 
