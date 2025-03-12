@@ -124,7 +124,7 @@ For each sector you want to adress in the study, you must:
 
 _**Step 5: run the CM**_
 
-The outputs are displayed in the "Results" section which shows all the outputs described in the section "output" above. If both buildings sector are adressed in the same run, the outputs are displayed together in the same results section.
+The outputs are displayed in the "Results" section which shows all the outputs described in the section [Outputs](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#outputs) above. If both buildings sector are adressed in the same run, the outputs are displayed together in the same results section.
 
 
 
