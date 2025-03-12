@@ -98,13 +98,13 @@ The calculation module shows the following indicators:
 
 ## Sample Run
 
-_**Step 1: area selection**_
+_**Step 1: Area selection**_
 
 Select the scale of the study : the CM works at NUTS1, NUTS2, NUTS2, LAU2 as well as hectare level. 
 
 Select the area of the study : the selection tool available in the “Tools” section on the left enables you to select specific study areas. 
 
-_**Step 2: open the CM tab**_
+_**Step 2: Open the CM tab**_
 
 Go to Calculation Module Tab and select "CM - Technologies & Measures"
 
@@ -120,7 +120,7 @@ For each sector you want to adress in the study, you must:
 
 * Set the Seasonnal Energy Efficiency Ratio (SEER) of the space cooling technologies stock. By default, the EU-27 average value is taken.
 
-* Set the scenario of active and passive measures uptake by the buildings occupants: no measure, low adoption or high adoption (see "Method" and [Input parameters](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#input-parameters) sections above. By default, "no measure" scenario is considered.
+* Set the scenario of active and passive measures uptake by the buildings occupants: no measure, low adoption or high adoption (see [Method](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#method) and [Input parameters](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#input-parameters) sections above. By default, "no measure" scenario is considered.
 
 _**Step 5: run the CM**_
 
