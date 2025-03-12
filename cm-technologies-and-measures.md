@@ -110,11 +110,11 @@ Go to Calculation Module Tab and select "CM - Technologies & Measures"
 
 _**Step 3: Building sector selection**_
 
-Select the sector you want to study : residential, non-residential or both sectors. By default, the residential sector is selected.
+Select the sector you want to cover : residential, non-residential or both sectors. By default, the residential sector is selected.
 
 _**Step 4: Input data information**_
 
-For each sector you want to adress in the study, you must:
+For each sector you want to cover in the study, you must:
 
 * Set the rate of the floor area which is equiped by space cooling technologies. By default, the EU-27 average value is taken.
 
@@ -124,7 +124,7 @@ For each sector you want to adress in the study, you must:
 
 _**Step 5: run the CM**_
 
-The outputs are displayed in the "Results" section which shows all the outputs described in the section [Outputs](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#outputs) above. If both buildings sector are adressed in the same run, the outputs are displayed together in the same results section.
+The outputs are displayed in the "Results" section which shows all the outputs described in the section [Outputs](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#outputs) above. If both buildings sector are covered in the same run, the outputs are displayed together in the same results section.
 
 
 
