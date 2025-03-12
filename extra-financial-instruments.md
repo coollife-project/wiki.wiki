@@ -4,19 +4,38 @@ title: "Extra: Mapping Financial Instruments"
 
 ## Introduction
 
-This module allows accessing the mapping of financial instruments relevant to sustainable space-cooling solutions. The users can filter the mapping per country, including or not the EU-level schemes, per instrument source (public, private or all), or access the whole [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) mapping on the CoolLIFE Website.
+This module allows accessing the mapping of financial instruments relevant to sustainable space-cooling solutions. The users can filter the financial instruments per country, including or not the EU-level schemes, per instrument source (public, private or all), or access the whole [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) mapping on the CoolLIFE Website.
 
 Each scheme is classified and provided with details per country, level (European, National, Regional, Local), Name in English and local language, issuer (public or private), covered sectors (Y= directly ; (Y)= indirectly; blank= not covered), type of instrument, main and additional links, a short description and the last time the page was visited.
 
 For private schemes, if a suitable instrument is not currently available, it is interesting to note that anyway the credit and investment institutes listed in the mapping are engaged in green finance and could offer other options or be open to bilateral negotiations.
 
-The module operates at **NUTS1 level**.
+The module can be accessed on multiple scales: NUTS1 - NUTS3, LAU and Hectare levels. The user can select one or more territorial areas from the map using the selection tool. Regardless of the selected scale, the information returned corresponds to the Member State level.
 
 **[Go To Top](#top)**
 
 ## Method 
 
-TBD
+The methodology for creating a database on financial instruments supporting sustainable space cooling in the EU-27 involved several key steps:
+
+1. **Scope Definition**: The study focused on financing schemes directly related to cooling or energy efficiency improvements for building envelopes, as these measures reduce cooling demand and enhance summer comfort. Schemes targeting space heating without direct cooling impact were excluded.
+
+2. **Literature Review**: An extensive review of existing knowledge and previous studies on financing schemes for heating and cooling (H&C) and building decarbonization was conducted. Sources included policy reports, academic studies, and institutional publications from organizations such as EEFIG, DG Energy, OECD, and the European Investment Bank (EIB).
+
+3. **Data Collection**: Relevant financing schemes were identified through desk research using multiple sources:
+
+    - National policy documents such as National Energy and Climate Plans (NECPs), National Energy Efficiency Action Plans (NEEAPs), Long-Term Renovation Strategies (LTRSs), and Recovery and Resilience Plans (RRPs).
+    - Comprehensive Assessments and existing databases, including ODYSSEE-MURE, EBRD, fi-compass, and OECD repositories.
+    - Lists of national agencies responsible for climate action and funding distribution, including National Energy Agencies, Energy Efficiency Funds, and relevant Ministries.
+
+4. **Structured Desk Research**: A systematic scanning of collected sources was performed, compiling a long list of financing schemes. To ensure completeness, keyword-based searches were conducted in national languages.
+
+5. **Shortlisting and Categorization**: Only currently active schemes were retained. Schemes were classified into public and private funding instruments.
+Key details recorded included scheme name, country, administrative level, target sectors (residential/non-residential), instrument type, duration, and links to relevant sources.
+
+The database distinguished between different types of financial instruments, such as grants, loans, subsidies, guarantees, and tax incentives.
+This structured approach resulted in a comprehensive and up-to-date mapping of financial instruments available for sustainable space cooling across EU-27.
+
 
 **[Go To Top](#top)**
 
@@ -38,7 +57,28 @@ Note: The mapping was last updated in August 2024. Some schemes might have been 
 
 ## Sample Run 
 
-TBD
+** Step 1 - Select the NUTS1 area in the map. Search and click on Slovakia.** 
+
+** Step 2 - Go to Calculation Module Tab and select "Mapping of Financial Instruments". **
+
+** Step 3 - Enter the input parameters. ** 
+
+Name the Session "Slovakia financial instruments". Do no include EU-27 support schemes by selecting 'No'. This way you will see only the national instruments. You can select the type of instruments - public or private. Select private for this example. If none of these are selected, both public and private financial schemes will be demonstrated. 
+ 
+***Figure Financial Instruments Layer - Input parameters***
+
+<a name="fig-cm_finance_input"></a>
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_finance_input.png">
+
+** Step 3 - Run the CM ** 
+
+The results window will pop up on the right. You can download the results as well. 
+
+***Figure Financial Instruments Layer - Results***
+
+<a name="fig-cm_finance_output"></a>
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_finance_results.png">
+
 
 **[Go To Top](#top)**
 
