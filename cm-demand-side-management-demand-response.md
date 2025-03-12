@@ -4,9 +4,9 @@ title: "CM: Demand-side Management/Demand Response"
 
 ## Introduction
 
-The CoolLife Demand-side Management/Demand Response calculation module provides users with quick and accurate impression of cooling demand response potential. The CM is designed to assess the DR potential of cooling demand for a user-defined region by utilizing pre-cooling strategies and the thermal properties of the region’s building stock to provide an analysis of PV self-consumption, where DR is used to shift cooling demand to match PV supply. 
+The CoolLife Demand-side Management/Demand Response calculation module provides users with an impression of cooling demand response potential. The CM is designed to assess the DR potential of cooling demand for a user-defined region by utilizing pre-cooling strategies and the thermal properties of the region’s building stock to provide an analysis of PV self-consumption, where DR is used to shift cooling demand to match PV supply. Archetype data are used to provide a reference building that is considered a new construction (construction period later than 2010), single-family home, which utilizes the floor area and U-values typical of such buildings for each country. A reference day in the summer period (August 2020) was used to assess cooling demand (please note that results will be impacted based on the conditions of the reference day for each country).
 
-The module operates at **NUTS1 level**.
+The module operates at **NUTS0 level**.
 
 **[Go To Top](#top)**
 
