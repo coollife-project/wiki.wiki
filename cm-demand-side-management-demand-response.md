@@ -18,13 +18,19 @@ The CM utilizes a 5R1C model to calculate building cooling demand based on a new
 
 ## Input
 
-User location
+As input, the user simply selects the country (NUTS0) where they would like to evaluate PV matching load shifting.
 
 **[Go To Top](#top)**
 
 ## Output
 
-Chart displaying typical summer day with business as usual (BAU) cooling demand, cooling demand with demand response, and the PV supply curve.
+Three KPIs related to daily energy consumption on a reference summer day are calculated and displayed as outputs, including: 
+
+1. the total daily business as usual (BAU) cooling demand using non-PV load, which assumes no PV system is present, 
+
+2. the total daily cooling demand using non-PV load, which assumes a PV system is present but demand is not optimized to match PV supply
+
+3. finally, the the total daily cooling demand using non-PV load that utilizes demand response load shifting, which assumes a PV system is present and demand is optimized to match PV supply 
 
 **[Go To Top](#top)**
 
