@@ -57,11 +57,11 @@ Note: The mapping was last updated in August 2024. Some schemes might have been 
 
 ## Sample Run 
 
-** Step 1 - Select the NUTS1 area in the map. Search and click on Slovakia.** 
+**Step 1 - Select the NUTS1 area in the map. Search and click on Slovakia.** 
 
-** Step 2 - Go to Calculation Module Tab and select "Mapping of Financial Instruments". **
+**Step 2 - Go to Calculation Module Tab and select "Mapping of Financial Instruments".**
 
-** Step 3 - Enter the input parameters. ** 
+**Step 3 - Enter the input parameters.** 
 
 Name the Session "Slovakia financial instruments". Do no include EU-27 support schemes by selecting 'No'. This way you will see only the national instruments. You can select the type of instruments - public or private. Select private for this example. If none of these are selected, both public and private financial schemes will be demonstrated. 
  
@@ -70,7 +70,7 @@ Name the Session "Slovakia financial instruments". Do no include EU-27 support s
 <a name="fig-cm_finance_input"></a>
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_finance_input.png">
 
-** Step 3 - Run the CM ** 
+**Step 4 - Run the CM** 
 
 The results window will pop up on the right. You can download the results as well. 
 
