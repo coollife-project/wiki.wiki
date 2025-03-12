@@ -36,13 +36,14 @@ Key details recorded included scheme name, country, administrative level, target
 The database distinguished between different types of financial instruments, such as grants, loans, subsidies, guarantees, and tax incentives.
 This structured approach resulted in a comprehensive and up-to-date mapping of financial instruments available for sustainable space cooling across EU-27.
 
+Note: The mapping was last updated in August 2024. Some schemes might have been discontinued and some new schemes might have been launched which are not captured in this mapping. For more detail, please consult the [CoolLIFE D4.2 Review of Financing Schemes](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-D4_2-Review-of-financing-schemes-1.pdf) and the full dataset [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) which list details on the mapping process and references where new schemes might easily be found.
 
 **[Go To Top](#top)**
 
 
 ## Input
 
-The user selects on the map a region at the NUTS1 until LAU2 levels. The CM gets activated in the CM menu and the user can select it. The user then selects in the CM box if the EU-level schemes should be included, and if the schemes should be filtered per public, private or all.
+The user can select whether the EU-level schemes should be included, and if the schemes should be filtered per public, private or all.
 
 **[Go To Top](#top)**
 
@@ -51,7 +52,6 @@ The user selects on the map a region at the NUTS1 until LAU2 levels. The CM gets
 
 Running the CM provides in the result box the total number of schemes, the link to the overall mapping and all the scheme titles for the filtered region/selection. An additional layer can be found in the layer tab, which can be downloaded as a zip file, including a selection-specific Excel and CSV file.
 
-Note: The mapping was last updated in August 2024. Some schemes might have been discontinued and some new schemes might have been launched which are not captured in this mapping. For more detail, please consult the [CoolLIFE D4.2 Review of Financing Schemes](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-D4_2-Review-of-financing-schemes-1.pdf) and the full dataset [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) which list details on the mapping process and references where new schemes might easily be found.
 
 **[Go To Top](#top)**
 
