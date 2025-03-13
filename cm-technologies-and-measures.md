@@ -98,31 +98,29 @@ The calculation module shows the following indicators:
 
 ## Sample Run
 
-_**Step 1: Area selection**_
+**Step 1: Area selection**
 
 Select the scale of the study : the CM works at NUTS1, NUTS2, NUTS2, LAU2 as well as hectare level. 
 
 Select the area of the study : the selection tool available in the “Tools” section on the left enables you to select specific study areas. 
 
-_**Step 2: Open the CM tab**_
+**Step 2: Open the CM tab**
 
 Go to Calculation Module Tab and select "CM - Technologies & Measures"
 
-_**Step 3: Building sector selection**_
+**Step 3: Building sector selection**
 
 Select the sector you want to cover : residential, non-residential or both sectors. By default, the residential sector is selected.
 
-_**Step 4: Input data information**_
+**Step 4: Input data information**
 
 For each sector you want to cover in the study, you must:
 
-* Set the rate of the floor area which is equiped by space cooling technologies. By default, the EU-27 average value is taken.
+- Set the rate of the floor area which is equiped by space cooling technologies. By default, the EU-27 average value is taken.
+- Set the Seasonnal Energy Efficiency Ratio (SEER) of the space cooling technologies stock. By default, the EU-27 average value is taken.
+- Set the scenario of active and passive measures uptake by the buildings occupants: no measure, low adoption or high adoption (see [Method](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#method) and [Input parameters](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#input-parameters) sections above. By default, "no measure" scenario is considered.
 
-* Set the Seasonnal Energy Efficiency Ratio (SEER) of the space cooling technologies stock. By default, the EU-27 average value is taken.
-
-* Set the scenario of active and passive measures uptake by the buildings occupants: no measure, low adoption or high adoption (see [Method](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#method) and [Input parameters](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#input-parameters) sections above. By default, "no measure" scenario is considered.
-
-_**Step 5: Run the CM**_
+**Step 5: Run the CM**
 
 The outputs are displayed in the "Results" section which shows all the outputs described in the section [Outputs](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#outputs) above. If both buildings sector are covered in the same run, the outputs are displayed together in the same results section.
 
