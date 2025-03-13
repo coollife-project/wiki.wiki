@@ -55,18 +55,6 @@ The user can select whether these should be displayed or not.
 
 ### Behavioural interventions
 
-The user can select whether these should be displayed or not. If yes is selected, further inputs are needed under the '**BASIC INPUTS**' section
-
-**Figure CM - Comfort lifestyle and user behaviour, Inputs**
-
-<a name="fig-cm_comfort_input"></a>
-<img src="https://github.com/user-attachments/assets/232a1c21-531b-496e-a50e-f9192a643ad8">
-
-
-Under the 'BASIC INPUTS' section, first, the users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest, or they would like to see all case studies regardless of the geographical context.
-
-Then, the user can filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select to display all of the interventions.
-
 The *type of behaviour* explains what behaviour was the subject of the intervention. This can be selected from the following list:
 
 - thermostat setpoints,
@@ -92,25 +80,6 @@ The *intervention type* categories have been aligned with the literature review 
 - nudges,
 - policy.
 
-Based on the selected combination, information regarding the successful interventions will be displayed on the indicator tab. 
-
-***Figure CM - Comfort lifestyle and user behaviour, Basic inputs - First part***
-
-<a name="fig-cm_comfort_basic_input1"></a>
-<img src="https://github.com/user-attachments/assets/d9966aef-63aa-4d44-bfc1-7a9804705121">
-
-***Figure CM - Comfort lifestyle and user behaviour, Basic inputs - Second part***
-
-<a name="fig-cm_comfort_basic_input2"></a>
-<img src="https://github.com/user-attachments/assets/1fada50a-d4e5-4291-b15f-5c5024ece0e0">
-
-Finally, the layer used for the relating the NUTS ID of a particular location to the database is displayed.
-
-***Figure CM - Comfort lifestyle and user behaviour, Layer inputs***
-
-<a name="fig-cm_comfort_layer_input"></a>
-<img src="https://github.com/user-attachments/assets/e80d2b90-07f8-419c-82dc-716e2fb250cb">
-
 **[Go To Top](#top)**
 
 ## Output
@@ -129,6 +98,7 @@ For the interventions, the displayed data contains a more detailed description o
 - and a link to the scientific publication of the case study results.
 
 ## Sample Run
+
 A sample run for Germany can be done as the following:
 
 ### Step 1: Select a region in Germany.
@@ -136,6 +106,8 @@ A sample run for Germany can be done as the following:
 ### Step 2: Go to Calculation Module Tab and select _"CM: Comfort, Lifestyle, And User Behaviour"_.
 
 ### Step 3: Select the types of outputs you would like to see.
+
+The user can select the types of outputs to be displayed. If yes is selected, further inputs are needed under the '**BASIC INPUTS**' section.
 
 In the sample run the inputs are set to show all types of outputs available:
 
@@ -145,16 +117,30 @@ In the sample run the inputs are set to show all types of outputs available:
 
 Since the intervention that have proven to reduce space cooling demand or improve thermal comfort within Germany have also been selected, the BASIC INPUTS menu needs to be opened to add the specific search requirements. The user in this case wants to display intervention case studies in Germany, where monetary incentives were provided in order to reduce electricity use in the residential building sector. 
 
+***Figure CM - Comfort lifestyle and user behaviour, Inputs***
+
+<a name="fig-cm_comfort_input1"></a>
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_comfort_input1.png">
+
 ### Step 4: Select the detailed inputs for the intervention types.
 
-Open the _BASIC INPUTS_ field and select the requested intervention types.
+Open the _BASIC INPUTS_ field. First, the users can determine whether they would like to restrain the search for interventions that have been proven to be successful in published case studies within the country of interest, or they would like to see all case studies regardless of the geographical context.
 
-In the sample run, the following inputs are selected:
+Then, the user can filter the interventions based on *type of behaviour*, the *type of building* and the *type of intervention*. Users can select a specific option from the dropdown menu, or can select to display all of the interventions. In the sample run, the following inputs are selected:
 
 - _Would you like to see the interventions where case studies were found specifically in the selected NUTS0 area only?_: **Country specific only**
 - _Please select a type of behaviour_: **Electricity use**
 - _Please select a type of building for which interventions should be displayed_: **Residential**
 - _Please select the type of behavioural intervention_: **Monetary incentives**
+
+Finally, the layer used for the relating the NUTS ID of a particular location to the database is displayed.
+
+***Figure CM - Comfort lifestyle and user behaviour, Basic Inputs***
+
+<a name="fig-cm_comfort_basic_inputs"></a>
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_comfort_input2.png">
+
+Based on the selected combination, information regarding the successful interventions will be displayed on the indicator tab. 
 
 ### Step 5: Run the CM
 
@@ -166,30 +152,19 @@ Indicators are shown in the Indicators tab.
 
 For the traditional practices two types of practices were found. 
 
-***Figure CM - Comfort lifestyle and user behaviour, Outputs - Traditional practices***
-
-<a name="fig-cm_comfort_output_traditional_practices"></a>
-<img src="https://github.com/user-attachments/assets/aa16a021-38de-442b-a984-aac18f3b8d0a">
-
-
 For the country specific thermal expectations the user can see, that in new residential buildings, no space cooling is considered as a baseline. The recommended indoor temperatures are between 25 °C-27 °C.
-
-***Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Thermal expectations - legislative***
-
-<a name="fig-cm_comfort_output_thermal_expect_legislative"></a>
-<img src="https://github.com/user-attachments/assets/229c2209-a104-4116-b385-67e23b2d7300">
 
 The preferred temperatures within the dwellings are provided in the Charts tab. The pie chart shows the percentage of households within the residential sector of the selected country, who prefer a certain indoor temperature within their home.
 
-***Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Thermal expectations - empirical***
+***Figure CM - Comfort lifestyle and user behaviour, Output indicators***
 
-<a name="fig-cm_comfort_output_thermal_expect_empirical"></a>
-<img src="https://github.com/user-attachments/assets/b1f1ad17-2982-494e-ba3e-87f4ef21b4fb">
+<a name="fig-cm_comfort_output_indicators"></a>
+<img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_comfort_results.png">
 
 ***Figure CM - Comfort lifestyle and user behaviour, Outputs: Charts - Thermal expectations - empirical, pie chart***
 
 <a name="fig-cm_comfort_output_thermal_expect_empirical_pie_chart"></a>
-<img src="https://github.com/user-attachments/assets/8fbf3add-6cf3-4182-bb34-9ebd0beadd8d">
+<img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_econ_feasibility_results_charts.png">
 
 Two behavioural interventions are displayed within the Indicators tab for the given inputs, each with four rows. 
 
