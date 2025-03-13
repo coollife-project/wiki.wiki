@@ -119,10 +119,19 @@ The following outputs will be obtained from this analysis.
 
 Here, the sample run of the calculation module for Czech Republic (Czechia) is performed on a national level. 
 
-1. **Area type selection**: Select the NUTS1 on the top right area selection option.
-2. **Region Selection option**: Select the NUTS1 region Czechia.
-3. Go to the calculation module tab and select the **CM  Economic Feasibility**.
-4. Now, we provide the **input parameters** to the CM (see [Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1](#fig-cm_econ_nat_input1) and [Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2](#fig-cm_econ_nat_input2)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature. 
+### Step 1: Area type selection 
+
+Select the NUTS1 on the top right area selection option.
+
+### Step 2: Region Selection option
+
+Select the NUTS1 region Czechia.
+
+### Step 3: Go to the calculation module tab and select the **CM  Economic Feasibility**.
+
+### Step 4: Provide input parameters 
+
+Now, we provide the **input parameters** to the CM (see [Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1](#fig-cm_econ_nat_input1) and [Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2](#fig-cm_econ_nat_input2)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature. 
 
     - Enter the **Session name**, e.g. "Czechia national analysis".
     - Select the **Assessment Type** as National as we are performing a National level assessment. The results from the CM could be an input to the National Comprehensive Assessment Report.
@@ -143,8 +152,11 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_input2.png">
 
 
-5. **Run the CM**
-6. **Example Results** (see [Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators](#fig-cm_econ_nat_output1) and [Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts](#fig-cm_econ_nat_output2)):
+### Step 5: Run the CM
+
+### Step 5: View and Download the Results 
+
+See [Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators](#fig-cm_econ_nat_output1) and [Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts](#fig-cm_econ_nat_output2). The following outpu types are available: 
 
 1) Indicators:
 
@@ -175,10 +187,19 @@ Here, the sample run of the calculation module for Czech Republic (Czechia) is p
 
 ### Building Level
 
-1. **Area type selection**: Select the NUTS1 on the top right area selection option.
-2. **Region Selection option**: Select the NUTS1 region Czech Republic.
-3. Go to the calculation module tab and select the **CM-Economic Feasibility**.
-4. Now, we provide the **input parameters** to the CM (see [Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 1](#fig-cm_econ_build_input1) and [Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 2](#fig-cm_econ_build_input2)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
+### Step 1: Area type selection
+
+Select the NUTS1 on the top right area selection option.
+
+### Step 2: Region Selection option
+
+Select the NUTS1 region Czech Republic.
+
+### Step 3: Go to the calculation module tab and select the **CM-Economic Feasibility**
+
+### Step 4: Provide input parameters 
+
+Now, we provide the **input parameters** to the CM (see [Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 1](#fig-cm_econ_build_input1) and [Figure CM - Economic feasibility, Building-level Assessment, Input parameters, part 2](#fig-cm_econ_build_input2)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature.
 
     - Enter the **Session name**, e.g. "Czechia building analysis".
     - Select the **Assessment Type** as Building level as we are performing a building level assessment. 
@@ -203,8 +224,11 @@ Note: If in case you encounter an error in the Building level run of the CM, thi
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_econ_feasibility_building_input2.png">
 
 
-5. **Run the CM**
-6. **Example Results** (see [Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators](#fig-cm_econ_build_output1) and [Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts](#fig-cm_econ_build_output2)) include:
+### Step 5: Run the CM
+
+### Step 6: Example Results
+
+See [Figure CM - Economic feasibility, Building-level Assessment, Example Results, Indicators](#fig-cm_econ_build_output1) and [Figure CM - Economic feasibility, Building-level Assessment, Example Results, Charts](#fig-cm_econ_build_output2). The results include:
 
 1) Indicators: 
     - **Country name**
