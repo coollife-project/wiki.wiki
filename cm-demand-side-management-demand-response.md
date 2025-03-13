@@ -56,7 +56,7 @@ The output provided is described in the Output section of this wiki. Note that l
 
 **[Go To Top](#top)**
 
-
+<!--
 ## References
 
 [1] International Organization for Standardization (2008). EN ISO 13790:2008 thermal performance of buildings - calculation of energy use for space heating and cooling. 
@@ -66,6 +66,7 @@ The output provided is described in the Output section of this wiki. Note that l
 [3] European Commission (2017). Photovoltaic Geographical Information System (PVGIS). http://re.jrc.ec.europa.eu/pvgis
 
 [4] Dallapiccola et al. (2022). A Simple Guide for Designing a Photovoltaic and Battery System Coupled with a Heat Pump Across Europe, WCPEC-8 ; Milan ; 26.9.2022 - 30.9.2022. https://doi.org/10.4229/wcpec-82022-5co.10.2
+-->
 
 **[Go To Top](#top)**
 
