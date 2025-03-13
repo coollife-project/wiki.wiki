@@ -157,22 +157,17 @@ For the country specific thermal expectations the user can see, that in new resi
 ***Figure CM - Comfort lifestyle and user behaviour, Output indicators***
 
 <a name="fig-cm_comfort_output_indicators"></a>
-<img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_comfort_results.png">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_comfort_results.png">
 
 The preferred temperatures within the dwellings are provided in the Charts tab. The pie chart shows the percentage of households within the residential sector of the selected country, who prefer a certain indoor temperature within their home.
-
 
 ***Figure CM - Comfort lifestyle and user behaviour, Outputs: Charts - Thermal expectations - empirical, pie chart***
 
 <a name="fig-cm_comfort_output_thermal_expect_empirical_pie_chart"></a>
-<img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_econ_feasibility_results_charts.png">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_comfort_results_charts.png">
 
 Two behavioural interventions are displayed within the Indicators tab for the given inputs, each with four rows. 
 
-***Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Interventions***
-
-<a name="fig-cm_comfort_output_interventions"></a>
-<img src="https://github.com/user-attachments/assets/ededfb17-322d-493a-98b1-79345baae11a">
 
 ### Multiple countries
 
