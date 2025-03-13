@@ -12,7 +12,7 @@ The module operates at **NUTS0 level**.
 
 ## Method
 
-The CM utilizes a 5R1C model to calculate building cooling demand based on a new construction archetype (both for the BAU simulation as described in ISO 13790 [1] and for the optimization model described by Wilczynski et al. 2023 [2]) -- utilizing climate data from PVGIS [3]. The suggested PV system nominal power is computed at NUTS0 resolution based on pre-processed optimization results as described by Dallapiccola et al 2022 [4]. Finally, a linear optimization model matches cooling demand with PV supply utilizing the flexibility of the building envelope.
+The CM utilizes a 5R1C model to calculate building cooling demand based on a new construction archetype (both for the BAU simulation as described in ISO 13790 ([International Organization for Standardization, 2008](https://standards.iteh.ai/catalog/standards/cen/0e7f8bf7-beb8-4e4d-bf28-956f61d57cd5/en-iso-13790-2008)) and for the optimization model described by [Wilczynski et al. 2023](https://doi.org/10.1016/j.enbuild.2023.113257)) -- utilizing climate data from PVGIS ([European Commission, 2017](http://re.jrc.ec.europa.eu/pvgis)). The suggested PV system nominal power is computed at NUTS0 resolution based on pre-processed optimization results as described by [Dallapiccola et al, 2022](https://doi.org/10.4229/wcpec-82022-5co.10.2). Finally, a linear optimization model matches cooling demand with PV supply utilizing the flexibility of the building envelope.
 
 **[Go To Top](#top)**
 
@@ -59,11 +59,11 @@ The output provided is described in the Output section of this wiki. Note that l
 <!--
 ## References
 
-[1] International Organization for Standardization (2008). EN ISO 13790:2008 thermal performance of buildings - calculation of energy use for space heating and cooling. 
+[1] International Organization for Standardization (2008). EN ISO 13790:2008 thermal performance of buildings - calculation of energy use for space heating and cooling. https://standards.iteh.ai/catalog/standards/cen/0e7f8bf7-beb8-4e4d-bf28-956f61d57cd5/en-iso-13790-2008
 
 [2] Wilczynski et al. (2023). Assessment of the thermal energy flexibility of residential buildings with heat pumps under various electric tariff designs, Energy and Buildings. https://doi.org/10.1016/j.enbuild.2023.113257
 
-[3] European Commission (2017). Photovoltaic Geographical Information System (PVGIS). http://re.jrc.ec.europa.eu/pvgis
+[3] 
 
 [4] Dallapiccola et al. (2022). A Simple Guide for Designing a Photovoltaic and Battery System Coupled with a Heat Pump Across Europe, WCPEC-8 ; Milan ; 26.9.2022 - 30.9.2022. https://doi.org/10.4229/wcpec-82022-5co.10.2
 -->
