@@ -98,21 +98,21 @@ The calculation module shows the following indicators:
 
 ## Sample Run
 
-**Step 1: Area selection**
+### Step 1: Area selection
 
 Select the scale of the study : the CM works at NUTS1, NUTS2, NUTS2, LAU2 as well as hectare level. 
 
 Select the area of the study : the selection tool available in the “Tools” section on the left enables you to select specific study areas. Let's select Slovenia for this analysis.
 
-**Step 2: Open the CM tab**
+### Step 2: Open the CM tab
 
 Go to Calculation Module Tab and select "CM - Technologies & Measures"
 
-**Step 3: Building sector selection**
+### Step 3: Building sector selection
 
 Select the sector you want to cover : residential, non-residential or both sectors. By default, the residential sector is selected. If you choose "residential", enter only the parameters relevant to "residential" (the paramters of non-residential will not be considered in such a case) and vice versa. 
 
-**Step 4: Input data information**
+### Step 4: Input data information
 
 For each sector you want to cover in the study, you must enter the following parameters (See [Figure CM - Technologies and Measures, Input parameters](#fig-cm_tech_input)):
 
@@ -125,7 +125,7 @@ For each sector you want to cover in the study, you must enter the following par
 <a name="fig-cm_tech_input"></a>
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_tech_input.png">
 
-**Step 5: Run the CM**
+### Step 5: Run the CM
 
 The outputs are displayed in the "Results" section which shows all the outputs described in the section [Outputs](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#outputs) above. See [Figure CM - Technologies and Measures, Results](#fig-cm_tech_results) for the results of this example. If both buildings sector are covered in the same run, the outputs are displayed together in the same results section. 
 
