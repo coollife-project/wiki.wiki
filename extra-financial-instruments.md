@@ -4,39 +4,38 @@ title: "Extra: Mapping Financial Instruments"
 
 ## Introduction
 
-This module allows accessing the mapping of financial instruments relevant to sustainable space-cooling solutions. The users can filter the financial instruments per country, including or not the EU-level schemes, per instrument source (public, private or all), or access the whole [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) mapping on the CoolLIFE Website.
+This module allows accessing and filtering the [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) relevant to sustainable space-cooling solutions, available on the CoolLIFE Website.
 
-Each scheme is classified and provided with details per country, level (European, National, Regional, Local), Name in English and local language, issuer (public or private), covered sectors (Y= directly ; (Y)= indirectly; blank= not covered), type of instrument, main and additional links, a short description and the last time the page was visited.
+Each scheme is classified and provided with details of country, level (European, National, Regional, Local), Name in English and local language, issuer (public or private), covered sectors (Y = directly ; (Y) = indirectly; blank = not covered), type of instrument, main and additional links, a short description and the last time the page was visited.
 
-For private schemes, if a suitable instrument is not currently available, it is interesting to note that anyway the credit and investment institutes listed in the mapping are engaged in green finance and could offer other options or be open to bilateral negotiations.
+Through this module, the users can filter the dataset per country, including or not the EU-level schemes and per instrument source (public, private or all). The module can be accessed on multiple scales: NUTS1 - NUTS3, LAU and Hectare levels. The user can select only one territorial area from the map using the selection tool. To consider more than one country, we recommend downloading the whole [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) and filtering it manually.
 
-The module can be accessed on multiple scales: NUTS1 - NUTS3, LAU and Hectare levels. The user can select one or more territorial areas from the map using the selection tool. Regardless of the selected scale, the information returned corresponds to the Member State level.
+Concerning private financing, if no suitable instrument is currently available, it could still be worth exploring he credit and investment institutes listed in the mapping, as they provide green finance and could offer other options or be open to bilateral negotiations.
 
 **[Go To Top](#top)**
 
 ## Method 
 
-The methodology for creating a database on financial instruments supporting sustainable space cooling in the EU-27 involved several key steps:
+The CoolLIFE EU-27 dataset of financial instruments for sustainable space cooling, is a subset of the whole [EU-27 Country Mapping of Financing Schemes to decarbonize Buildings, Heating and Cooling
+](https://zenodo.org/records/13886860). The methodology to create it followed these key steps:
 
-1. **Scope Definition**: The study focused on financing schemes directly related to cooling or energy efficiency improvements for building envelopes, as these measures reduce cooling demand and enhance summer comfort. Schemes targeting space heating without direct cooling impact were excluded.
+1. **Scope Definition**: The study focused on financing schemes directly related to cooling or energy efficiency improvements for building envelopes to reduce cooling demand and enhance summer comfort. Schemes targeting space heating without direct cooling impact were excluded.
 
 2. **Literature Review**: An extensive review of existing knowledge and previous studies on financing schemes for heating and cooling (H&C) and building decarbonization was conducted. Sources included policy reports, academic studies, and institutional publications from organizations such as EEFIG, DG Energy, OECD, and the European Investment Bank (EIB).
 
 3. **Data Collection**: Relevant financing schemes were identified through desk research using multiple sources:
 
+    - Odyssé-Mure Database
     - National policy documents such as National Energy and Climate Plans (NECPs), National Energy Efficiency Action Plans (NEEAPs), Long-Term Renovation Strategies (LTRSs), and Recovery and Resilience Plans (RRPs).
     - Comprehensive Assessments and existing databases, including ODYSSEE-MURE, EBRD, fi-compass, and OECD repositories.
-    - Lists of national agencies responsible for climate action and funding distribution, including National Energy Agencies, Energy Efficiency Funds, and relevant Ministries.
+    - Websites of national agencies responsible for climate action and funding distribution, including National Energy Agencies, Energy Efficiency Funds, and relevant Ministries.
 
 4. **Structured Desk Research**: A systematic scanning of collected sources was performed, compiling a long list of financing schemes. To ensure completeness, keyword-based searches were conducted in national languages.
 
 5. **Shortlisting and Categorization**: Only currently active schemes were retained. Schemes were classified into public and private funding instruments.
-Key details recorded included scheme name, country, administrative level, target sectors (residential/non-residential), instrument type, duration, and links to relevant sources.
+Key details recorded included scheme name, country, administrative level, target sectors (residential/non-residential), instrument type, duration, and links to relevant sources. For clarity, different financial instruments were grouped in a few overarching types (grants, loans, subsidies, guarantees, tax incentives, etc.).
 
-The database distinguished between different types of financial instruments, such as grants, loans, subsidies, guarantees, and tax incentives.
-This structured approach resulted in a comprehensive and up-to-date mapping of financial instruments available for sustainable space cooling across EU-27.
-
-Note: The mapping was last updated in August 2024. Some schemes might have been discontinued and some new schemes might have been launched which are not captured in this mapping. For more detail, please consult the [CoolLIFE D4.2 Review of Financing Schemes](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-D4_2-Review-of-financing-schemes-1.pdf) and the full dataset [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) which list details on the mapping process and references where new schemes might easily be found.
+Note: The mapping was last updated in August 2024. Some schemes might have been discontinued, and some new schemes might have been launched, which are not captured in this mapping. For more detail on the methodology and the outcome of the assessment, please consult the [CoolLIFE D4.2 Review of Financing Schemes](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-D4_2-Review-of-financing-schemes-1.pdf) and the full dataset [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) which list details on the mapping process and references where new schemes are most likely to be found.
 
 **[Go To Top](#top)**
 
@@ -50,7 +49,11 @@ The user can select whether the EU-level schemes should be included, and if the 
 
 ## Output
 
-Running the CM provides in the result box the total number of schemes, the link to the overall mapping and all the scheme titles for the filtered region/selection. An additional layer can be found in the layer tab, which can be downloaded as a zip file, including a selection-specific Excel and CSV file.
+Running the CM provides in the result box: 
+* The total number of schemes,
+* The link to the [CoolLIFE Website](https://coollife.revolve.media/resources/) where the whole [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) overall mapping and 
+* The scheme titles for the filtered region/selection. 
+* Clicking on the **Export Extra Files** button, the filtered mapping is downloaded as a filtered CSV file together with a layer, also saved in the layer tab, as a zip file.
 
 
 **[Go To Top](#top)**
