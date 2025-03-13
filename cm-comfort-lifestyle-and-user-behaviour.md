@@ -175,7 +175,7 @@ When multiple countries are selected, the results are displayed in a consecutive
 
 ***Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Multiple countries***
 
-<img src="https://github.com/user-attachments/assets/14b7abfc-5f9d-442e-9cf2-3fb88abd9f6b">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_comfort_results_multiple_countries.png">
 
 ## How To Cite
 
