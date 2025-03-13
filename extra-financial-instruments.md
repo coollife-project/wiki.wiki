@@ -50,10 +50,12 @@ The user can select whether the EU-level schemes should be included, and if the 
 ## Output
 
 Running the CM provides in the result box: 
-* The total number of schemes,
-* The link to the [CoolLIFE Website](https://coollife.revolve.media/resources/) where the whole [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) overall mapping and 
-* The scheme titles for the filtered region/selection. 
-* Clicking on the **Export Extra Files** button, the filtered mapping is downloaded as a filtered CSV file together with a layer, also saved in the layer tab, as a zip file.
+- The total number of schemes,
+- The link to the [CoolLIFE Website](https://coollife.revolve.media/resources/) where the whole [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) overall mapping and 
+- The scheme titles for the filtered region/selection. 
+- Clicking on the **Export Extra Files** button, the filtered mapping is downloaded as a filtered CSV file together with a layer, also saved in the layer tab, as a zip file.
+
+
 
 
 **[Go To Top](#top)**
