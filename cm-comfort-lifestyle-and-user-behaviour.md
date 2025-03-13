@@ -171,7 +171,7 @@ Two behavioural interventions are displayed within the Indicators tab for the gi
 
 ### Multiple countries
 
-When multiple countries are selected, the results are displayed in a consecutive way:
+When multiple countries are selected, the results are displayed in a consecutive way. For example, the results for Germany and Spain will look like below:
 
 ***Figure CM - Comfort lifestyle and user behaviour, Outputs: Indicators - Multiple countries***
 
