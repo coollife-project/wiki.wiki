@@ -114,13 +114,11 @@ Select the sector you want to cover : residential, non-residential or both secto
 
 **Step 4: Input data information**
 
-For each sector you want to cover in the study, you must:
+For each sector you want to cover in the study, you must enter the following parameters (See [Figure CM - Technologies and Measures, Input parameters](#fig-cm_tech_input)):
 
 - Set the diffusion rate of the floor area which is equiped by space cooling technologies. By default, the EU-27 average value is taken. For this example, select 12 %.
 - Set the Seasonal Energy Efficiency Ratio (SEER) of the space cooling technologies stock. By default, the EU-27 average value is taken. Enter the value of 5. 
 - Set the scenario of active and passive measures uptake by the buildings occupants: no measure, low adoption or high adoption (see [Method](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#method) and [Input parameters](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#input-parameters) sections above. By default, "no measure" scenario is considered. For this example, select Low adoption. 
-
-
 
 ***Figure CM - Technologies and Measures, Input parameters***
 
@@ -129,7 +127,7 @@ For each sector you want to cover in the study, you must:
 
 **Step 5: Run the CM**
 
-The outputs are displayed in the "Results" section which shows all the outputs described in the section [Outputs](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#outputs) above. If both buildings sector are covered in the same run, the outputs are displayed together in the same results section.
+The outputs are displayed in the "Results" section which shows all the outputs described in the section [Outputs](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#outputs) above. See [Figure CM - Technologies and Measures, Results](#fig-cm_tech_results) for the results of this example. If both buildings sector are covered in the same run, the outputs are displayed together in the same results section. 
 
 ***Figure CM - Technologies and Measures, Results***
 
