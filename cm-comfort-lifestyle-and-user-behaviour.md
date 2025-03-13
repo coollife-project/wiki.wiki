@@ -131,11 +131,11 @@ For the interventions, the displayed data contains a more detailed description o
 ## Sample Run
 A sample run for Germany can be done as the following:
 
-### Step 1 - Select a region in Germany.
+### Step 1: Select a region in Germany.
 
-### Step 2 - Go to Calculation Module Tab and select _"CM: Comfort, Lifestyle, And User Behaviour"_.
+### Step 2: Go to Calculation Module Tab and select _"CM: Comfort, Lifestyle, And User Behaviour"_.
 
-### Step 3 - Select the types of outputs you would like to see.
+### Step 3: Select the types of outputs you would like to see.
 
 In the sample run the inputs are set to show all types of outputs available:
 
@@ -145,7 +145,7 @@ In the sample run the inputs are set to show all types of outputs available:
 
 Since the intervention that have proven to reduce space cooling demand or improve thermal comfort within Germany have also been selected, the BASIC INPUTS menu needs to be opened to add the specific search requirements. The user in this case wants to display intervention case studies in Germany, where monetary incentives were provided in order to reduce electricity use in the residential building sector. 
 
-**Step 4 - Select the detailed inputs for the intervention types.**
+### Step 4: Select the detailed inputs for the intervention types.
 
 Open the _BASIC INPUTS_ field and select the requested intervention types.
 
@@ -156,11 +156,11 @@ In the sample run, the following inputs are selected:
 - _Please select a type of building for which interventions should be displayed_: **Residential**
 - _Please select the type of behavioural intervention_: **Monetary incentives**
 
-**Step 5 - Run the CM**
+### Step 5: Run the CM
 
 CM is run with these inputs. 
 
-**Step 6 - Check the results**
+### Step 6: Check the results
 
 Indicators are shown in the Indicators tab.
 
