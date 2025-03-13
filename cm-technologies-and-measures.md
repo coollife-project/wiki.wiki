@@ -7,7 +7,7 @@ This page provides an overview of the methodology, inputs, and outputs of the Sp
 
 The calculation is based on Cooling Degree Days (CDD) and predefined SC demand relationships, enabling users to explore different diffusion rates, technology efficiencies, and mitigation strategies. The module also supports scenario-based assessments, helping policymakers, planners, and researchers understand the effects of cooling adoption and efficiency improvements on overall energy demand.
 
-The module works at **NUTS1 level**.
+The module works at **NUTS1, NUTS2, NUTS2, LAU2** as well as **hectare level**.
 
 **[Go To Top](#top)**
 
@@ -102,7 +102,7 @@ The calculation module shows the following indicators:
 
 Select the scale of the study : the CM works at NUTS1, NUTS2, NUTS2, LAU2 as well as hectare level. 
 
-Select the area of the study : the selection tool available in the “Tools” section on the left enables you to select specific study areas. 
+Select the area of the study : the selection tool available in the “Tools” section on the left enables you to select specific study areas. Let's select Slovenia for this analysis.
 
 **Step 2: Open the CM tab**
 
@@ -110,20 +110,31 @@ Go to Calculation Module Tab and select "CM - Technologies & Measures"
 
 **Step 3: Building sector selection**
 
-Select the sector you want to cover : residential, non-residential or both sectors. By default, the residential sector is selected.
+Select the sector you want to cover : residential, non-residential or both sectors. By default, the residential sector is selected. If you choose "residential", enter only the parameters relevant to "residential" (the paramters of non-residential will not be considered in such a case) and vice versa. 
 
 **Step 4: Input data information**
 
 For each sector you want to cover in the study, you must:
 
-- Set the rate of the floor area which is equiped by space cooling technologies. By default, the EU-27 average value is taken.
-- Set the Seasonnal Energy Efficiency Ratio (SEER) of the space cooling technologies stock. By default, the EU-27 average value is taken.
-- Set the scenario of active and passive measures uptake by the buildings occupants: no measure, low adoption or high adoption (see [Method](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#method) and [Input parameters](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#input-parameters) sections above. By default, "no measure" scenario is considered.
+- Set the diffusion rate of the floor area which is equiped by space cooling technologies. By default, the EU-27 average value is taken. For this example, select 12 %.
+- Set the Seasonal Energy Efficiency Ratio (SEER) of the space cooling technologies stock. By default, the EU-27 average value is taken. Enter the value of 5. 
+- Set the scenario of active and passive measures uptake by the buildings occupants: no measure, low adoption or high adoption (see [Method](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#method) and [Input parameters](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#input-parameters) sections above. By default, "no measure" scenario is considered. For this example, select Low adoption. 
+
+
+
+***Figure CM - Technologies and Measures, Input parameters***
+
+<a name="fig-cm_tech_input"></a>
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_tech_input.png">
 
 **Step 5: Run the CM**
 
 The outputs are displayed in the "Results" section which shows all the outputs described in the section [Outputs](https://github.com/coollife-project/wiki/wiki/cm-technologies-and-measures#outputs) above. If both buildings sector are covered in the same run, the outputs are displayed together in the same results section.
 
+***Figure CM - Technologies and Measures, Results***
+
+<a name="fig-cm_tech_results"></a>
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_tech_results.png">
 
 
 ## How To Cite
