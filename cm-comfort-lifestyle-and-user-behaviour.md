@@ -154,12 +154,13 @@ For the traditional practices two types of practices were found.
 
 For the country specific thermal expectations the user can see, that in new residential buildings, no space cooling is considered as a baseline. The recommended indoor temperatures are between 25 °C-27 °C.
 
-The preferred temperatures within the dwellings are provided in the Charts tab. The pie chart shows the percentage of households within the residential sector of the selected country, who prefer a certain indoor temperature within their home.
-
 ***Figure CM - Comfort lifestyle and user behaviour, Output indicators***
 
 <a name="fig-cm_comfort_output_indicators"></a>
 <img src="https://github.com/coollife-project/wiki/blob/main/assets/Figure_CM_comfort_results.png">
+
+The preferred temperatures within the dwellings are provided in the Charts tab. The pie chart shows the percentage of households within the residential sector of the selected country, who prefer a certain indoor temperature within their home.
+
 
 ***Figure CM - Comfort lifestyle and user behaviour, Outputs: Charts - Thermal expectations - empirical, pie chart***
 
