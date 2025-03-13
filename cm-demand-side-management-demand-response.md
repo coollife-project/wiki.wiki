@@ -34,13 +34,17 @@ Three KPIs related to daily energy consumption on a reference summer day are cal
 
 ## Sample Run
 
-**Step 1: Select a country at NUTS0 level, for example, Germany.**
+### Step 1: Select a country at NUTS0 level
 
-**Step 2: Go to the "Calculation Modules" tab and select "CM - Demand-side Management/Demand Response"**
+Select Germany.
 
-**Step 3: Run the CM**
+### Step 2: Go to the "Calculation Modules" tab 
 
-**Step 4: See the Results.**
+Select "CM - Demand-side Management/Demand Response".
+
+### Step 3: Run the CM
+
+### Step 4: See the Results
 
 The output provided is described in the Output section of this wiki. Note that lower demand (kW) implies that more cooling load is being consumed by PV supply as the output values are displaying only cooling load that is NOT supplied by a PV system. The user can use these values to demonstrate the potential for a PV system in reducing the cooling load for a new SFH in the selected country. See [Figure CM - Demand Response](#fig-cm-demand-response). 
 
