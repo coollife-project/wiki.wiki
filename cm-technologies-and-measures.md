@@ -35,7 +35,7 @@ The user must bear in mind that the implementation of these measures does not pr
 
 **[Go To Top](#top)**
 
-## Inputs
+## Input
 
 ## Input parameters
 
@@ -82,7 +82,7 @@ The calculation module relies on the 3 following layers:
 
 **[Go To Top](#top)**
 
-## Outputs
+## Output
 
 The calculation module shows the following indicators:
 
