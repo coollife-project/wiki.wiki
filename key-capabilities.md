@@ -4,7 +4,7 @@ title: "Key Capabilities"
 
 ## Introduction
 
-This page outlines the core functionalities of the CoolLIFE Tool, a platform designed to assess space cooling (SC) demand and support decision-making for energy-efficient cooling solutions across EU-27 countries.
+This page outlines the key capabilities of the CoolLIFE Tool, a platform designed to assess space cooling (SC) demand and support decision-making for energy-efficient cooling solutions across EU-27 countries.
 
 ## Capabilities of the CoolLIFE Tool
 
