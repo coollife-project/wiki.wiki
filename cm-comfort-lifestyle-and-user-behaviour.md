@@ -131,11 +131,11 @@ For the interventions, the displayed data contains a more detailed description o
 ## Sample Run
 A sample run for Germany can be done as the following:
 
-**Step 1 - Select a region in Germany.**
+### Step 1 - Select a region in Germany.
 
-**Step 2 - Go to Calculation Module Tab and select _"CM: Comfort, Lifestyle, And User Behaviour"_.**
+### Step 2 - Go to Calculation Module Tab and select _"CM: Comfort, Lifestyle, And User Behaviour"_.
 
-**Step 3 - Select the types of outputs you would like to see.**
+### Step 3 - Select the types of outputs you would like to see.
 
 In the sample run the inputs are set to show all types of outputs available:
 
