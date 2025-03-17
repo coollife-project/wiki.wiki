@@ -1,5 +1,5 @@
 ---
-title: "User Story 3: Strategic and Building-Level Planning for Low-Carbon and Energy-Efficient Space Cooling"
+title: "Use Case 3: Strategic and Building-Level Planning for Low-Carbon and Energy-Efficient Space Cooling"
 ---
 
 ## Target Users 
