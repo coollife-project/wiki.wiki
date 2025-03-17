@@ -1,5 +1,5 @@
 ---
-title: "User Story 2: Reducing Energy Poverty and Ensuring Summer Comfort"
+title: "Use Case 2: Reducing Energy Poverty and Ensuring Summer Comfort"
 ---
 
 ## Target Users 
