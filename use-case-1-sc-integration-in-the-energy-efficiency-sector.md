@@ -1,12 +1,12 @@
 ---
-title: "User Story 1: Strategic Planning for Energy Efficiency and Renewable Energy Integration"
+title: "Use Case 1: Strategic Planning for Energy Efficiency and Renewable Energy Integration"
 ---
 
 ## Target Users
 Civil society, energy cooperatives, technicians, planners, and policymakers. 
 
 
-## User Story Description
+## Use Case Description
 With the aim to intervene towards higher energy efficiency of residential buildings and a wider integration of RES plants, the story should address the integration of space cooling (SC) in the wider energy efficiency sector. This means increasing the knowledge of technicians and making strategic decisions in the SC sector at a regional scale. 
 
 
@@ -39,7 +39,7 @@ This structured use of calculation modules enables regional planners and policym
 
 ## How To Cite
 
-Aadit Malla, in CoolLIFE-Wiki, User Story 1: Strategic Planning for Energy Efficiency and Renewable Energy Integration
+Aadit Malla, in CoolLIFE-Wiki, Use Case 1: Strategic Planning for Energy Efficiency and Renewable Energy Integration
 
 **[Go To Top](#top)**
 
