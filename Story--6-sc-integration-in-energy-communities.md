@@ -1,5 +1,5 @@
 ---
-title: "User Story 6: Integrating Space Cooling into Energy Communities"
+title: "Use Case 6: Integrating Space Cooling into Energy Communities"
 ---
 
 ## Target Users 
