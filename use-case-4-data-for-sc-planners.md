@@ -1,5 +1,5 @@
 ---
-title: "User Story 4: Supporting Data-Driven Space Cooling Interventions for Technicians "
+title: "Use Case 4: Supporting Data-Driven Space Cooling Interventions for Technicians "
 ---
 
 ## Target Users 
