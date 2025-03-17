@@ -133,15 +133,15 @@ Select the NUTS1 region Czechia.
 
 Now, we provide the **input parameters** to the CM (see [Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1](#fig-cm_econ_nat_input1) and [Figure CM - Economic feasibility,  National-level assessment, Input parameters, part 2](#fig-cm_econ_nat_input2)). Here, we have simplified the user input requirements with a set of pre-defined combinations of technology and measures based on literature. 
 
-    - Enter the **Session name**, e.g. "Czechia national analysis".
-    - Select the **Assessment Type** as National as we are performing a National level assessment. The results from the CM could be an input to the National Comprehensive Assessment Report.
-    - Select the **passive measure efficiency**. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in Austria up to 2050. The underlying assumptions and passive measure combination details are in the method section above.
-    - Select **Diffusion Rates of Active Measures**. Choose 'Moderate Diffusion'. This means we are assessing a scenario where there is a moderate increase in the diffusion of technology until 2050. The underlying assumptions and rates of active measure uptakes are available in the method section above.
-    - Select **Active Measure Efficiency**. Choose 'High Efficiency'. This means we are assessing a scenario where there is considerable improvement in the efficiency of the active cooling technology. The underlying assumptions and rates of active measure efficiency improvements are available in the method section above.
-    - Select the **Building type** in [m<sup>2</sup>]. For National-level assessment, this parameter doesn't play a role. 
-    - Enter the **Building Floor Area**. This parameter is irrelevant for the National-level assessment
-    - Define the **discount rate**. For this example, we assume 5%.
-    - **Lifetime of the technology and measures** can be adjusted, based on literature and average value define this as 10 years for this example.
+- Enter the **Session name**, e.g. "Czechia national analysis".
+- Select the **Assessment Type** as National as we are performing a National level assessment. The results from the CM could be an input to the National Comprehensive Assessment Report.
+- Select the **passive measure efficiency**. Choose 'High Efficiency'. This means that we are assessing a scenario where we see a widespread application of passive measures with high efficiency (energy savings potential) in Austria up to 2050. The underlying assumptions and passive measure combination details are in the method section above.
+- Select **Diffusion Rates of Active Measures**. Choose 'Moderate Diffusion'. This means we are assessing a scenario where there is a moderate increase in the diffusion of technology until 2050. The underlying assumptions and rates of active measure uptakes are available in the method section above.
+- Select **Active Measure Efficiency**. Choose 'High Efficiency'. This means we are assessing a scenario where there is considerable improvement in the efficiency of the active cooling technology. The underlying assumptions and rates of active measure efficiency improvements are available in the method section above.
+- Select the **Building type** in [m<sup>2</sup>]. For National-level assessment, this parameter doesn't play a role. 
+- Enter the **Building Floor Area**. This parameter is irrelevant for the National-level assessment
+- Define the **discount rate**. For this example, we assume 5%.
+- **Lifetime of the technology and measures** can be adjusted, based on literature and average value define this as 10 years for this example.
 
 ***Figure CM - Economic feasibility, National-level assessment, Input parameters, part 1***
 <a name="fig-cm_econ_nat_input1"></a> 
