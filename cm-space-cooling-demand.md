@@ -34,6 +34,16 @@ The following **input parameters** should be defined prior to the run:
 An **input layer** has to be selected from a dropdown menu. This input layer will be scaled up or down, depending on the multiplication factor. It is a map in raster format (*.tif). The following input layers are available at the monent: 
 
 - Cooling density total
+- Cooling need baseline 2020
+- Cooling need baseline 2030
+- Cooling need 2030 moderate efficiency
+- Cooling need 2030 high efficiency
+- Cooling need baseline 2040
+- Cooling need 2040 moderate efficiency
+- Cooling need 2040 high efficiency
+- Cooling need baseline 2050
+- Cooling need 2050 moderate efficiency
+- Cooling need 2050 high efficiency
 
 It is possible to scale up or down personal heating and cooling density maps.
 
