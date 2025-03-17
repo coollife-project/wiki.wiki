@@ -1,5 +1,5 @@
 ---
-title: "User Story 7: Provide inputs to the development of the National Comprehensive Assessment Report"
+title: "Use Case 7: Provide inputs to the development of the National Comprehensive Assessment Report"
 ---
 
 ## Target Users
