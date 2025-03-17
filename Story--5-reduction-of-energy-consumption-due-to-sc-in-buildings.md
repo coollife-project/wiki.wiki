@@ -1,5 +1,5 @@
 ---
-title: "User Story 5: Behavioral Change for Energy Savings in Space Cooling"
+title: "Use Case 5: Behavioral Change for Energy Savings in Space Cooling"
 ---
 
 ## Target Users 
