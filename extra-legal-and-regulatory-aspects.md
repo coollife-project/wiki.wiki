@@ -145,13 +145,13 @@ Note: The data collection process is ongoing, and data on more countries will be
 
 ## How To Cite
 
-**[Go To Top](#top)**
+Jean-Sébastien Broc, in CoolLIFE-Wiki, Extra: Mapping Legal And Regulatory Aspects
 
-Write your content here
+**[Go To Top](#top)**
 
 ## Authors And Reviewers
 
-**[Go To Top](#top)**
+This page was written by Jean-Sébastien Broc [IEECP](https://ieecp.org/).
 
 The dataset was compiled by Jean-Sébastien Broc (IEECP), and computed by Aadit Malla (TU Wien).
 
@@ -171,7 +171,7 @@ The other data has been collected on a country-per-country basis:
 
 Quality Assurance was done by Jean-Sébastien Broc (IEECP).
 
-This page was reviewed by Simon Pezzuto [EURAC Research](https://www.eurac.edu/en)
+This page was reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 
 ## License
 
