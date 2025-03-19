@@ -66,7 +66,7 @@ See [Figure: Regulatory Layer - Input](#fig-regulatory-input).
 
 ***Figure: Regulatory Layer - Input***
 <a name="fig-regulatory-input"></a>
-<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_policy_layer_input.png">
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_policy_layer_input.png" width="70%">
 
 **[Go To Top](#top)**
 
