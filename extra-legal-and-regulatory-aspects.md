@@ -52,15 +52,15 @@ The user can select an indicator of interest. The following indicators are avail
 - **National background and strategy**: Based on the review of the draft NECP updates. 
 - **Governance**: Based on the review of the draft NECP updates. 
 - **Links with Adaptation**: Links between space cooling and national adaptation plans or strategies.
-- **EU planning processes**: The approach and processes related to heating and cooling plans or assessments .
-- **National planning processes**: 
-- **How space cooling is addressed in the building regulations**: 
-- **Main provisions relevant to space cooling needs or summer comfort**: 
-- **Main provisions relevant to the use of space cooling**: 
-- **EU regulations and provisions**: 
-- **National implementation**: 
-- **Overview of public schemes**: 
-- **Overview of private schemes**: 
+- **EU planning processes**: The approach and processes related to heating and cooling plans or assessments based on the review of the draft NECP updates.
+- **National planning processes**: The approach and processes related to heating and cooling plans or assessments based on the review of the CAs reported by Member States in 2020. 
+- **How space cooling is addressed in the building regulations**
+- **Main provisions relevant to space cooling needs or summer comfort**
+- **Main provisions relevant to the use of space cooling**
+- **EU regulations and provisions**: Relevant EU regulations and provisions.
+- **National implementation**
+- **Overview of public schemes** 
+- **Overview of private schemes**.
 
 See [Figure: Regulatory Layer - Input](#fig-regulatory-input).
 
