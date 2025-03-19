@@ -125,6 +125,7 @@ The information about the selected indicator will appear in a new "RESULTS" wind
 
 **To see the information about another indicator**, you can select this other indicator in "Indicator of Interest" and click again on "RUN CM".
 
+<!--
 If you are interested in **getting all information at once** with more details, you can download the country file (see Output indicators and layers below).
 
 If the user needs more detailed data or all data at once, the Calculation Module (CM) can also generate an additional layer in the layer tab to **download the country file**. Proceed with the following steps to do that:
@@ -139,7 +140,7 @@ Note: The data collection process is ongoing, and data on more countries will be
 ***Figure Extra - regulatory and legal aspects, Download results***
 <a name="fig-extra-reg-download-layer"></a>
 ![CM5_3](https://github.com/user-attachments/assets/0fd5f38c-a688-48bf-b578-a299a2f4d21b)
-
+-->
 
 **[Go To Top](#top)**
 
