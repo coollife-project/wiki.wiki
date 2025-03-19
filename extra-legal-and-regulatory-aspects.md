@@ -8,10 +8,10 @@ This module provides access to policy-relevant data collected within the scope o
 
 The module summarizes information available in EU legislation, as well as in Member State's reporting to the European Commission about strategies, policies and regulations relevant to sustainable space cooling, complemented by targeted searches on national building regulations and financing schemes (public and private).
 
-By now, information is included for the following EU Member States: Austria, Croatia, France, Germany, Greece, Hungary, Italy and Spain.
-More countries will be added in the coming weeks.
+By now, information is included for the following EU Member States: Austria, Belgium, Bulgaria, Croatia, Cyprus, Estonia, Finland, France, Germany, Greece, Hungary, Italy, Malta, Poland, Slovenia, and Spain. 
 
-The module operates at **NUTS1 level**.
+The module can be accessed on multiple scales: **NUTS1 - NUTS3, LAU and Hectare levels**. The user can select one or more territorial areas from the map using the selection tool. Regardless of the selected scale, the information returned corresponds to the Member State level.
+
 
 
 **[Go To Top](#top)**
@@ -19,27 +19,61 @@ The module operates at **NUTS1 level**.
 
 ## Method 
 
-TBD
+The regulatory and legal aspects presented in the CoolLIFE Tool are based on the findings of [Deliverable D4.1: Review and mapping of legislations and regulations on sustainable space cooling at EU and national levels](https://coollife.revolve.media/wp-content/uploads/2025/03/D4.1-Review-and-mapping-of-legislations-and-regulations_online.pdf). The review of the EU policy framework and national policies relevant to space cooling involved several steps.
+
+1. **EU-Level Screening**: A comprehensive review of key EU legislation relevant to space cooling was conducted, focusing on the most recent versions adopted after the Fit-for-55 package. This included:
+
+- the Energy Efficiency Directive (EED), 
+- Renewable Energy Directive (RED), 
+- Energy Performance of Buildings Directive (EPBD), 
+- the Ecodesign for Sustainable Products Regulation (ESPR)
+- European Commission communications, such as the 2016 Heating and Cooling Strategy and the Renovation Wave strategy.
+
+2. **National Policy Review**: The analysis of Member States' policies and regulations included:
+
+- National Energy and Climate Plans (NECPs), screened using targeted keywords to identify relevant provisions on space cooling.
+- Comprehensive Assessments (CAs) for heating and cooling (2020 reporting), assessed for content related to space cooling.
+- Long-Term Renovation Strategies (LTRS), focusing on references to cooling, supported by previous literature.
+- National Adaptation Strategies (NAS) and National Adaptation Plans (NAP), reviewed through keyword-based content analysis and structured assessment of measures and best practices.
+
+3. **In-Depth Country Analysis**: Ten countries were selected for a deeper review: Spain, France, Italy, Germany, Greece, Portugal, Austria, Hungary, Croatia, and Sweden. The selection criteria included the highest cooling energy consumption and climate diversity. National building regulations were analysed to understand how space cooling and summer comfort are addressed in terms of definitions, calculation methods, and performance requirements for both new and existing buildings.
+
+4. **Supplementary Analysis**: The national policy review was complemented by literature searches and use of the MURE database on energy efficiency policies.
+
+5. **Integration into the CoolLIFE Tool**: The results from these steps were compiled and structured into the regulatory and legal aspects module of the CoolLIFE Tool, providing an overview of current frameworks and governance structures influencing sustainable space cooling across the EU and selected Member States.
 
 **[Go To Top](#top)**
 
 
 ## Input
 
-TBD
+The user can select an indicator of interest. The following indicators are available: 
+
+- **National background and strategy**: Based on the review of the draft NECP updates. 
+- **Governance**: Based on the review of the draft NECP updates. 
+- **Links with Adaptation**: Links between space cooling and national adaptation plans or strategies.
+- **EU planning processes**: The approach and processes related to heating and cooling plans or assessments .
+- **National planning processes**: 
+- **How space cooling is addressed in the building regulations**: 
+- **Main provisions relevant to space cooling needs or summer comfort**: 
+- **Main provisions relevant to the use of space cooling**: 
+- **EU regulations and provisions**: 
+- **National implementation**: 
+- **Overview of public schemes**: 
+- **Overview of private schemes**: 
 
 See [Figure: Regulatory Layer - Input](#fig-regulatory-input).
 
 ***Figure: Regulatory Layer - Input***
 <a name="fig-regulatory-input"></a>
-![CM5_1](https://github.com/user-attachments/assets/b513857c-486b-4080-bb98-43fb4edc0d4d)
-
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_policy_layer_input.png">
 
 **[Go To Top](#top)**
 
 ## Output
 
 Running the CM generates a **summary on background and policies** in the selected country, structured **according to "Indicators of Interest"** (see [Figure: Regulatory Layer - Output](#fig-regulatory-output)):
+
 - National background and strategy
 - Governance
 - Links with Adaptation
@@ -55,10 +89,9 @@ Running the CM generates a **summary on background and policies** in the selecte
 
 ***Figure: Regulatory Layer - Output***
 <a name="fig-regulatory-output"></a>
-![CM5_2](https://github.com/user-attachments/assets/7db76045-5130-492d-9891-1a6aae59fffe)
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_policy_layer_output.png">
 
 **[Go To Top](#top)**
-
 
 ## Sample Run 
 
@@ -98,56 +131,7 @@ Note: The data collection process is ongoing, and data on more countries will be
 ![CM5_3](https://github.com/user-attachments/assets/0fd5f38c-a688-48bf-b578-a299a2f4d21b)
 
 
-
 **[Go To Top](#top)**
-
-
-## Structure of the Datasets
-
-**[Go To Top](#top)**
-
-### National background and strategy
-
-
-### Governance
-
-
-### Links with Adaptation
-
-
-### EU planning processes
-
-### National planning processes
-
-### How space cooling is addressed in the building regulations
-
-### Main provisions relevant to space cooling needs or summer comfort
-
-### Main provisions relevant to the use of space cooling
-
-### EU regulations and provisions
-
-### National implementation
-
-### Overview of public schemes
-
-### Overview of private schemes
-
-
-## Structure of the country files (attachment to download)
-
-**[Go To Top](#top)**
-
-This Excel file gathers information available in the Member State's reporting to the European Commission about strategies, policies and regulations relevant to sustainable space cooling, and a focus on the national building regulations and financing schemes (public and private).
-
-It includes the following spreadsheets:
-- [**Summary**] provides an overview of the main information from all sources reviewed
-- [**draftNECPupdate**] provides the information identified in the draft update of National Energy Climate Plan (2023)
-- [**CA2020**] provides the information identified in the Comprehensive Assessment for heating and cooling (2020 version)
-- [**BuildingRegulation**] provides the information identified in the national building regulations
-- [**Public Schemes**] and [**Private Schemes**] provide two lists of financing schemes that promote energy efficiency in buildings and/or efficient space cooling systems
-- [**Adaptation**] provides the information identified in the National Adaptation Strategy and/or National Adaptation Plan
-
 
 ## How To Cite
 
