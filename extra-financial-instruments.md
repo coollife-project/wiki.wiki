@@ -12,6 +12,9 @@ Through this module, the users can filter the dataset per country, including or 
 
 Concerning private financing, if no suitable instrument is currently available, it could still be worth exploring he credit and investment institutes listed in the mapping, as they provide green finance and could offer other options or be open to bilateral negotiations.
 
+The module can be accessed on multiple scales: **NUTS1 - NUTS3, LAU and Hectare levels**. The user can select one or more territorial areas from the map using the selection tool. Regardless of the selected scale, the information returned corresponds to the Member State level.
+
+
 **[Go To Top](#top)**
 
 ## Method 
