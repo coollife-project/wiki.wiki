@@ -96,23 +96,32 @@ Running the CM generates a **summary on background and policies** in the selecte
 
 ## Sample Run 
 
-**Step 1**: The user **selects on the map the region** whose data is required. This can be done for all NUTS regions. For this module, you can select NUTS1 (in "Selectable areas" on the top right), and then select any region in the country you are interested in.
+### Step 1:  Choose the appropriate 'Selectable area'
+This can be done for all NUTS regions. For this module, you can select NUTS1 (in "Selectable areas" on the top right).
+
+### Step2: Navigate to the study area
+Select any region in the country you are interested in. 
 
 - Note 1: If you receive an AREA SELECTION WARNING, we recommend choosing a lower NUTS level within the same country. This warning usually occurs when the selected area is too large. Opting for smaller regions within the country should resolve the issue, as the data you access are on a national level.
 - Note 2: If you want to see the information about another country, first click again on the region previously selected (to de-select it), and then click on another region in the country you are interested in.
 
-**Step 2**: The user **goes in "Calculation Modules"** in the menu on the bottom left.
-Then **select "CM - Legal and Regulatory Layers"** under "Policy".
+### Step 3: Access the Calculation Module
 
-**Step 3**: The user **selects the type of information** to be displayed in the tool.
+Click on the "Calculation Module" tab. In the list of calculation modules, select "CM - Legal and Regulatory Layers"** under "Policy".
+
+### Step 4: Configure and Run the Calculation
+
+The user **selects the type of information** to be displayed in the tool.
 
 This is done in "INPUTS", by selecting the "**Indicator of Interest**". See above [**Outputs indicators and layers**](#output) about the different indicators available.
 
 Note: "Import CM inputs" appears in the panel of this CM, as for any CM. However, for this CM, it is not needed and not possible for users to import their own data. 
 
-**Step 4**: The user runs the CM by clicking on "**RUN CM**" at the bottom of the CM panel.
+The user runs the CM by clicking on "**RUN CM**" at the bottom of the CM panel.
 
-Then the information about the selected indicator will appear in a new "RESULTS" window on the right. You can scroll down to see the whole information available about the selected indicator.
+### Step 5: View and Download Results
+
+The information about the selected indicator will appear in a new "RESULTS" window on the right. You can scroll down to see the whole information available about the selected indicator.
 
 **To see the information about another indicator**, you can select this other indicator in "Indicator of Interest" and click again on "RUN CM".
 
