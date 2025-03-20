@@ -54,8 +54,6 @@ The output provided is described in the Output section of this wiki. Note that l
 ![cm_space_cooling](https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_demand_response_results.png)
 
 
-**[Go To Top](#top)**
-
 <!--
 ## References
 
