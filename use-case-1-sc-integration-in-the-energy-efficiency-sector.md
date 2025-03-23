@@ -15,6 +15,9 @@ How can space cooling be integrated into the broader energy efficiency sector to
 
 ## Calculation Module Use and Order 
 
+![UC_1](https://github.com/coollife-project/wiki/raw/main/assets/UC_1.PNG)
+
+
  - Space Cooling Demand Layers: To begin the analysis, it is essential to establish a baseline understanding of cooling demand and the impact of energy efficiency measures. The default layers in the CoolLIFE platform provide existing layers representing different scenarios of passive measure uptake. These layers offer insights into cooling demand projections and the effect of energy efficiency measures on demand reduction. By selecting the appropriate layers for different forecast years, planners and policymakers can define the initial conditions for strategic decision-making. 
 
  - [Space Cooling Demand](cm-space-cooling-demand.md): To integrate space cooling into energy efficiency planning, it is necessary to determine current and projected cooling demand. The Space Cooling Demand Calculation Module allows users to select and adjust the default cooling demand layers based on different passive measure uptake scenarios and forecast years. By refining these layers to fit regional needs, planners and policymakers can establish an accurate baseline for assessing cooling interventions. 
