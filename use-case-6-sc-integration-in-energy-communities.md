@@ -16,6 +16,8 @@ How can space cooling be integrated into energy communities to enhance collectiv
 
 ## Calculation Module Use and Order 
 
+![UC_6](https://github.com/coollife-project/wiki/raw/main/assets/UC_6.PNG)
+
  - [Economic Feasibility](cm-economic-feasibility.md): To assess the viability of integrating space cooling into energy communities, it is necessary to evaluate the economic feasibility of different cooling interventions. The Economic Feasibility Calculation Module allows users to compare the costs of passive cooling measures and active cooling technology scenarios at both the national and building archetype levels. This module helps determine the most cost-effective approaches for incorporating cooling solutions into energy communities, ensuring that shared investments lead to long-term financial and energy efficiency benefits. The national and building stock averages can be used to estimate economic potentials in energy communities.  
 
  - [Demand-Side Management](cm-demand-side-management-demand-response.md): Efficient cooling integration within energy communities requires leveraging demand-side flexibility. The Demand-Side Management Calculation Module evaluates the potential for demand response and PV self-consumption in cooling demand. By analyzing how cooling loads can be shifted to align with renewable energy generation, this module supports the design of community-wide strategies that optimize cooling energy use. This includes load balancing techniques, peak demand reduction, and integrating solar-powered cooling, all of which contribute to increasing the energy efficiency of shared cooling resources. 
