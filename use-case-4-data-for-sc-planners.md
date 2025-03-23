@@ -16,6 +16,8 @@ How can space cooling data be utilized to support engineers and energy consultan
 
 ## Calculation Module Use and Order 
 
+![UC_4](https://github.com/coollife-project/wiki/raw/main/assets/UC_4.PNG)
+
  - [Technology and Measures](cm-technologies-and-measures.md): The first step in designing effective cooling interventions is quantifying the energy consumption associated with different cooling technologies. The Technology and Measures Calculation Module allows users to estimate electricity consumption for space cooling by considering cooling degree days and system efficiency. This module provides a scenario-based assessment of cooling demand under different technology adoption and efficiency improvement scenarios, helping engineers and energy consultants determine optimal cooling strategies for various building types. 
 
  - [District Cooling](cm-district-cooling.md): For certain buildings or areas with high cooling demand density, centralized district cooling may offer a more efficient solution than decentralized cooling units. The District Cooling Calculation Module enables users to assess the feasibility of district cooling grids by spatially identifying regions where district cooling networks could be implemented. This module supports engineers in evaluating whether district cooling is a viable option for specific locations, helping them design interventions that maximize system efficiency and minimize energy costs. 
