@@ -16,6 +16,8 @@ How can behavioral changes and adaptive cooling practices contribute to reducing
 
 ## Calculation Module Use and Order 
 
+![UC_5](https://github.com/coollife-project/wiki/raw/main/assets/UC_5.PNG)
+
  - [Demand-Side Management](cm-demand-side-management-demand-response.md): Encouraging behavioral change in cooling consumption requires a clear understanding of how demand-side measures can optimize energy use. The Demand-Side Management Calculation Module allows users to assess the impact of demand response strategies and PV self-consumption on cooling energy use. By shifting cooling demand to match renewable energy generation, this module provides a foundation for developing behavioral interventions that encourage energy-saving habits, such as pre-cooling buildings during peak solar hours or reducing cooling loads when demand is high. 
 
  - [Comfort, Lifestyle, and User Behavior](cm-comfort-lifestyle-and-user-behaviour.md): Energy behavior and thermal comfort expectations significantly influence cooling demand. The Comfort, Lifestyle, and User Behavior Calculation Module provides insights into how typical cooling behaviors, adaptive interventions, and comfort preferences shape energy use. This module helps identify behavioral strategies that have been successful in reducing cooling energy demand, such as adjusting temperature setpoints, using natural ventilation, or adopting shading techniques. Understanding these factors allows policymakers and public administrators to design targeted awareness campaigns and encourage behavioral change in both residential and commercial buildings. 
