@@ -13,6 +13,7 @@ The transformations of the space cooling (SC) sector, its strategic planning, an
 How can space cooling interventions be designed and implemented to reduce energy poverty while ensuring equitable access to summer comfort for all households, particularly in vulnerable communities? 
 
 ## Calculation Module Use and Order 
+![UC_2](https://github.com/coollife-project/wiki/raw/main/assets/UC_2.PNG)
 
 - [Economic Feasibility](cm-economic-feasibility.md): Addressing energy poverty requires a thorough understanding of the financial constraints households face in accessing cooling solutions. The Economic Feasibility Calculation Module enables users to assess the affordability of different cooling interventions at both the national and building archetype levels. By comparing the costs of passive and active cooling technologies across different scenarios, this module helps planners and policymakers identify the most cost-effective measures to improve energy efficiency while ensuring that cooling solutions remain accessible to low-income households. This analysis is critical in designing policies and financial support mechanisms that can enhance cooling affordability without exacerbating economic burdens. 
 
