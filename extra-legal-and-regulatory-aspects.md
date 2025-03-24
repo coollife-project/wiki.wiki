@@ -23,18 +23,18 @@ The regulatory and legal aspects presented in the CoolLIFE Tool are based on the
 
 1. **EU-Level Screening**: A comprehensive review of key EU legislation relevant to space cooling was conducted, focusing on the most recent versions adopted after the Fit-for-55 package. This included:
 
-- the Energy Efficiency Directive (EED), 
-- Renewable Energy Directive (RED), 
-- Energy Performance of Buildings Directive (EPBD), 
-- the Ecodesign for Sustainable Products Regulation (ESPR)
+    - the Energy Efficiency Directive (EED), 
+    - Renewable Energy Directive (RED), 
+    - Energy Performance of Buildings Directive (EPBD), 
+    - the Ecodesign for Sustainable Products Regulation (ESPR)
 - European Commission communications, such as the 2016 Heating and Cooling Strategy and the Renovation Wave strategy.
 
 2. **National Policy Review**: The analysis of Member States' policies and regulations included:
 
-- National Energy and Climate Plans (NECPs), screened using targeted keywords to identify relevant provisions on space cooling.
-- Comprehensive Assessments (CAs) for heating and cooling (2020 reporting), assessed for content related to space cooling.
-- Long-Term Renovation Strategies (LTRS), focusing on references to cooling, supported by previous literature.
-- National Adaptation Strategies (NAS) and National Adaptation Plans (NAP), reviewed through keyword-based content analysis and structured assessment of measures and best practices.
+    - National Energy and Climate Plans (NECPs), screened using targeted keywords to identify relevant provisions on space cooling.
+    - Comprehensive Assessments (CAs) for heating and cooling (2020 reporting), assessed for content related to space cooling.
+    - Long-Term Renovation Strategies (LTRS), focusing on references to cooling, supported by previous literature.
+    - National Adaptation Strategies (NAS) and National Adaptation Plans (NAP), reviewed through keyword-based content analysis and structured assessment of measures and best practices.
 
 3. **In-Depth Country Analysis**: Ten countries were selected for a deeper review: Spain, France, Italy, Germany, Greece, Portugal, Austria, Hungary, Croatia, and Sweden. The selection criteria included the highest cooling energy consumption and climate diversity. National building regulations were analysed to understand how space cooling and summer comfort are addressed in terms of definitions, calculation methods, and performance requirements for both new and existing buildings.
 
