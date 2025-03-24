@@ -160,19 +160,19 @@ See [Figure CM - Economic feasibility,  National-level assessment, Example Resul
 
 1) Indicators:
 
-    - *Country name*
-    - *Scenario Description*
-    - *Baseline Seasonal Energy Efficiency Ratio (SEER)*: Based on literature the current SEER value for Czech Republic. Future scenarios are based on this.
-    - *Base year Useful energy demand for Base Scenario*: Base Scenario refers to the no-change scenario. This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
-    - *2050 Useful energy demand for Base Scenario*: This is the projected 2050 demand for the base scenario.
-    - *2050 Useful energy demand for Selected Scenario*: This is the projected 2050 demand for the scenario we have defined based on the input parameters.
-    - *Final Energy Demand (FED) savings estimated in the scenario 2050*: Compared to the baseline, here are the savings in the final energy demand with the defined uptake and development of active and passive cooling measures.
+- *Country name*
+- *Scenario Description*
+- *Baseline Seasonal Energy Efficiency Ratio (SEER)*: Based on literature the current SEER value for Czech Republic. Future scenarios are based on this.
+- *Base year Useful energy demand for Base Scenario*: Base Scenario refers to the no-change scenario. This is the comparison scenario where no passive and active measure uptake and no efficiency measures are assumed for the entire study horizon.
+- *2050 Useful energy demand for Base Scenario*: This is the projected 2050 demand for the base scenario.
+- *2050 Useful energy demand for Selected Scenario*: This is the projected 2050 demand for the scenario we have defined based on the input parameters.
+- *Final Energy Demand (FED) savings estimated in the scenario 2050*: Compared to the baseline, here are the savings in the final energy demand with the defined uptake and development of active and passive cooling measures.
 
 2) Charts:
 
-    - *Chart 1*: Comparison of Baseline and selected scenario over the time horizon ([Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts](#fig-cm_econ_nat_output2)). 
-    - *Chart 2*: Break down of the total investment required for the selected scenario compared against the baseline ([Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts](#fig-cm_econ_nat_output2)).
-    - *Chart 3*: Comparison of levelized cost of cooling on useful energy demand of the two scenarios ([Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts](#fig-cm_econ_nat_output2)). In this example, it is evident that the passive measures are more appealing, and hence, it could be argued to orient the policy framework toward promoting its uptake. 
+- *Chart 1*: Comparison of Baseline and selected scenario over the time horizon ([Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts](#fig-cm_econ_nat_output2)). 
+- *Chart 2*: Break down of the total investment required for the selected scenario compared against the baseline ([Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts](#fig-cm_econ_nat_output2)).
+- *Chart 3*: Comparison of levelized cost of cooling on useful energy demand of the two scenarios ([Figure CM - Economic feasibility,  National-level assessment, Example Results, Charts](#fig-cm_econ_nat_output2)). In this example, it is evident that the passive measures are more appealing, and hence, it could be argued to orient the policy framework toward promoting its uptake. 
 
 ***Figure CM - Economic feasibility,  National-level assessment, Example Results, Indicators***
 <a name="fig-cm_econ_nat_output1"></a>
