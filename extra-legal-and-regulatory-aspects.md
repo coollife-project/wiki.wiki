@@ -27,7 +27,7 @@ The regulatory and legal aspects presented in the CoolLIFE Tool are based on the
     - Renewable Energy Directive (RED), 
     - Energy Performance of Buildings Directive (EPBD), 
     - the Ecodesign for Sustainable Products Regulation (ESPR)
-- European Commission communications, such as the 2016 Heating and Cooling Strategy and the Renovation Wave strategy.
+    - European Commission communications, such as the 2016 Heating and Cooling Strategy and the Renovation Wave strategy.
 
 2. **National Policy Review**: The analysis of Member States' policies and regulations included:
 
