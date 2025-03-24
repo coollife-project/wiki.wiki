@@ -8,11 +8,9 @@ This module allows accessing and filtering the [CoolLIFE EU27 Mapping of Financi
 
 Each scheme is classified and provided with details of country, level (European, National, Regional, Local), Name in English and local language, issuer (public or private), covered sectors (Y = directly ; (Y) = indirectly; blank = not covered), type of instrument, main and additional links, a short description and the last time the page was visited.
 
-Through this module, the users can filter the dataset per country, including or not the EU-level schemes and per instrument source (public, private or all). The module can be accessed on multiple scales: NUTS1 - NUTS3, LAU and Hectare levels. The user can select only one territorial area from the map using the selection tool. To consider more than one country, we recommend downloading the whole [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) and filtering it manually.
-
 Concerning private financing, if no suitable instrument is currently available, it could still be worth exploring he credit and investment institutes listed in the mapping, as they provide green finance and could offer other options or be open to bilateral negotiations.
 
-The module can be accessed on multiple scales: **NUTS1 - NUTS3, LAU and Hectare levels**. The user can select one or more territorial areas from the map using the selection tool. Regardless of the selected scale, the information returned corresponds to the Member State level.
+Through this module, the users can filter the dataset per country, including or not the EU-level schemes and per instrument source (public, private or all). The module can be accessed on multiple scales: **NUTS1 - NUTS3, LAU and Hectare levels**. The user can select one or more territorial areas from the map using the selection tool. Regardless of the selected scale, the information returned corresponds to the Member State level. To consider more than one country, we recommend downloading the whole [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) and filtering it manually.
 
 
 **[Go To Top](#top)**
