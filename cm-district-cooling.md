@@ -180,11 +180,12 @@ Since the calculation happens on a hectare level, the CM run may take some time 
 <a name="fig-cm_dc_run_cm"></a> 
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_5.PNG">
 
+### Step 6: View and Download the Results
+
 Once the run is completed, you will be able to visualize the results on the map. In the results pane on the right, you will see the results on the total potential coverage, identified number of regions for district cooling as well as different cost components for implementation.
 Under the defined scenario for Vienna, almost 12% of the cooling need can be supplied from district cooling, fulfilling a peak load of over 440 MW at average supply costs of 192 EUR/MWh. 
 
-   On clicking the regions in the map you can visualize the different parameters of the individual identified feasible area. For advanced-level users, you 
-   can go to the layers tab and scroll to the bottom to find a downloadable shape file with detailed results for each identified cluster of cells. 
+On clicking the regions in the map you can visualize the different parameters of the individual identified feasible area. For advanced-level users, you can go to the layers tab and scroll to the bottom to find a downloadable shape file with detailed results for each identified cluster of cells. 
 
 
 ***Figure CM - District Cooling Results***
