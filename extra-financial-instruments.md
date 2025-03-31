@@ -1,5 +1,5 @@
 ---
-title: "Extra: Mapping Financial Instruments"
+title: "Mapping of Financing Instruments"
 ---
 
 ## Introduction
