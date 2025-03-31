@@ -1,5 +1,5 @@
 ---
-title: "Extra: Mapping Legal And Regulatory Aspects"
+title: "Mapping Legal And Regulatory Aspects"
 ---
 
 ## Introduction
