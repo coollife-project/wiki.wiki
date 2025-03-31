@@ -1,5 +1,5 @@
 ---
-title: "Mapping Legal And Regulatory Aspects"
+title: "Mapping of Legal and Regulatory Information"
 ---
 
 ## Introduction
