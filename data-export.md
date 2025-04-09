@@ -11,7 +11,7 @@ The CoolLIFE toolbox allows anyone to export part of a layer/dataset. This featu
 1. Select the layer you want to export in the list of layers (left panel)
 2. Select the selection scale on the right of the map (NUTS/LAU/hectare)
 3. Select the the region you want with the selection
-4.  Once the selection is done, click on the export button button that appears below the layer name on the left panel to start the download process.
+4. Once the selection is done, click on the export button button that appears below the layer name on the left panel to start the download process.
 
 Once finished you will get a .tif file on your computer
 
