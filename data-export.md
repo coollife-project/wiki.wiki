@@ -4,7 +4,7 @@ title: "Data Export Functionalities"
 
 ## Introduction
 
-The CoolLIFE toolbox allows anyone to export part of a layer/dataset. This feature requires basic usage knowledge on [selection](core-functions.md#Selection-tools) and [layers](core-functions.md#Layers).
+The CoolLIFE toolbox allows anyone to export part of a layer/dataset. This feature requires basic usage knowledge on [selection](core-functions.md#selection-tools) and [layers](core-functions.md#layers).
 
 ### How to export a data set
 
