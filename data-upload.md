@@ -17,7 +17,7 @@ Regarding the upload of raster files, following aspects should be considered:
 * The coordinate of the raster origin (top-left corner of the raster) should be a multiplicand of 100, e.g. (4334900, 3019700);
 * The resolution of the raster map should be 100x100m;
 * The raster should refer to a location in Europe.
-* pay attention to the units of the original data set shown on the toolbox. For example, the heat density map has the unit of MWh/ha and if your uploaded layer has another unit, you may encounter with difficulty in visualizing your data. Furthermore, you will not get a correct answer from the calculation modules.
+* Pay attention to the units of the original data set shown on the toolbox. For example, the heat density map has the unit of MWh/ha and if your uploaded layer has another unit, you may encounter with difficulty in visualizing your data. Furthermore, you will not get a correct answer from the calculation modules.
 
 **[Go To Top](#top)**
 
