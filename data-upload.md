@@ -19,7 +19,7 @@ Uploaded data should respect the data formats and projection defined by the tool
 
 ## How To Cite
 
-Aadit Malla in CoolLIFE-Wiki, General Workflow.
+Aadit Malla in CoolLIFE-Wiki, Data Upload Functionalities.
 
 **[Go To Top](#top)**
 
