@@ -35,7 +35,7 @@ This page was reviewed by Ardak Akhatova [e-think](https://www.e-think.ac.at/).
 
 ## License
 
-Copyright © 2024-2025: Ardak Akhatova
+Copyright © 2024-2025: Aadit Malla
 
 Creative Commons Attribution 4.0 International License
 
