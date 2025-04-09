@@ -5,7 +5,7 @@ title: "Data Upload Functionalities"
 ## Introduction
 The platform allows you to upload custom data from your computer to your CoolLIFE user account. This part is closely linked to the export function as the final goal of those two functions is to export data, edit it and visualize it on the toolbox later by importing those data back. Please note that your uploaded data can be visualized and certain number of them can be used in the calculation modules.
 
-This operation requires a user account. The registration and login processes are explained on thr page [User Interface & Navigation](user-interface-navigation.md#Top-Toolbar).
+This operation requires a user account. The registration and login processes are explained on thr page [User Interface & Navigation](user-interface-navigation.md#top-toolbar).
 
 Uploaded data should respect the data formats and projection defined by the toolbox. To assure that you are uploading right data set, you can always download a sample data from the toolbox for a small area and subsequently, update and fill it with your own data. 
 
