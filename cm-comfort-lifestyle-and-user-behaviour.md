@@ -177,6 +177,10 @@ When multiple countries are selected, the results are displayed in a consecutive
 
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_comfort_results_multiple_countries.png">
 
+## Repository of the calculation module
+You can access the open-source code for this calculation module [here](https://vlhtuleap.hevs.ch/plugins/git/coollife/user_behaviour).
+
+
 ## How To Cite
 
 Adrienn Gelesz, in CoolLIFE-Wiki, CM Comfort lifestyle and user behaviour
