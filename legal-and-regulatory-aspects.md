@@ -144,6 +144,10 @@ Note: The data collection process is ongoing, and data on more countries will be
 
 **[Go To Top](#top)**
 
+## Repository of the calculation module
+You can access the open-source code for this calculation module [here](https://vlhtuleap.hevs.ch/plugins/git/coollife/policy).
+
+
 ## How To Cite
 
 Jean-Sébastien Broc, in CoolLIFE-Wiki, Extra: Mapping Legal And Regulatory Aspects
