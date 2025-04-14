@@ -86,6 +86,9 @@ The results window will pop up on the right. You can download the results as wel
 <a name="fig-cm_finance_output"></a>
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_finance_results.png">
 
+## Repository of the calculation module
+You can access the open-source code for this calculation module [here](https://vlhtuleap.hevs.ch/plugins/git/coollife/space_cooling).
+
 
 **[Go To Top](#top)**
 
