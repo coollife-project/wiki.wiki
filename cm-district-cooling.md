@@ -203,7 +203,9 @@ On clicking the regions in the map you can visualize the different parameters of
 <a id="ref-2"></a>
 [2] Malla, Aadit; Kranzl, Lukas. Strategic planning and viability assessment for implementing district cooling networks. *Energy* 2025;319:134846. DOI: [10.1016/j.energy.2025.134846](https://doi.org/10.1016/j.energy.2025.134846)
 
-
+**[Go To Top](#top)**
+## Repository of the calculation module
+You can access the open-source code for this calculation module [here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/district_cooling).
 
 **[Go To Top](#top)**
 
