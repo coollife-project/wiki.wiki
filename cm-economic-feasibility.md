@@ -251,6 +251,10 @@ See [Figure CM - Economic feasibility, Building-level Assessment, Example Result
 
 
 **[Go To Top](#top)**
+## Repository of the calculation module
+You can access the open-source code for this calculation module [here](https://vlhtuleap.hevs.ch/plugins/git/coollife/economic_feasibility).
+
+
 
 
 ## How To Cite
