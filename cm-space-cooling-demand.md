@@ -99,6 +99,8 @@ Once you are in the CM, select the value by the amount you want to scale up or d
 <a name="fig-cm-space-cooling-demand-download-layer"></a>
 ![cm_space_cooling](https://github.com/coollife-project/wiki/raw/main/assets/cool-life-tool_Figure16_cm_space_cooling_after_run_download_layer.png)
 
+## Repository of the calculation module
+You can access the open-source code for this calculation module [here](https://vlhtuleap.hevs.ch/plugins/git/coollife/space_cooling).
 
 **[Go To Top](#top)**
 
