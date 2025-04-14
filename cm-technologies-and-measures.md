@@ -134,6 +134,8 @@ The outputs are displayed in the "Results" section which shows all the outputs d
 <a name="fig-cm_tech_results"></a>
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_tech_results.png">
 
+## Repository of the calculation module
+You can access the open-source code for this calculation module [here](https://vlhtuleap.hevs.ch/plugins/git/coollife/techno_measure).
 
 ## How To Cite
 
