@@ -68,6 +68,10 @@ The output provided is described in the Output section of this wiki. Note that l
 
 **[Go To Top](#top)**
 
+
+## Repository of the calculation module
+You can access the open-source code for this calculation module [here](https://vlhtuleap.hevs.ch/plugins/git/coollife/demand_response).
+
 ## How To Cite
 
 Eric Wilczynski, in CoolLIFE-Wiki, CM Demand response
