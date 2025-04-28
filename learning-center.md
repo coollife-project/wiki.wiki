@@ -25,7 +25,7 @@ CoolLIFE training events are designed with different time frames to suit various
 
 The [table](#Table-The list of all CoolLIFE Events (trainings, workshops, etc)) below lists all training events along with recordings and presentation links (when available):
 
-###Table-The list of all CoolLIFE Events (trainings, workshops, etc)
+### Table-The list of all CoolLIFE Events (trainings, workshops, etc)
 | Date               | Name and Place                                                        | Number of participants | Link to the presentation (if available) | Link to the recording (if available) |
 |--------------------|------------------------------------------------------------------------|-------------------------|-----------------------------------------|--------------------------------------|
 | 22nd August 2024    | DHC+ Summer School, Linz, Austria                                     | 38                      |                                         | No recording                         |
