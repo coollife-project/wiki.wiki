@@ -11,7 +11,7 @@ This page provides an overview of the training materials and events designed to 
 This Wiki is an online resource that provides detailed guidance on using the CoolLIFE Tool and Knowledge Hub. It is structured to offer information on data methodologies, instructions to use functionalities and guidelines for various use cases and target users.
 
 ## CoolLIFE User Manual
-The User Manual provides step-by-step instructions on using the CoolLIFE Tool and Knowledge Hub. It includes guidelines for applying the CoolLIFE Tool and Knowlege Hub in a toolchain, exercises for practical application, and best practices in sustainable space cooling management.
+The User Manual provides step-by-step instructions on using the CoolLIFE Tool and Knowledge Hub. The User Manual is available [here](). 
 
 ## CoolLIFE Tutorials
 A series of video tutorials introduce users to the main features of the CoolLIFE Tool and Knowledge Hub, Calculation Module (CM) and key functionality, making it easy for users to get hands-on guidance for specific applications. Training events are supported by presentations, which are made available to users along with the recordings of training sessions. These resources serve as an accessible reference for future use.
@@ -29,11 +29,11 @@ The [table](#table-the-list-of-all-coollife-events) below lists all training eve
 | Date               | Name and Place                                                        | Number of participants | Link to the presentation (if available) | Link to the recording (if available) |
 |--------------------|------------------------------------------------------------------------|-------------------------|-----------------------------------------|--------------------------------------|
 | 22nd August 2024    | DHC+ Summer School, Linz, Austria                                     | 38                      |                                         | No recording                         |
-| 17th September 2024 | Act!onHeat Webinar: How to finance sustainable solutions in district heating? (online) | 28 excl. 6 speakers      |                                         | [Available here](#)                  |
-| 29th October 2024   | EHP-RHC Accelerator Webinar (online)                                  | 23                      |                                         | [Available here](#)                  |
+| 17th September 2024 | Act!onHeat Webinar: How to finance sustainable solutions in district heating? (online) | 28 excl. 6 speakers      |                                         | [Available here](https://actionheat.eu/resources/actonheat-webinar-how-finance-sustainable-solutions-district-heating)                  |
+| 29th October 2024   | EHP-RHC Accelerator Webinar (online)                                  | 23                      | [Available here](#assets/EHP Webinar - Financing Clean Heating - Giulia.pptx)                                        | [Available here](https://www.rhc-platform.org/rhc-accelerator/funding-scheme-catalogue/application-guidelines-and-tips/)                  |
 | 18th November 2024  | Data Science Conference – Tech Tutorial (online)                      | 26                      | Not available                           | Not available                        |
 | 31st March 2025     | Stakeholder national event – Italy (high-level, no training)           |                         |                                         |                                      |
-| 1st April 2025      | Complete CoolLIFE Training (online)                                   |                         |                                         |                                      |
+| 1st April 2025      | Complete CoolLIFE Training (online)                                   |                         | [Available here](#assets/CoolLIFE Training Materials.pptx)                                        |                                      |
 | 28th April 2025     | CoolLIFE Training for the Project Plan4Cold (online)                   |                         |                                         |                                      |
 | 29th April 2025     | Spring lecture at TU Wien                                              |                         |                                         |                                      |
 | 30th April 2025     | Stakeholder national event - Greece                                   |                         |                                         |                                      |
