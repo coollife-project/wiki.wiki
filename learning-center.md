@@ -23,9 +23,9 @@ CoolLIFE training events are designed with different time frames to suit various
 - **Long Training (60 minutes):** A more detailed walkthrough of each CM and functionality, applied to case studies or toolchains. Suitable for CoolLIFE's events.
 - **In-depth Workshop (60–120 minutes):** A comprehensive workshop including practical exercises to apply CMs to real-case scenarios. Suitable for longer national stakeholder workshops.
 
-The [table](#Table - The list of all CoolLIFE Events (trainings, workshops, etc)) below lists all training events along with recordings and presentation links (when available):
+The [table](#Table-The list of all CoolLIFE Events (trainings, workshops, etc)) below lists all training events along with recordings and presentation links (when available):
 
-### Table - The list of all CoolLIFE Events (trainings, workshops, etc)
+###Table-The list of all CoolLIFE Events (trainings, workshops, etc)
 | Date               | Name and Place                                                        | Number of participants | Link to the presentation (if available) | Link to the recording (if available) |
 |--------------------|------------------------------------------------------------------------|-------------------------|-----------------------------------------|--------------------------------------|
 | 22nd August 2024    | DHC+ Summer School, Linz, Austria                                     | 38                      |                                         | No recording                         |
