@@ -28,12 +28,12 @@ The [table](#table-the-list-of-all-coollife-events) below lists all training eve
 #### Table The list of all CoolLIFE Events
 | Date               | Name and Place                                                        | Number of participants | Link to the presentation (if available) | Link to the recording (if available) |
 |--------------------|------------------------------------------------------------------------|-------------------------|-----------------------------------------|--------------------------------------|
-| 22nd August 2024    | DHC+ Summer School, Linz, Austria                                     | 38                      | [Available here](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/DHC_training.pptx)                                        | No recording                         |
-| 17th September 2024 | Act!onHeat Webinar: How to finance sustainable solutions in district heating? (online) | 28 excl. 6 speakers      | [Available here](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/DSC_training.pptx)                                        | [Available here](https://actionheat.eu/resources/actonheat-webinar-how-finance-sustainable-solutions-district-heating)                  |
-| 29th October 2024   | EHP-RHC Accelerator Webinar (online)                                  | 23                      | [Available here](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/EHP_training.pptx)                                        | [Available here](https://www.rhc-platform.org/rhc-accelerator/funding-scheme-catalogue/application-guidelines-and-tips/)                  |
+| 22nd August 2024    | DHC+ Summer School, Linz, Austria                                     | 38                      | [Download here](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/DHC_training.pptx)                                        | No recording                         |
+| 17th September 2024 | Act!onHeat Webinar: How to finance sustainable solutions in district heating? (online) | 28 excl. 6 speakers      | [Download here](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/DSC_training.pptx)                                        | [Available here](https://actionheat.eu/resources/actonheat-webinar-how-finance-sustainable-solutions-district-heating)                  |
+| 29th October 2024   | EHP-RHC Accelerator Webinar (online)                                  | 23                      | [Download here](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/EHP_training.pptx)                                        | [Available here](https://www.rhc-platform.org/rhc-accelerator/funding-scheme-catalogue/application-guidelines-and-tips/)                  |
 | 18th November 2024  | Data Science Conference – Tech Tutorial (online)                      | 26                      | Not available                           | Not available                        |
 | 31st March 2025     | Stakeholder national event – Italy (high-level, no training)           |                         |                                         |                                      |
-| 1st April 2025      | Complete CoolLIFE Training (online)                                   |                         | [Available here](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE_training.pptx)                                        | [Available here](https://www.youtube.com/watch?v=BNxwndkm3zI&ab_channel=e-thinkenergyresearch)                                     |
+| 1st April 2025      | Complete CoolLIFE Training (online)                                   |                         | [Download here](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE_training.pptx)                                        | [Available here](https://www.youtube.com/watch?v=BNxwndkm3zI&ab_channel=e-thinkenergyresearch)                                     |
 | 28th April 2025     | CoolLIFE Training for the Project Plan4Cold (online)                   |                         |                                         |                                      |
 | 29th April 2025     | Spring lecture at TU Wien                                              |                         |                                         |                                      |
 | 30th April 2025     | Stakeholder national event - Greece                                   |                         |                                         |                                      |
@@ -54,7 +54,7 @@ User feedback is essential for improving CoolLIFE training materials and events.
 
 ## How To Cite
 
-Giulia Conforto, in CoolLIFE-Wiki, Learning Center (October 2024)
+Giulia Conforto, in CoolLIFE-Wiki, Learning Center
 
 **[Go To Top](#top)**
 
@@ -69,8 +69,11 @@ This page was reviewed by Ardak Akhatova [e-think](https://e-think.ac.at/).
 ## License
 
 Copyright © 2024-2025: Giulia Conforto
-[Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/)
+
+Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/)
+
 This work is licensed under a Creative Commons CC BY 4.0 International License.
+
 SPDX-License-Identifier: [CC-BY-4.0](https://spdx.org/licenses/CC-BY-4.0.html)
 
 **[Go To Top](#top)**
