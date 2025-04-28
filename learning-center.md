@@ -7,46 +7,41 @@ This page provides an overview of the training materials and events designed to 
 
 **[Go To Top](#top)**
 
-## Training Material
-
-### CoolLIFE Wiki
+## CoolLIFE Wiki
 This Wiki is an online resource that provides detailed guidance on using the CoolLIFE Tool and Knowledge Hub. It is structured to offer information on data methodologies, instructions to use functionalities and guidelines for various use cases and target users.
 
-### CoolLIFE User Manual
+## CoolLIFE User Manual
 The User Manual provides step-by-step instructions on using the CoolLIFE Tool and Knowledge Hub. It includes guidelines for applying the CoolLIFE Tool and Knowlege Hub in a toolchain, exercises for practical application, and best practices in sustainable space cooling management.
 
-### CoolLIFE Tutorials
-A series of video tutorials introduce users to the main features of the CoolLIFE Tool and Knowledge Hub, Calculation Module (CM) and key functionality, making it easy for users to get hands-on guidance for specific applications.
+## CoolLIFE Tutorials
+A series of video tutorials introduce users to the main features of the CoolLIFE Tool and Knowledge Hub, Calculation Module (CM) and key functionality, making it easy for users to get hands-on guidance for specific applications. Training events are supported by presentations, which are made available to users along with the recordings of training sessions. These resources serve as an accessible reference for future use.
 
-### Training Recordings and Presentations
-Training events are supported by presentations, which are made available to users along with the recordings of training sessions. These resources serve as an accessible reference for future use.
-
-**[Go To Top](#top)**
-
-## Training Events
-
-### Types of Training
+## Training events
 CoolLIFE training events are designed with different time frames to suit various audiences and levels of detail:
+
 - **Short Training (10–20 minutes):** A brief introduction to the project, tools, and functionalities. Suitable for third-party webinars and conferences.
 - **Long Training (60 minutes):** A more detailed walkthrough of each CM and functionality, applied to case studies or toolchains. Suitable for CoolLIFE's events.
 - **In-depth Workshop (60–120 minutes):** A comprehensive workshop including practical exercises to apply CMs to real-case scenarios. Suitable for longer national stakeholder workshops.
 
-### Calendar of CoolLIFE Training Events
-Below is the list of selected events, along with recordings and presentation links (when available):
+The [table](#Table - The list of all CoolLIFE Events (trainings, workshops, etc)) below lists all training events along with recordings and presentation links (when available):
 
-- **22nd August 2024** – DHC+ Summer School, Linz, Austria, 38 participants ([Recording](#) | [Presentation](#))
-- **17th September 2024** – Act!onHeat Webinar, Online, 28 participants ([Recording](#) | [Presentation](#))
-- **29th October 2024** – EHP-RHC Accelerator Webinar, Online, 23 participants ([Recording](#) | [Presentation](#))
-
-#### Planned Events (To be confirmed)
-- **5th–7th March 2025** – World Sustainable Energy Days, Wels, Austria ([Recording](#) | [Presentation](#))
-- **March 2025 (TBC)** – IEECB&SC Conference, Frankfurt, Germany ([Recording](#) | [Presentation](#))
-- **Stakeholder Events (March to May 2025)** – France, Italy, Greece ([Recording](#) | [Presentation](#))
-- **20th–23rd May 2025** – C4E Energy Efficiency Forum, Cavtat, Croatia ([Recording](#) | [Presentation](#))
-- **3rd–5th June 2025** – Euroheat and Power Conference, Torino, Italy ([Recording](#) | [Presentation](#))
-- **15th–18th June 2025** – IAEE European Energy Conference, Paris, France ([Recording](#) | [Presentation](#))
-- **June 2025 (TBC)** – Energy Cities' Annual Forum, Valencia, Spain ([Recording](#) | [Presentation](#))
-
+### Table - The list of all CoolLIFE Events (trainings, workshops, etc)
+| Date               | Name and Place                                                        | Number of participants | Link to the presentation (if available) | Link to the recording (if available) |
+|--------------------|------------------------------------------------------------------------|-------------------------|-----------------------------------------|--------------------------------------|
+| 22nd August 2024    | DHC+ Summer School, Linz, Austria                                     | 38                      |                                         | No recording                         |
+| 17th September 2024 | Act!onHeat Webinar: How to finance sustainable solutions in district heating? (online) | 28 excl. 6 speakers      |                                         | [Available here](#)                  |
+| 29th October 2024   | EHP-RHC Accelerator Webinar (online)                                  | 23                      |                                         | [Available here](#)                  |
+| 18th November 2024  | Data Science Conference – Tech Tutorial (online)                      | 26                      | Not available                           | Not available                        |
+| 31st March 2025     | Stakeholder national event – Italy (high-level, no training)           |                         |                                         |                                      |
+| 1st April 2025      | Complete CoolLIFE Training (online)                                   |                         |                                         |                                      |
+| 28th April 2025     | CoolLIFE Training for the Project Plan4Cold (online)                   |                         |                                         |                                      |
+| 29th April 2025     | Spring lecture at TU Wien                                              |                         |                                         |                                      |
+| 30th April 2025     | Stakeholder national event - Greece                                   |                         |                                         |                                      |
+| (TBD)               | Stakeholder national event – Italy (users level, with training)       |                         |                                         |                                      |
+| May                 | Stakeholder national event - France                                  |                         |                                         |                                      |
+| 6th May             | Another international training - TDB (Adrian Joyce?)                  |                         |                                         |                                      |
+| 20th May 2025       | C4E Central & Eastern European Energy Efficiency Forum, Cavtat, Croatia |                         |                                         |                                      |
+| 27th May 2025       | EU Sustainable Energy Day (EUSEW)                                     |                         |                                         |                                      |
 **[Go To Top](#top)**
 
 ## Feedback
@@ -54,11 +49,6 @@ User feedback is essential for improving CoolLIFE training materials and events.
 
 **[Go To Top](#top)**
 
-## Train the Trainer
-
-If you have attended a CoolLIFE training and you think it could benefit more users in your region or your network, in this section you can find some instructions to organize yourself a CoolLIFE training.
-
-**[Go To Top](#top)**
 
 ## How To Cite
 
