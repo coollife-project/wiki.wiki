@@ -41,7 +41,9 @@ The [table](#table-the-list-of-all-coollife-events) below lists all training eve
 | May                 | Stakeholder national event - France                                  |                         |                                         |                                      |
 | 6th May             | Another international training - TDB (Adrian Joyce?)                  |                         |                                         |                                      |
 | 20th May 2025       | C4E Central & Eastern European Energy Efficiency Forum, Cavtat, Croatia |                         |                                         |                                      |
-| 27th May 2025       | EU Sustainable Energy Day (EUSEW)                                     |                         |                                         |                                      |
+| 27th May 2025       | EU Sustainable Energy Day (EUSEW)                                     |                         |                                         
+
+
 **[Go To Top](#top)**
 
 ## Feedback
