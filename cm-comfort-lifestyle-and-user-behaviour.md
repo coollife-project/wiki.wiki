@@ -4,6 +4,8 @@ title: "CM: Comfort, Lifestyle, And User Behaviour"
 
 ## Introduction
 
+👉 [Click here to access the online tutorial for this module](https://www.youtube.com/watch?v=UhTcMmNdsqw&ab_channel=e-thinkenergyresearch)
+
 This calculation module provides information for the user on typical **summer thermal comfort requirements and expectations**, **typical lifestyle and user behavioural patterns that influence space cooling (SC) demand** within buildings through the member states of the EU27 area. 
 Additionally, **active behavioural SC interventions and adaptive routine practices** that have proven to be **successful in reducing SC demand** in Europe and globally are displayed. 
 
