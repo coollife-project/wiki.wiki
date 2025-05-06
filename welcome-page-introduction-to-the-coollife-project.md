@@ -31,6 +31,8 @@ The CoolLIFE Tool is an open-source online software that maps space cooling (SC)
 
 ## CoolLIFE Knowledge Hub
 
+👉 [Check out our tutorial on the Knowledge Hub and website here](https://www.youtube.com/watch?v=71s4A-5yKPw&list=PLhwt57nEFA8kEU364AB35fA1kI-u9gd_l&index=1&ab_channel=e-thinkenergyresearch)
+
 The CoolLIFE Knowledge Hub is a comprehensive online repository of curated data and resources aligned with the FAIR principle (Findable, Accessible, Interoperable, and Reusable). It provides access to quality-controlled datasets, research, and information on energy consumption, the influence of occupant behaviour, and funding opportunities, among others. 
 
 The Knowledge Hub contains: 
