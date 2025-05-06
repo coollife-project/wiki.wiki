@@ -2,6 +2,8 @@
 title: "Use Case 1: Strategic Planning for Energy Efficiency and Renewable Energy Integration"
 ---
 
+👉 [Click here to access the online tutorial for the use cases](https://www.youtube.com/watch?v=TrR_b-kch4Q&ab_channel=e-thinkenergyresearch) 
+
 ## Target Users
 Civil society, energy cooperatives, technicians, planners, and policymakers. 
 
