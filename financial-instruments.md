@@ -4,6 +4,8 @@ title: "Mapping of Financing Instruments"
 
 ## Introduction
 
+👉 [Click here to access the online tutorial for this module](https://www.youtube.com/watch?v=kHxDGDymLXM&ab_channel=e-thinkenergyresearch)
+
 This module allows accessing and filtering the [CoolLIFE EU27 Mapping of Financing Instruments](https://coollife.revolve.media/wp-content/uploads/2024/10/CoolLIFE-EU27-Mapping-of-Financing-Instruments.xlsx) relevant to sustainable space-cooling solutions, available on the CoolLIFE Website.
 
 Each scheme is classified and provided with details of country, level (European, National, Regional, Local), Name in English and local language, issuer (public or private), covered sectors (Y = directly ; (Y) = indirectly; blank = not covered), type of instrument, main and additional links, a short description and the last time the page was visited.
