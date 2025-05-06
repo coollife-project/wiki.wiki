@@ -4,7 +4,7 @@ title: "Mapping of Legal and Regulatory Information"
 
 ## Introduction
 
-👉 [Click here to access the online tutorial for this module](https://www.youtube.com/watch?v=MMX_WrFkJgQ&ab_channel=e-thinkenergyresearch)
+👉 [Click here to access the online tutorial for this module](https://www.youtube.com/watch?v=MMX_WrFkJgQ&list=PLhwt57nEFA8kEU364AB35fA1kI-u9gd_l&index=10&ab_channel=e-thinkenergyresearch)
 
 This module provides access to policy-relevant data collected within the scope of the CoolLIFE project. The users can search for information about the current EU policy framework and national legislation, planning and strategies relevant to sustainable space cooling solutions.
 
