@@ -4,7 +4,7 @@ title: "CM: Space Cooling Demand"
 
 ## Introduction
 
-👉 [Click here to access the online tutorial for this module](https://www.youtube.com/watch?v=44Igq02Eoos&ab_channel=e-thinkenergyresearch)
+👉 [Click here to access the online tutorial for this module](https://www.youtube.com/watch?v=44Igq02Eoos&list=PLhwt57nEFA8kEU364AB35fA1kI-u9gd_l&index=3&ab_channel=e-thinkenergyresearch)
 
 This Calculation Module (CM) enables the visualization of space cooling (SC) demand across the EU-27 at a high spatial resolution of 100 x 100 meters. It provides demand estimates for both the base year and future scenarios up to 2050, leveraging data on building stock distribution and climate conditions. By using this module, users can analyze and scale demand, identifying cold spots in urban areas that could be prioritized for cooling planning.
 
