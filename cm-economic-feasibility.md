@@ -4,7 +4,7 @@ title: "CM: Economic Feasibility"
 
 ## Introduction
 
-👉 [Click here to access the online tutorial for this module](https://www.youtube.com/watch?v=Ka9jbSBxZg8&t=1s&ab_channel=e-thinkenergyresearch)
+👉 [Click here to access the online tutorial for this module](https://www.youtube.com/watch?v=Ka9jbSBxZg8&list=PLhwt57nEFA8kEU364AB35fA1kI-u9gd_l&index=6&ab_channel=e-thinkenergyresearch)
 
 This Calculation Module (CM) enables users to conduct an economic and financial assessment of investments in space cooling (SC) facilities, considering various financing options. Users can either rely on default data on typical investment costs (€/kW) for different cooling technologies or input specific project data for a more tailored analysis. The module provides key financial insights based on cost-benefit analysis (CBA), evaluating projects under different financing support schemes.
 
