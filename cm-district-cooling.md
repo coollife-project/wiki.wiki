@@ -4,7 +4,7 @@ title: "CM: District Cooling"
 
 ## Introduction
 
-👉 [Click here to access the online tutorial for this module](https://www.youtube.com/watch?v=v_-XHcWPoxE&ab_channel=e-thinkenergyresearch)
+👉 [Click here to access the online tutorial for this module](https://www.youtube.com/watch?v=v_-XHcWPoxE&list=PLhwt57nEFA8kEU364AB35fA1kI-u9gd_l&index=8&ab_channel=e-thinkenergyresearch)
 
 This calculation module assesses the feasibility of **district cooling (DC) networks** by identifying areas where DC implementation is economically viable. Designed as a **planning tool**, the module helps policymakers and energy planners determine where DC could be a cost-effective alternative to conventional cooling methods.
 
