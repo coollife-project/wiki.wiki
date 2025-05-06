@@ -12,15 +12,15 @@ The CoolLIFE project addresses the increasing demand for space cooling in the EU
 - the CoolLIFE Analysis Tool (in brief, CoolLIFE Tool) 
 - the CoolLIFE Knowledge Hub.
 
-Check out the website by clicking [here](https://coollife.revolve.media/) and discover your city’s climate-neutral energy future.
+👉 [Check out the website by clicking here](https://coollife.revolve.media/) and discover your city’s climate-neutral energy future.
 
 ## CoolLIFE Tool
 
 The CoolLIFE Tool is an open-source online software that maps space cooling (SC) demand across the EU-27, from the hectare to the continental level ([**Figure The CoolLIFE Tool**](#fig-coolife-tool) ). It guides users in addressing current and future cooling needs by promoting innovative, efficient SC solutions and integrating local renewable energy sources (RES). The tool also provides insights into comfort, lifestyle, and user behaviour across regions, along with demand-side management strategies, demand response (DR) measures, and considerations of economic feasibility, policy frameworks, and regulatory conditions to support optimal decision-making.
 
-To learn more about the tool, jump to [this section](key-capabilities.md).
+👉 To learn more about the tool, [jump to this section](key-capabilities.md) or [check out our video tutorial](https://www.youtube.com/watch?v=BNxwndkm3zI&t=475s&ab_channel=e-thinkenergyresearch).
 
-Click [here](https://tool.coollifeproject.eu/map) and start assessing the space cooling demand of your municipality!
+👉 [Click here](https://tool.coollifeproject.eu/map) and start assessing the space cooling demand of your municipality!
 
 ***Figure The CoolLIFE Tool***
 <a name="fig-coollife-tool"></a>
