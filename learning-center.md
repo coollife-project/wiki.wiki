@@ -34,15 +34,14 @@ The [table](#table-the-list-of-all-coollife-events) below lists all training eve
 | 18th November 2024  | Data Science Conference – Tech Tutorial (online)                      | 26                      | Not available                           | Not available                        |
 | 31st March 2025     | Stakeholder national event – Italy (high-level, no training)           |                         |                                         |                                      |
 | 1st April 2025      | Complete CoolLIFE Training (online)                                   |                         | [Download here](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE_training.pptx)                                        | [Available here](https://www.youtube.com/watch?v=BNxwndkm3zI&ab_channel=e-thinkenergyresearch)                                     |
-| 28th April 2025     | CoolLIFE Training for the Project Plan4Cold (online)                   |                         |                                         |                                      |
-| 29th April 2025     | Spring lecture at TU Wien                                              |                         |                                         |                                      |
-| 30th April 2025     | Stakeholder national event - Greece                                   |                         |                                         |                                      |
-| (TBD)               | Stakeholder national event – Italy (users level, with training)       |                         |                                         |                                      |
-| May                 | Stakeholder national event - France                                  |                         |                                         |                                      |
-| 6th May             | Another international training - TDB (Adrian Joyce?)                  |                         |                                         |                                      |
-| 20th May 2025       | C4E Central & Eastern European Energy Efficiency Forum, Cavtat, Croatia |                         |                                         |                                      |
-| 27th May 2025       | EU Sustainable Energy Day (EUSEW)                                     |                         |                                         
-
+| 28th April 2025    | CoolLIFE Training for the Project Plan4Cold (online)                          | 23                      |                                          |                                      |
+| 29th April 2025    | Spring lecture at TU Wien                                                     |                         |                                          |                                      |
+| 30th April 2025    | Stakeholder national event - Greece                                           |                         |                                          |                                      |
+| May (TBD)          | Stakeholder national event – Italy (users level, with training)               |                         |                                          |                                      |
+| May (TBD)          | Stakeholder national event - France                                           |                         |                                          |                                      |
+| 6th May 2025       | Another international training - TDB (Adrian Joyce?)                          |                         |                                          |                                      |
+| 20th May 2025      | C4E Central & Eastern European Energy Efficiency Forum, Cavtat, Croatia       |                         |                                          |                                      |
+| 27th May 2025      | EU Sustainable Energy Day (EUSEW)                                             |                         |                                          |                                      |
 
 **[Go To Top](#top)**
 
