@@ -37,9 +37,8 @@ The [table](#table-the-list-of-all-coollife-events) below lists all training eve
 | 28th April 2025    | CoolLIFE Training for the Project Plan4Cold (online)                          | 23                      |                                          |                                      |
 | 29th April 2025    | Spring lecture at TU Wien                                                     |                         |                                          |                                      |
 | 30th April 2025    | Stakeholder national event - Greece                                           |                         |                                          |                                      |
-| May (TBD)          | Stakeholder national event – Italy (users level, with training)               |                         |                                          |                                      |
-| May (TBD)          | Stakeholder national event - France                                           |                         |                                          |                                      |
-| 6th May 2025       | Another international training - TDB (Adrian Joyce?)                          |                         |                                          |                                      |
+| 7th May 2025       | Training on the CoolLIFE Tools and use case four at the 100% RHC event        |                         |                                          |                                      |
+| 8th May 2025       | 20-minute demo and training on CoolLIFE for the Cool Heating Coalition DH Working Group: Keeping cities cool |                         |                                          |                                      |
 | 20th May 2025      | C4E Central & Eastern European Energy Efficiency Forum, Cavtat, Croatia       |                         |                                          |                                      |
 | 27th May 2025      | EU Sustainable Energy Day (EUSEW)                                             |                         |                                          |                                      |
 
