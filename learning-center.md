@@ -40,6 +40,7 @@ The [table](#table-the-list-of-all-coollife-events) below lists all training eve
 | 7th May 2025       | Training on the CoolLIFE Tools and use case four at the 100% RHC event        |                         |                                          |                                      |
 | 8th May 2025       | 20-minute demo and training on CoolLIFE for the Cool Heating Coalition DH Working Group: Keeping cities cool |                         |                                          |                                      |
 | 20th May 2025      | C4E Central & Eastern European Energy Efficiency Forum, Cavtat, Croatia       |                         |                                          |                                      |
+| 21st May 2025      | EHPA Online Workshop – Let’s make the East of Europe heat the Best! (online)  |                         |                                          |                                      |
 | 27th May 2025      | EU Sustainable Energy Day (EUSEW)                                             |                         |                                          |                                      |
 
 **[Go To Top](#top)**
