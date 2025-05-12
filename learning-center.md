@@ -23,7 +23,7 @@ CoolLIFE training events are designed with different time frames to suit various
 - **Long Training (60 minutes):** A more detailed walkthrough of each CM and functionality, applied to case studies or toolchains. Suitable for CoolLIFE's events.
 - **In-depth Workshop (60–120 minutes):** A comprehensive workshop including practical exercises to apply CMs to real-case scenarios. Suitable for longer national stakeholder workshops.
 
-Training events are supported by presentations, which are made available to users along with the recordings of training sessions. These resources serve as an accessible reference for future use.
+Training events are supported by [presentations](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE_training.pptx), which are made available to users along with the [recordings of training sessions](https://www.youtube.com/watch?v=BNxwndkm3zI&t=478s&ab_channel=e-thinkenergyresearch). These resources serve as an accessible reference for future use.
 
 ## Feedback
 User feedback is essential for improving CoolLIFE training materials and events. Feedback is collected at the end of each training event, and a the end of the training programme, we will summarize and share here the main conclusions drawn from all feedback collected.
