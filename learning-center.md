@@ -45,7 +45,7 @@ The **train-the-trainer approach** aims to:
 
 ### How to Reuse the Materials
 
-#### 1.Identify your audience
+#### 1. Identify your audience
 
 Tailor your training to one or more of the key target groups:
 
@@ -55,25 +55,25 @@ Tailor your training to one or more of the key target groups:
 - Facility and building managers
 - Social innovation experts
 
-2. Select and adapt training content
+#### 2. Select and adapt training content
 
 Use the provided slides, user manual, and tutorials. Modify content to reflect your national or local context—e.g. inserting local climate data or regulatory references.
 
-3. Choose the appropriate training format
+#### 3. Choose the appropriate training format
 
 - Short Intro (10–20 min): Overview for high-level stakeholders or webinars
 - Standard Training (60 min): Demonstration of tool features and CMs
 - In-depth Workshop (60–120 min): Includes case studies and guided exercises
 
-4. Incorporate interactive elements
+#### 4. Incorporate interactive elements
 
 Engage participants with practical tasks using the CoolLIFE Tool (e.g. applying a Calculation Module to their city), group discussions, and live tool demonstrations.
 
-5. Facilitate peer learning and networking
+#### 5. Facilitate peer learning and networking
 
 Allocate time during sessions for participants to share their experiences, challenges, and use cases.
 
-6. Share resources and access links
+#### 6. Share resources and access links
 
 Ensure participants have access to:
 
@@ -82,7 +82,8 @@ Ensure participants have access to:
 - [CoolLIFE Wiki](https://github.com/coollife-project/wiki)
 - Sample exercises and solutions (included in manual and training package)
 
-7. Collect and share feedback
+#### 7. Collect and share feedback
+
 Use feedback templates provided during official CoolLIFE training events to gather insights. Share lessons learned with the project team to contribute to future improvements.
 
 ## How To Cite
