@@ -30,6 +30,60 @@ User feedback is essential for improving CoolLIFE training materials and events.
 
 **[Go To Top](#top)**
 
+## Guidelines for Reusing CoolLIFE Training Materials – Train-the-Trainer Approach
+
+This section provides guidance for users who wish to reuse CoolLIFE training materials to conduct their own training sessions, following a train-the-trainer approach. It is part of the broader capacity-building activities of the CoolLIFE project, aimed at equipping multipliers who can support the spread of energy-efficient space cooling solutions.
+
+CoolLIFE's training materials—including the [Wiki](https://github.com/coollife-project/wiki/wiki/learning-center/_edit#coollife-wiki), [User Manual](https://github.com/coollife-project/wiki/wiki/learning-center/_edit#coollife-user-manual), [Tutorials](https://github.com/coollife-project/wiki/wiki/learning-center/_edit#coollife-tutorials), [Presentations](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE_training.pptx), and [Workshop Recordings](https://www.youtube.com/watch?v=BNxwndkm3zI&t=478s&ab_channel=e-thinkenergyresearch)—are openly available and can be adapted and reused for local, institutional, or national capacity-building events.
+
+### Purpose
+The **train-the-trainer approach** aims to:
+
+- Empower trained participants to organise further training within their organisations or networks.
+- Increase local ownership and adaptation of the CoolLIFE Tool and Knowledge Hub.
+- Create a decentralised network of trainers contributing to broader outreach.
+
+### How to Reuse the Materials
+
+1. Identify your audience
+
+Tailor your training to one or more of the key target groups:
+
+- Researchers and academia
+- Industry professionals (e.g. engineers, consultants, planners)
+- Public authorities and policy officers
+- Facility and building managers
+- Social innovation experts
+
+2. Select and adapt training content
+
+Use the provided slides, user manual, and tutorials. Modify content to reflect your national or local context—e.g. inserting local climate data or regulatory references.
+
+3. Choose the appropriate training format
+
+- Short Intro (10–20 min): Overview for high-level stakeholders or webinars
+- Standard Training (60 min): Demonstration of tool features and CMs
+- In-depth Workshop (60–120 min): Includes case studies and guided exercises
+
+4. Incorporate interactive elements
+
+Engage participants with practical tasks using the CoolLIFE Tool (e.g. applying a Calculation Module to their city), group discussions, and live tool demonstrations.
+
+5. Facilitate peer learning and networking
+
+Allocate time during sessions for participants to share their experiences, challenges, and use cases.
+
+6. Share resources and access links
+
+Ensure participants have access to:
+
+- [User Manual PDF](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE.-.D6.1.-.User.manual.and.Guidelines_FINAL.pdf)
+- [Tutorial Playlist](https://www.youtube.com/playlist?list=PLhwt57nEFA8kEU364AB35fA1kI-u9gd_l)
+- [CoolLIFE Wiki](https://github.com/coollife-project/wiki)
+- Sample exercises and solutions (included in manual and training package)
+
+7. Collect and share feedback
+Use feedback templates provided during official CoolLIFE training events to gather insights. Share lessons learned with the project team to contribute to future improvements.
 
 ## How To Cite
 
