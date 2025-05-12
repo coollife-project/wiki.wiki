@@ -37,7 +37,7 @@ User feedback is essential for improving CoolLIFE training materials and events.
 
 This section provides guidance for users who wish to reuse CoolLIFE training materials to conduct their own training sessions, following a train-the-trainer approach. It is part of the broader capacity-building activities of the CoolLIFE project, aimed at equipping multipliers who can support the spread of energy-efficient space cooling solutions.
 
-CoolLIFE's training materials—including the [Wiki](https://github.com/coollife-project/wiki/wiki/learning-center/_edit#coollife-wiki), [User Manual](https://github.com/coollife-project/wiki/wiki/learning-center/_edit#coollife-user-manual), [Tutorials](https://github.com/coollife-project/wiki/wiki/learning-center/_edit#coollife-tutorials), [Presentations](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE_training.pptx), and [Workshop Recordings](https://www.youtube.com/watch?v=BNxwndkm3zI&t=478s&ab_channel=e-thinkenergyresearch)—are openly available and can be adapted and reused for local, institutional, or national capacity-building events.
+CoolLIFE's training materials—including the [Wiki](https://coollife-project.github.io/wiki/), [User Manual](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE.-.D6.1.-.User.manual.and.Guidelines_FINAL.pdf), [Tutorials](https://www.youtube.com/playlist?list=PLhwt57nEFA8kEU364AB35fA1kI-u9gd_l), and [Presentations](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE_training.pptx)—are openly available and can be adapted and reused for local, institutional, or national capacity-building events.
 
 ### Purpose
 The **train-the-trainer approach** aims to:
@@ -82,7 +82,8 @@ Ensure participants have access to:
 
 - [User Manual PDF](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE.-.D6.1.-.User.manual.and.Guidelines_FINAL.pdf)
 - [Tutorial Playlist](https://www.youtube.com/playlist?list=PLhwt57nEFA8kEU364AB35fA1kI-u9gd_l)
-- [CoolLIFE Wiki](https://github.com/coollife-project/wiki)
+- [CoolLIFE Wiki](https://coollife-project.github.io/wiki/)
+- [Tutorial Slides](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE_training.pptx)
 - Sample exercises and solutions (included in manual and training package)
 
 #### 7. Collect and share feedback
