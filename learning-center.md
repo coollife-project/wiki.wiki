@@ -6,7 +6,7 @@ title: "Learning Materials - CoolLIFE Tool and Knowledge Hub"
 
 This page provides an overview of the training materials and events designed to support the capacity-building objectives of the CoolLIFE project. It offers a structured approach for learning how to use the CoolLIFE Knowledge Hub and Tool, including the Calculation Modules (CMs), and provides guidelines to help users apply them in planning and implementing sustainable space cooling (SC) solutions across different contexts.
 
-In addition to self-paced learning and structured training formats, this page also includes guidance for trainers who wish to reuse and adapt CoolLIFE materials within their own organisations or networks. This train-the-trainer approach enables broader knowledge diffusion and empowers local actors to lead their own training initiatives using the open-source CoolLIFE platform.
+In addition to self-paced learning and structured training formats, this page also includes a section on how to host a CoolLIFE training. It is designed to help users reuse and adapt training materials within their own organisations or networks, supporting broader knowledge transfer and enabling local capacity building using the CoolLIFE platform.
 
 **[Go To Top](#top)**
 
@@ -33,9 +33,9 @@ User feedback is essential for improving CoolLIFE training materials and events.
 
 **[Go To Top](#top)**
 
-## Guidelines for Reusing CoolLIFE Training Materials – Train-the-Trainer Approach
+## How to host a CoolLIFE training – Train-the-Trainer Approach
 
-This section provides guidance for users who wish to reuse CoolLIFE training materials to conduct their own training sessions, following a train-the-trainer approach. It is part of the broader capacity-building activities of the CoolLIFE project, aimed at equipping multipliers who can support the spread of energy-efficient space cooling solutions.
+This section provides practical guidance for users who want to organise and deliver their own CoolLIFE training sessions, reusing and adapting the official training materials. Whether you’re planning a session for your colleagues, students, stakeholders, or community, this guide supports you in becoming a local trainer and advocate for sustainable space cooling.
 
 CoolLIFE's training materials—including the [Wiki](https://coollife-project.github.io/wiki/), [User Manual](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE.-.D6.1.-.User.manual.and.Guidelines_FINAL.pdf), [Tutorials](https://www.youtube.com/playlist?list=PLhwt57nEFA8kEU364AB35fA1kI-u9gd_l), and [Presentations](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE_training.pptx)—are openly available and can be adapted and reused for local, institutional, or national capacity-building events.
 
