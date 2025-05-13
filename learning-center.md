@@ -29,7 +29,7 @@ CoolLIFE training events are designed with different time frames to suit various
 Training events are supported by [presentations](https://github.com/coollife-project/wiki/releases/download/v1.0-training-materials/CoolLIFE_training.pptx), which are made available to users along with the [recordings of training sessions](https://www.youtube.com/watch?v=BNxwndkm3zI&t=478s&ab_channel=e-thinkenergyresearch). These resources serve as an accessible reference for future use.
 
 ## Feedback
-User feedback is essential for improving CoolLIFE training materials and events. Feedback is collected at the end of each training event, and a the end of the training programme, we will summarize and share here the main conclusions drawn from all feedback collected.
+User feedback is essential for improving CoolLIFE training materials and events. Feedback is collected at the end of each training event, and at the end of the training programme, we will summarize and share here the main conclusions drawn from all feedback collected.
 
 **[Go To Top](#top)**
 
