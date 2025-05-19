@@ -5,7 +5,7 @@ title: "CM: Technologies And Measures"
 
 👉 [Click here to access the online tutorial for this module](https://www.youtube.com/watch?v=txWyrTM43H0&list=PLhwt57nEFA8kEU364AB35fA1kI-u9gd_l&index=4&ab_channel=e-thinkenergyresearch)
 
-This page provides an overview of the methodology, inputs, and outputs of the Space Cooling Demand Calculation Module. The module estimates the electricity consumption of air conditioning technologies required to meet space cooling (SC) needs across the EU-27. It allows users to analyze cooling demand for both the residential and non-residential sectors and evaluate the impact of energy efficiency measures in mitigating cooling needs.
+This page provides an overview of the methodology, inputs, and outputs of the Technologies and Measures Calculation Module. The module estimates the electricity consumption of air conditioning technologies required to meet space cooling (SC) needs across the EU-27. It allows users to analyze cooling demand for both the residential and non-residential sectors and evaluate the impact of energy efficiency measures in mitigating cooling needs.
 
 The calculation is based on Cooling Degree Days (CDD) and predefined SC demand relationships, enabling users to explore different diffusion rates, technology efficiencies, and mitigation strategies. The module also supports scenario-based assessments, helping policymakers, planners, and researchers understand the effects of cooling adoption and efficiency improvements on overall energy demand.
 
